@@ -1,0 +1,6152 @@
+[
+ {
+  "topic_id": "T13639",
+  "topic_name": "Paraquat toxicity studies and treatments",
+  "keywords": [
+   "Paraquat",
+   "Toxicity",
+   "Oxidative Stress",
+   "Antioxidants",
+   "Pulmonary Fibrosis",
+   "Treatment",
+   "Clinical Features",
+   "Prediction",
+   "Nephrotoxicity",
+   "Immune Response"
+  ],
+  "subfield": "Surgery",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 329,
+   "leaf_tr": "Organ Nakli",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.39851099252700806
+  },
+  "adaylar": [
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5485
+   },
+   {
+    "leaf_id": 1034,
+    "leaf_tr": "Plazma Fiziği; Füzyon Plazmaları; Elektrik Deşarjları",
+    "leaf_en": "Plasma Physics; Fusion Plasmas; Electrical Discharges",
+    "yol": "Fizik > Nükleer ve Plazma Fiziği",
+    "skor": 0.5386
+   },
+   {
+    "leaf_id": 358,
+    "leaf_tr": "Diş Terapötikleri, Farmakoloji ve Toksikoloji",
+    "leaf_en": "Dental Therapeutics, Pharmacology and Toxicology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5359
+   },
+   {
+    "leaf_id": 1451,
+    "leaf_tr": "Taşıma Özellikleri ve Dengede Olmayan İşlemler",
+    "leaf_en": "Transport Properties and Non-Equilibrium Processes",
+    "yol": "Kimya > Fiziksel Kimya",
+    "skor": 0.5345
+   },
+   {
+    "leaf_id": 384,
+    "leaf_tr": "Farmasotik Toksikoloji",
+    "leaf_en": "Pharmaceutical Toxicology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Eczacılık ve İlaç Bilimleri",
+    "skor": 0.5338
+   },
+   {
+    "leaf_id": 2121,
+    "leaf_tr": "Psikoterapi Uygulama ve Araştırmaları",
+    "leaf_en": "Psychotherapy Practise and Research",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.5328
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5315
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5314
+   }
+  ]
+ },
+ {
+  "topic_id": "T11492",
+  "topic_name": "Academic integrity and plagiarism",
+  "keywords": [
+   "Plagiarism",
+   "Academic Dishonesty",
+   "Research Integrity",
+   "Scientific Misconduct",
+   "Ethics Education",
+   "Retractions",
+   "Cheating Behavior",
+   "Publication Ethics",
+   "Contract Cheating",
+   "Online Proctoring"
+  ],
+  "subfield": "Safety Research",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1304,
+   "leaf_tr": "Klinik Sosyal Hizmet Uygulaması",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.4108831286430359
+  },
+  "adaylar": [
+   {
+    "leaf_id": 70,
+    "leaf_tr": "Bilgisayar Sistemlerinin Adalet, Hesap Verebilirlik, Şeffaflık, Güven ve Etiği",
+    "leaf_en": "Fairness, Accountability, Transparency, Trust and Ethics of Computer Systems",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > İnsan Merkezli Bilgi İşleme",
+    "skor": 0.6491
+   },
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6317
+   },
+   {
+    "leaf_id": 823,
+    "leaf_tr": "Lisans ve Lisansüstü Eğitim Programlarının Akretitasyonu",
+    "leaf_en": "Accreditation of Undergraduate and Graduate Education Programs",
+    "yol": "Eğitim > Yükseköğretim Çalışmaları",
+    "skor": 0.6189
+   },
+   {
+    "leaf_id": 732,
+    "leaf_tr": "Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi (Diğer)",
+    "leaf_en": "Educational Administration, Supervision, Planning and Economics (Other)",
+    "yol": "Eğitim > Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi",
+    "skor": 0.6161
+   },
+   {
+    "leaf_id": 819,
+    "leaf_tr": "Yükseköğretimde Kalite Güvencesi",
+    "leaf_en": "Quality Assurance in Higher Education",
+    "yol": "Eğitim > Yükseköğretim Çalışmaları",
+    "skor": 0.6153
+   },
+   {
+    "leaf_id": 723,
+    "leaf_tr": "Eğitimin Kültürler Arası Karşılaştırmaları:Uluslararası Sınavlar",
+    "leaf_en": "Cross-Cultural Comparisons of Education: International Examinations",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.6134
+   },
+   {
+    "leaf_id": 730,
+    "leaf_tr": "Teftiş ve Planlama",
+    "leaf_en": "Inspection and Planning",
+    "yol": "Eğitim > Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi",
+    "skor": 0.6113
+   },
+   {
+    "leaf_id": 728,
+    "leaf_tr": "Eğitimde Denetim",
+    "leaf_en": "Supervision in Education",
+    "yol": "Eğitim > Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi",
+    "skor": 0.6066
+   }
+  ]
+ },
+ {
+  "topic_id": "T10449",
+  "topic_name": "Renal cell carcinoma treatment",
+  "keywords": [
+   "Renal Cell Carcinoma",
+   "Metastatic",
+   "Treatment",
+   "Therapy",
+   "Prognostic Factors",
+   "Molecular Characterization",
+   "Nephron-Sparing Surgery",
+   "Immunotherapy",
+   "Genetic Mutations",
+   "Clinical Guidelines"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.41703540086746216
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6443
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.605
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5863
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.586
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5722
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5659
+   },
+   {
+    "leaf_id": 205,
+    "leaf_tr": "Hücre Metabolizması",
+    "leaf_en": "Cell Metabolism",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5645
+   },
+   {
+    "leaf_id": 453,
+    "leaf_tr": "Kanser Genetiği",
+    "leaf_en": "Cancer Genetics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5639
+   }
+  ]
+ },
+ {
+  "topic_id": "T13192",
+  "topic_name": "Forensic Fingerprint Detection Methods",
+  "keywords": [
+   "Fingermark Residue",
+   "Chemical Imaging",
+   "Nanoparticles",
+   "Mass Spectrometry",
+   "Fluorescent Materials",
+   "Amino Acids",
+   "Drug Detection",
+   "Forensic Sciences",
+   "Surface Imaging",
+   "Nanotechnology"
+  ],
+  "subfield": "Safety Research",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1304,
+   "leaf_tr": "Klinik Sosyal Hizmet Uygulaması",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.43287768959999084
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6076
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5832
+   },
+   {
+    "leaf_id": 1468,
+    "leaf_tr": "Makromoleküler Malzemeler",
+    "leaf_en": "Macromolecular Materials",
+    "yol": "Kimya > Makromoleküler ve Malzeme Kimyası",
+    "skor": 0.5808
+   },
+   {
+    "leaf_id": 1492,
+    "leaf_tr": "Adli Kimya",
+    "leaf_en": "Forensic Chemistry",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5807
+   },
+   {
+    "leaf_id": 1477,
+    "leaf_tr": "Makromoleküler ve Malzeme Kimyası (Diğer)",
+    "leaf_en": "Macromolecular and Materials Chemistry (Other)",
+    "yol": "Kimya > Makromoleküler ve Malzeme Kimyası",
+    "skor": 0.5794
+   },
+   {
+    "leaf_id": 1470,
+    "leaf_tr": "Malzemelerin Optik Özellikleri",
+    "leaf_en": "Optical Properties of Materials",
+    "yol": "Kimya > Makromoleküler ve Malzeme Kimyası",
+    "skor": 0.5784
+   },
+   {
+    "leaf_id": 527,
+    "leaf_tr": "Çevresel Nanoteknoloji ve Nanometroloji",
+    "leaf_en": "Environmental Nanotechnology and Nanometrology",
+    "yol": "Çevre Bilimleri > Çevresel Biyoteknoloji",
+    "skor": 0.578
+   },
+   {
+    "leaf_id": 1495,
+    "leaf_tr": "Biyomoleküler Modelleme ve Tasarım",
+    "leaf_en": "Biomolecular Modelling and Design",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5712
+   }
+  ]
+ },
+ {
+  "topic_id": "T10206",
+  "topic_name": "Meta-analysis and systematic reviews",
+  "keywords": [
+   "PRISMA Statement",
+   "Meta-Analysis",
+   "Quality Assessment",
+   "Publication Bias",
+   "Evidence Synthesis",
+   "Reporting Guidelines",
+   "Risk of Bias",
+   "Diagnostic Accuracy",
+   "Research Methodology",
+   "Effect Size"
+  ],
+  "subfield": "Statistics, Probability and Uncertainty",
+  "field": "Decision Sciences",
+  "mevcut": {
+   "leaf_id": 1962,
+   "leaf_tr": "Mühendislik Uygulaması ve Eğitim (Diğer)",
+   "yol": "Mühendislik > Mühendislik Uygulaması ve Eğitim",
+   "sim": 0.43775659799575806
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6023
+   },
+   {
+    "leaf_id": 2157,
+    "leaf_tr": "Test Standarizasyonu ve Norm Geliştirme",
+    "leaf_en": "Test Standardization and Norm Development",
+    "yol": "Psikoloji > Test, Ölçme ve Psikometri",
+    "skor": 0.5888
+   },
+   {
+    "leaf_id": 1393,
+    "leaf_tr": "Uygulamalı Sosyoloji, Program Değerlendirmesi ve Sosyal Etki Değerlendirmesi",
+    "leaf_en": "Applied Sociology, Program Evaluation and Social Impact Assessment",
+    "yol": "Sosyal ve Beşeri Bilimler > Sosyoloji",
+    "skor": 0.5798
+   },
+   {
+    "leaf_id": 22,
+    "leaf_tr": "Multimodal Analiz ve Sentez",
+    "leaf_en": "Multimodal Analysis and Synthesis",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgisayar Görüşü ve Çoklu Ortam Hesaplama",
+    "skor": 0.5794
+   },
+   {
+    "leaf_id": 722,
+    "leaf_tr": "Ulusal ve Uluslararası Başarı Karşılaştırmaları",
+    "leaf_en": "National and International Success Comparisons",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.5784
+   },
+   {
+    "leaf_id": 1254,
+    "leaf_tr": "Suça Eleştirel Yaklaşımlar",
+    "leaf_en": "Critical Approaches To Crime",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5763
+   },
+   {
+    "leaf_id": 5,
+    "leaf_tr": "Bilgi Sistemleri Felsefesi, Araştırma Yöntemleri ve Teori",
+    "leaf_en": "Information Systems Philosophy, Research Methods and Theory",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.5736
+   },
+   {
+    "leaf_id": 169,
+    "leaf_tr": "Yazılım Kalitesi, Süreçler ve Metrikler",
+    "leaf_en": "Software Quality, Processes and Metrics",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Yazılım Mühendisliği",
+    "skor": 0.5729
+   }
+  ]
+ },
+ {
+  "topic_id": "T11675",
+  "topic_name": "Open Source Software Innovations",
+  "keywords": [
+   "Open Source Software",
+   "Innovation",
+   "Collaboration",
+   "Crowdsourcing",
+   "User-Generated Content",
+   "Community-Based Innovation",
+   "Lead User Method",
+   "Virtual Customer Environments",
+   "Free/Libre Open Source Software",
+   "User Participation"
+  ],
+  "subfield": "Computer Science Applications",
+  "field": "Computer Science",
+  "mevcut": {
+   "leaf_id": 126,
+   "leaf_tr": "Sağlıkta Bilgi İşleme",
+   "yol": "Bilgi ve Bilgi İşleme Bilimleri > Uygulamalı Bilgi İşleme",
+   "sim": 0.44287142157554626
+  },
+  "adaylar": [
+   {
+    "leaf_id": 14,
+    "leaf_tr": "Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri",
+    "leaf_en": "Information Systems For Sustainable Development and The Public Good",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.5895
+   },
+   {
+    "leaf_id": 7,
+    "leaf_tr": "Bilgi Sistemleri Kullanıcı Deneyimi Tasarımı ve Geliştirme",
+    "leaf_en": "Information Systems User Experience Design and Development",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.5859
+   },
+   {
+    "leaf_id": 2709,
+    "leaf_tr": "Tüketici Odaklı Ürün veya Hizmet Geliştirme",
+    "leaf_en": "Consumer-Oriented Product or Service Development",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Pazarlama",
+    "skor": 0.5751
+   },
+   {
+    "leaf_id": 169,
+    "leaf_tr": "Yazılım Kalitesi, Süreçler ve Metrikler",
+    "leaf_en": "Software Quality, Processes and Metrics",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Yazılım Mühendisliği",
+    "skor": 0.575
+   },
+   {
+    "leaf_id": 31,
+    "leaf_tr": "Dağıtılmış Sistemler ve Algoritmalar",
+    "leaf_en": "Distributed Systems and Algorithms",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Dağıtık Bilgi İşleme ve Sistem Yazılımı",
+    "skor": 0.572
+   },
+   {
+    "leaf_id": 6,
+    "leaf_tr": "Bilgi Sistemleri Geliştirme Metodolojileri ve Uygulamaları",
+    "leaf_en": "Information Systems Development Methodologies and Practice",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.5676
+   },
+   {
+    "leaf_id": 2723,
+    "leaf_tr": "İnovasyon Yönetimi",
+    "leaf_en": "Innovation Management",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.5648
+   },
+   {
+    "leaf_id": 74,
+    "leaf_tr": "İşbirlikçi ve Sosyal Bilgi İşleme",
+    "leaf_en": "Collaborative and Social Computing",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > İnsan Merkezli Bilgi İşleme",
+    "skor": 0.5635
+   }
+  ]
+ },
+ {
+  "topic_id": "T12638",
+  "topic_name": "Pomegranate: compositions and health benefits",
+  "keywords": [
+   "Pomegranate",
+   "Antioxidant Activity",
+   "Ellagic Acid",
+   "Phenolic Compounds",
+   "Cancer Prevention",
+   "Anti-inflammatory",
+   "Urolithins",
+   "Metabolism",
+   "Cardiovascular Health",
+   "Gut Microbiota"
+  ],
+  "subfield": "Nutrition and Dietetics",
+  "field": "Nursing",
+  "mevcut": {
+   "leaf_id": 2231,
+   "leaf_tr": "Hemşirelik Esasları",
+   "yol": "Sağlık Bilimleri > Hemşirelik",
+   "sim": 0.44418686628341675
+  },
+  "adaylar": [
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5402
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5348
+   },
+   {
+    "leaf_id": 1479,
+    "leaf_tr": "Doğal Ürünler ve Biyoaktif Bileşikler",
+    "leaf_en": "Natural Products and Bioactive Compounds",
+    "yol": "Kimya > Organik Kimya",
+    "skor": 0.5173
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5032
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.503
+   },
+   {
+    "leaf_id": 1494,
+    "leaf_tr": "Biyolojik Olarak Aktif Moleküller",
+    "leaf_en": "Biologically Active Molecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5007
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5006
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5005
+   }
+  ]
+ },
+ {
+  "topic_id": "T12708",
+  "topic_name": "Economic and Financial Impacts of Cancer",
+  "keywords": [
+   "Financial Toxicity",
+   "Cost of Care",
+   "Cancer Treatment Expenses",
+   "Healthcare Expenditure",
+   "Financial Hardship",
+   "Medical Financial Burden",
+   "Out-of-Pocket Costs",
+   "Cost Communication",
+   "Drug Pricing",
+   "Productivity Costs"
+  ],
+  "subfield": "Economics and Econometrics",
+  "field": "Economics, Econometrics and Finance",
+  "mevcut": {
+   "leaf_id": 840,
+   "leaf_tr": "Panel Veri Analizi",
+   "yol": "Ekonomi > Ekonometri",
+   "sim": 0.4518625736236572
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.652
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6001
+   },
+   {
+    "leaf_id": 463,
+    "leaf_tr": "Onkoloji ve Karsinogenez (Diğer)",
+    "leaf_en": "Oncology and Carcinogenesis (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5856
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5829
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5723
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.57
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5673
+   },
+   {
+    "leaf_id": 453,
+    "leaf_tr": "Kanser Genetiği",
+    "leaf_en": "Cancer Genetics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5666
+   }
+  ]
+ },
+ {
+  "topic_id": "T13077",
+  "topic_name": "Cancer-related cognitive impairment studies",
+  "keywords": [
+   "Chemotherapy",
+   "Cognitive Function",
+   "Breast Cancer",
+   "Neuropsychological Impact",
+   "Adjuvant Treatment",
+   "Cancer Survivors",
+   "Neurobiological Basis",
+   "Inflammatory Cytokines",
+   "Brain Structure",
+   "Longitudinal Study"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4521123170852661
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6583
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6318
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.6096
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5972
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5894
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5875
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5871
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5859
+   }
+  ]
+ },
+ {
+  "topic_id": "T12096",
+  "topic_name": "Ectopic Pregnancy Diagnosis and Management",
+  "keywords": [
+   "Ectopic Pregnancy",
+   "Cesarean Scar Pregnancy",
+   "Tubal Ectopic Pregnancy",
+   "Ultrasound Diagnosis",
+   "Medical Management",
+   "Risk Factors",
+   "Early Pregnancy",
+   "Methotrexate Treatment",
+   "Reproductive Outcome",
+   "Uterine Scar Implantation"
+  ],
+  "subfield": "Public Health, Environmental and Occupational Health",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2218,
+   "leaf_tr": "Yaralanmayı Önleme",
+   "yol": "Sağlık Bilimleri > Halk Sağlığı",
+   "sim": 0.4546818137168884
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.6266
+   },
+   {
+    "leaf_id": 507,
+    "leaf_tr": "Fetal Gelişim ve Tıp",
+    "leaf_en": "Foetal Development and Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5944
+   },
+   {
+    "leaf_id": 2174,
+    "leaf_tr": "Ebelik (Diğer)",
+    "leaf_en": "Midwifery (Other)",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5721
+   },
+   {
+    "leaf_id": 509,
+    "leaf_tr": "Kadın Hastalıkları ve Doğum",
+    "leaf_en": "Obstetrics and Gynaecology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5693
+   },
+   {
+    "leaf_id": 511,
+    "leaf_tr": "Üreme Tıbbı (Diğer)",
+    "leaf_en": "Reproductive Medicine (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5668
+   },
+   {
+    "leaf_id": 2173,
+    "leaf_tr": "Klinik Ebelik",
+    "leaf_en": "Clinical Midwifery",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5512
+   },
+   {
+    "leaf_id": 2161,
+    "leaf_tr": "Çocuk ve Ergen Gelişimi",
+    "leaf_en": "Child and Adolescent Development",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.5483
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5448
+   }
+  ]
+ },
+ {
+  "topic_id": "T11600",
+  "topic_name": "Brain Metastases and Treatment",
+  "keywords": [
+   "Brain Metastases",
+   "Radiosurgery",
+   "Whole-Brain Radiation Therapy",
+   "Cognitive Function",
+   "Prognostic Assessment",
+   "Blood-Brain Barrier",
+   "HER2-Positive Breast Cancer",
+   "Immunotherapy",
+   "Neurocognitive Function",
+   "Leptomeningeal Metastasis"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2270,
+   "leaf_tr": "Palyatif Bakım",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.455427348613739
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6329
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5895
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.587
+   },
+   {
+    "leaf_id": 318,
+    "leaf_tr": "Beyin ve Sinir Cerrahisi (Nöroşirurji)",
+    "leaf_en": "Brain and Nerve Surgery (Neurosurgery)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5747
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.567
+   },
+   {
+    "leaf_id": 328,
+    "leaf_tr": "Plastik, Rekonstrüktif ve Estetik Cerrahi",
+    "leaf_en": "Plastic Reconstructive and Aesthetic Surgery",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5665
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5646
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5609
+   }
+  ]
+ },
+ {
+  "topic_id": "T10754",
+  "topic_name": "Neuroendocrine Tumor Research Advances",
+  "keywords": [
+   "Neuroendocrine Tumors",
+   "Pancreatic Neuroendocrine Tumors",
+   "Somatostatin Receptor",
+   "MEN1 Syndrome",
+   "Peptide Receptor Radionuclide Therapy",
+   "Gastroenteropancreatic Neoplasms",
+   "Tumor Classification",
+   "Survival Analysis",
+   "Therapeutic Guidelines",
+   "Genetic Mutations"
+  ],
+  "subfield": "Epidemiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2196,
+   "leaf_tr": "Beslenme Epidemiyolojisi",
+   "yol": "Sağlık Bilimleri > Epidemiyoloji",
+   "sim": 0.45733314752578735
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6497
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5999
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.592
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5874
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5846
+   },
+   {
+    "leaf_id": 486,
+    "leaf_tr": "Nükleik Asit ve Proteinlerin Tıbbi Moleküler Mühendisliği",
+    "leaf_en": "Medical Molecular Engineering of Nucleic Acids and Proteins",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5791
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.577
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5741
+   }
+  ]
+ },
+ {
+  "topic_id": "T13309",
+  "topic_name": "Reliability and Agreement in Measurement",
+  "keywords": [
+   "Inter-Rater Reliability",
+   "Kappa Statistic",
+   "Agreement Measures",
+   "Observer Agreement",
+   "Statistical Methods",
+   "Reliability Analysis",
+   "Interrater Agreement",
+   "Measurement of Agreement",
+   "Methodological Issues",
+   "Validity and Reliability"
+  ],
+  "subfield": "Statistics, Probability and Uncertainty",
+  "field": "Decision Sciences",
+  "mevcut": {
+   "leaf_id": 1962,
+   "leaf_tr": "Mühendislik Uygulaması ve Eğitim (Diğer)",
+   "yol": "Mühendislik > Mühendislik Uygulaması ve Eğitim",
+   "sim": 0.45859870314598083
+  },
+  "adaylar": [
+   {
+    "leaf_id": 716,
+    "leaf_tr": "Eğitimde ve Psikolojide Ölçme Teorileri ve Uygulamaları",
+    "leaf_en": "Measurement Theories and Applications in Education and Psychology",
+    "yol": "Eğitim > Eğitimde Ölçme ve Değerlendirme",
+    "skor": 0.616
+   },
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6115
+   },
+   {
+    "leaf_id": 2154,
+    "leaf_tr": "Ölçme Eşdeğerliliği",
+    "leaf_en": "Measurement Equivalence",
+    "yol": "Psikoloji > Test, Ölçme ve Psikometri",
+    "skor": 0.6076
+   },
+   {
+    "leaf_id": 2157,
+    "leaf_tr": "Test Standarizasyonu ve Norm Geliştirme",
+    "leaf_en": "Test Standardization and Norm Development",
+    "yol": "Psikoloji > Test, Ölçme ve Psikometri",
+    "skor": 0.5798
+   },
+   {
+    "leaf_id": 718,
+    "leaf_tr": "Standart Belirleme ve Normlar",
+    "leaf_en": "Setting Standards and Norms",
+    "yol": "Eğitim > Eğitimde Ölçme ve Değerlendirme",
+    "skor": 0.577
+   },
+   {
+    "leaf_id": 2158,
+    "leaf_tr": "Test, Ölçme ve Psikometri (Diğer)",
+    "leaf_en": "Testing, Assessment and Psychometrics (Other)",
+    "yol": "Psikoloji > Test, Ölçme ve Psikometri",
+    "skor": 0.5749
+   },
+   {
+    "leaf_id": 169,
+    "leaf_tr": "Yazılım Kalitesi, Süreçler ve Metrikler",
+    "leaf_en": "Software Quality, Processes and Metrics",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Yazılım Mühendisliği",
+    "skor": 0.5735
+   },
+   {
+    "leaf_id": 719,
+    "leaf_tr": "Kültürlerarası Ölçek Uyarlama",
+    "leaf_en": "Cross-Cultural Scale Adaptation",
+    "yol": "Eğitim > Eğitimde Ölçme ve Değerlendirme",
+    "skor": 0.5707
+   }
+  ]
+ },
+ {
+  "topic_id": "T11991",
+  "topic_name": "Soft tissue tumor case studies",
+  "keywords": [
+   "Solitary Fibrous Tumor",
+   "Desmoid Tumor",
+   "NAB2-STAT6 gene fusions",
+   "Surgery",
+   "Radiation Therapy",
+   "CTNNB1 mutations",
+   "Aggressive Fibromatosis",
+   "Imatinib treatment",
+   "PDGFRB mutations",
+   "Prognostic Factors"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2243,
+   "leaf_tr": "Fiziksel Tıp ve Rehabilitasyon",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.45958659052848816
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5951
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5663
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5636
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5529
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5461
+   },
+   {
+    "leaf_id": 444,
+    "leaf_tr": "Tıbbi Genetik (Kanser Genetiği hariç)",
+    "leaf_en": "Medical Genetics (Excl. Cancer Genetics)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.5405
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5249
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5247
+   }
+  ]
+ },
+ {
+  "topic_id": "T12481",
+  "topic_name": "Digital Accessibility for Disabilities",
+  "keywords": [
+   "Web Accessibility",
+   "Disability Divide",
+   "Usability Evaluation",
+   "Accessibility Guidelines",
+   "Digital Inclusion",
+   "User Experience",
+   "E-Government Websites",
+   "Screen Reader Users",
+   "Mobile Accessibility",
+   "Social Impact"
+  ],
+  "subfield": "Human Factors and Ergonomics",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 2029,
+   "leaf_tr": "Ergonomi ve İnsan Faktörleri Yönetimi",
+   "yol": "Mühendislik > Üretim ve Endüstri Mühendisliği",
+   "sim": 0.4604976773262024
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2263,
+    "leaf_tr": "Engelli Bireyler",
+    "leaf_en": "People With Disability",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.6401
+   },
+   {
+    "leaf_id": 2180,
+    "leaf_tr": "Engelliler için Beden Eğitimi, Spor ve Fiziksel Aktivite",
+    "leaf_en": "Physical Training, Sports and Physical Activity For Disabled",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6324
+   },
+   {
+    "leaf_id": 72,
+    "leaf_tr": "Erişilebilir Bilgi İşlem",
+    "leaf_en": "Accessible Computing",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > İnsan Merkezli Bilgi İşleme",
+    "skor": 0.6282
+   },
+   {
+    "leaf_id": 14,
+    "leaf_tr": "Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri",
+    "leaf_en": "Information Systems For Sustainable Development and The Public Good",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.6225
+   },
+   {
+    "leaf_id": 2262,
+    "leaf_tr": "Dijital Sağlık",
+    "leaf_en": "Digital Health",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.6138
+   },
+   {
+    "leaf_id": 813,
+    "leaf_tr": "Özel Eğitim ve Engelli Eğitimi (Diğer)",
+    "leaf_en": "Special Education and Disability (Other)",
+    "yol": "Eğitim > Özel Eğitim ve Engelli Eğitimi",
+    "skor": 0.6128
+   },
+   {
+    "leaf_id": 7,
+    "leaf_tr": "Bilgi Sistemleri Kullanıcı Deneyimi Tasarımı ve Geliştirme",
+    "leaf_en": "Information Systems User Experience Design and Development",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.6055
+   },
+   {
+    "leaf_id": 723,
+    "leaf_tr": "Eğitimin Kültürler Arası Karşılaştırmaları:Uluslararası Sınavlar",
+    "leaf_en": "Cross-Cultural Comparisons of Education: International Examinations",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.6012
+   }
+  ]
+ },
+ {
+  "topic_id": "T11576",
+  "topic_name": "IgG4-Related and Inflammatory Diseases",
+  "keywords": [
+   "IgG4-Related Disease",
+   "Autoimmune Pancreatitis",
+   "Inflammatory Myofibroblastic Tumor",
+   "Sclerosing Cholangitis",
+   "Diagnostic Criteria",
+   "Immunoglobulin G4",
+   "Pathological Features",
+   "Rituximab Therapy",
+   "Clinical Profile",
+   "Systemic Disease"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2246,
+   "leaf_tr": "Konuşma Patolojisi",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.4608704447746277
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5506
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5448
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5325
+   },
+   {
+    "leaf_id": 343,
+    "leaf_tr": "Çocuk Metabolizma Hastalıkları",
+    "leaf_en": "Pediatric Metabolism Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5309
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5285
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5267
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5248
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5222
+   }
+  ]
+ },
+ {
+  "topic_id": "T12712",
+  "topic_name": "Myofascial pain diagnosis and treatment",
+  "keywords": [
+   "Myofascial Trigger Points",
+   "Pain Management",
+   "Dry Needling",
+   "Fascial Plasticity",
+   "Muscle Pain Syndrome",
+   "Ultrasound Technology",
+   "Botulinum Toxin",
+   "Connective Tissue",
+   "Neurobiological Explanation",
+   "Physical Therapies"
+  ],
+  "subfield": "Cell Biology",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "mevcut": {
+   "leaf_id": 217,
+   "leaf_tr": "Genotoksisite ve Sitotoksisite",
+   "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+   "sim": 0.462529718875885
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1034,
+    "leaf_tr": "Plazma Fiziği; Füzyon Plazmaları; Elektrik Deşarjları",
+    "leaf_en": "Plasma Physics; Fusion Plasmas; Electrical Discharges",
+    "yol": "Fizik > Nükleer ve Plazma Fiziği",
+    "skor": 0.5825
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5576
+   },
+   {
+    "leaf_id": 495,
+    "leaf_tr": "Tıbbi Fizyoloji (Diğer)",
+    "leaf_en": "Medical Physiology (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+    "skor": 0.5532
+   },
+   {
+    "leaf_id": 2243,
+    "leaf_tr": "Fiziksel Tıp ve Rehabilitasyon",
+    "leaf_en": "Physical Medicine and Rehabilitation",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.5442
+   },
+   {
+    "leaf_id": 494,
+    "leaf_tr": "Sistem Fizyolojisi",
+    "leaf_en": "Systems Physiology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+    "skor": 0.5435
+   },
+   {
+    "leaf_id": 1050,
+    "leaf_tr": "Tıbbi ve Biyolojik Fizik (Diğer)",
+    "leaf_en": "Medical and Biological Physics (Other)",
+    "yol": "Fizik > Tıbbi ve Biyolojik Fizik",
+    "skor": 0.541
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5407
+   },
+   {
+    "leaf_id": 2244,
+    "leaf_tr": "Fizyoterapi",
+    "leaf_en": "Physiotherapy",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.5374
+   }
+  ]
+ },
+ {
+  "topic_id": "T12352",
+  "topic_name": "Heparin-Induced Thrombocytopenia and Thrombosis",
+  "keywords": [
+   "Heparin-Induced Thrombocytopenia",
+   "Thrombosis",
+   "Vaccination",
+   "PF4 Antibodies",
+   "Immune Response",
+   "Anticoagulation Therapy",
+   "Platelet Activation",
+   "Diagnosis",
+   "Management",
+   "Clinical Features"
+  ],
+  "subfield": "Surgery",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 327,
+   "leaf_tr": "Kalp ve Damar Cerrahisi",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.46266090869903564
+  },
+  "adaylar": [
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5395
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5391
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.528
+   },
+   {
+    "leaf_id": 407,
+    "leaf_tr": "Tümör İmmünolojisi",
+    "leaf_en": "Tumour Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > İmmünoloji",
+    "skor": 0.5271
+   },
+   {
+    "leaf_id": 402,
+    "leaf_tr": "Hücresel İmmünoloji",
+    "leaf_en": "Cellular Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > İmmünoloji",
+    "skor": 0.5225
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5214
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5201
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5189
+   }
+  ]
+ },
+ {
+  "topic_id": "T12901",
+  "topic_name": "Tattoo and Body Piercing Complications",
+  "keywords": [
+   "Tattoos",
+   "Body Piercings",
+   "Medical Complications",
+   "Psychological Motivations",
+   "Risk-Taking Behaviors",
+   "Dermatological Complications",
+   "Cancer Risk",
+   "Adolescent Behavior",
+   "Social Perception",
+   "Health Risks"
+  ],
+  "subfield": "Cultural Studies",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1341,
+   "leaf_tr": "Taşınabilir Kültür Varlıklarınn Korunması ve Onarımı",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal ve Kültürel Antropoloji",
+   "sim": 0.4637531042098999
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5482
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5274
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5256
+   },
+   {
+    "leaf_id": 2120,
+    "leaf_tr": "Psikolojik danışmanlık",
+    "leaf_en": "Counselling Psychology",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.5242
+   },
+   {
+    "leaf_id": 2161,
+    "leaf_tr": "Çocuk ve Ergen Gelişimi",
+    "leaf_en": "Child and Adolescent Development",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.5241
+   },
+   {
+    "leaf_id": 2121,
+    "leaf_tr": "Psikoterapi Uygulama ve Araştırmaları",
+    "leaf_en": "Psychotherapy Practise and Research",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.521
+   },
+   {
+    "leaf_id": 2135,
+    "leaf_tr": "Kişilik ve Bireysel Farklılıklar",
+    "leaf_en": "Personality and Individual Differences",
+    "yol": "Psikoloji > Sosyal ve Kişilik Psikolojisi",
+    "skor": 0.5177
+   },
+   {
+    "leaf_id": 328,
+    "leaf_tr": "Plastik, Rekonstrüktif ve Estetik Cerrahi",
+    "leaf_en": "Plastic Reconstructive and Aesthetic Surgery",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5118
+   }
+  ]
+ },
+ {
+  "topic_id": "T11411",
+  "topic_name": "Tea Polyphenols and Effects",
+  "keywords": [
+   "Tea Polyphenols",
+   "Green Tea",
+   "Catechins",
+   "Antioxidant",
+   "Cancer Prevention",
+   "Metabolism",
+   "Cardiovascular Health",
+   "Obesity",
+   "Neuroprotection",
+   "Antimicrobial"
+  ],
+  "subfield": "Pathology and Forensic Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 426,
+   "leaf_tr": "İç Hastalıkları",
+   "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+   "sim": 0.46632063388824463
+  },
+  "adaylar": [
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5323
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5284
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5245
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5163
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5065
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5054
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5025
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5008
+   }
+  ]
+ },
+ {
+  "topic_id": "T12962",
+  "topic_name": "Nephrotoxicity and Medicinal Plants",
+  "keywords": [
+   "Aristolochic Acid",
+   "Nephropathy",
+   "Urothelial Carcinoma",
+   "Chinese Herb",
+   "Acute Interstitial Nephritis",
+   "Renal Toxicity",
+   "Mutation Signature",
+   "Environmental Carcinogen",
+   "DNA Adducts",
+   "Herbal Remedies"
+  ],
+  "subfield": "Radiology, Nuclear Medicine and Imaging",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2266,
+   "leaf_tr": "Hasta Güvenliği",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4683035910129547
+  },
+  "adaylar": [
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6133
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6038
+   },
+   {
+    "leaf_id": 3046,
+    "leaf_tr": "Tıbbi ve Aromatik Bitkiler",
+    "leaf_en": "Medicinal and Aromatic Plants",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarla Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.6011
+   },
+   {
+    "leaf_id": 2210,
+    "leaf_tr": "Tıbbi Bitkiler",
+    "leaf_en": "Medicinal Plants",
+    "yol": "Sağlık Bilimleri > Geleneksel, Tamamlayıcı ve Bütünleştirici Tıp",
+    "skor": 0.588
+   },
+   {
+    "leaf_id": 485,
+    "leaf_tr": "Nanotoksikoloji, Sağlık ve Güvenlik",
+    "leaf_en": "Nanotoxicology, Health and Safety",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5832
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.578
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5769
+   },
+   {
+    "leaf_id": 3033,
+    "leaf_tr": "Agrokimyasallar ve Biyositler (Uygulama dahil)",
+    "leaf_en": "Agrochemicals and Biocides (Incl. Application)",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarla Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.5748
+   }
+  ]
+ },
+ {
+  "topic_id": "T12747",
+  "topic_name": "Moyamoya disease diagnosis and treatment",
+  "keywords": [
+   "Moyamoya Disease",
+   "RNF213 Gene",
+   "Cerebrovascular Disease",
+   "Revascularization Surgery",
+   "Genetic Susceptibility",
+   "Neurological Complications",
+   "Pediatric Patients",
+   "Cerebral Hyperperfusion",
+   "Vascular Development",
+   "Epidemiological Features"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2246,
+   "leaf_tr": "Konuşma Patolojisi",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.46949076652526855
+  },
+  "adaylar": [
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5326
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5123
+   },
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.4989
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.4984
+   },
+   {
+    "leaf_id": 338,
+    "leaf_tr": "Çocuk Genetik Hastalıkları",
+    "leaf_en": "Pediatric Genetic Illnesses",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.4966
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.4953
+   },
+   {
+    "leaf_id": 343,
+    "leaf_tr": "Çocuk Metabolizma Hastalıkları",
+    "leaf_en": "Pediatric Metabolism Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.493
+   },
+   {
+    "leaf_id": 453,
+    "leaf_tr": "Kanser Genetiği",
+    "leaf_en": "Cancer Genetics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.4877
+   }
+  ]
+ },
+ {
+  "topic_id": "T12393",
+  "topic_name": "Workplace Spirituality and Leadership",
+  "keywords": [
+   "Spiritual Leadership",
+   "Workplace Spirituality",
+   "Calling and Vocation",
+   "Organizational Performance",
+   "Employee Well-being",
+   "Career Development",
+   "Religiosity",
+   "Ethical Behavior",
+   "Leadership Theory",
+   "Employee Engagement"
+  ],
+  "subfield": "Demography",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1203,
+   "leaf_tr": "Nüfus Eğilimleri ve Politikaları",
+   "yol": "Sosyal ve Beşeri Bilimler > Demografi",
+   "sim": 0.47294119000434875
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2648,
+    "leaf_tr": "İşyeri Refahı ve Çalışma Hayatının Kalitesi",
+    "leaf_en": "Workplace Wellbeing and Quality of Working Life",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.6824
+   },
+   {
+    "leaf_id": 2645,
+    "leaf_tr": "İş ve İşyeri Sağlığı ve Güvenliği",
+    "leaf_en": "Occupation and Workplace Health and Safety",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.6529
+   },
+   {
+    "leaf_id": 2652,
+    "leaf_tr": "Kurumsal Sosyal Sorumluluk",
+    "leaf_en": "Corporate Social Responsibility",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.6388
+   },
+   {
+    "leaf_id": 2744,
+    "leaf_tr": "Yönetimde Kurumsal Sosyal Sorumluluk",
+    "leaf_en": "Corporate Social Responsibility in Management",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.638
+   },
+   {
+    "leaf_id": 2653,
+    "leaf_tr": "Sanayi ve Çalışan İlişkileri",
+    "leaf_en": "Industrial and Employee Relations",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.6374
+   },
+   {
+    "leaf_id": 2730,
+    "leaf_tr": "Liderlik",
+    "leaf_en": "Leadership",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.6326
+   },
+   {
+    "leaf_id": 2163,
+    "leaf_tr": "Endüstriyel ve Örgütsel Psikoloji (İnsan Faktörleri Dahil)",
+    "leaf_en": "Industrial and Organisational Psychology (Incl. Human Factors)",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.6293
+   },
+   {
+    "leaf_id": 731,
+    "leaf_tr": "Eğitimde Liderlik",
+    "leaf_en": "Leadership in Education",
+    "yol": "Eğitim > Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi",
+    "skor": 0.6277
+   }
+  ]
+ },
+ {
+  "topic_id": "T11805",
+  "topic_name": "Agricultural economics and policies",
+  "keywords": [
+   "Agricultural Economics",
+   "Rural Development",
+   "Sustainable Agriculture",
+   "Farm Management",
+   "European Agricultural Policy",
+   "Environmental Impact",
+   "Agribusiness",
+   "Rural Sociology",
+   "Food Logistics",
+   "Financial Structure"
+  ],
+  "subfield": "Safety Research",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1305,
+   "leaf_tr": "Sosyal Program Değerlendirmesi",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.4743201434612274
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2995,
+    "leaf_tr": "Sürdürülebilir Tarımsal Kalkınma",
+    "leaf_en": "Sustainable Agricultural Development",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.7635
+   },
+   {
+    "leaf_id": 2996,
+    "leaf_tr": "Tarım Politikaları",
+    "leaf_en": "Agricultural Policy",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.7622
+   },
+   {
+    "leaf_id": 3006,
+    "leaf_tr": "Çiftlik Yönetimi, Kırsal Yönetim ve Tarımsal İşletme",
+    "leaf_en": "Farm Management, Rural Management and Agribusiness",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.7344
+   },
+   {
+    "leaf_id": 3001,
+    "leaf_tr": "Tarım Ekonomisi (Diğer)",
+    "leaf_en": "Agricultural Economics (Other)",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.7339
+   },
+   {
+    "leaf_id": 3008,
+    "leaf_tr": "Tarım Sistemleri Analizi ve Modellemesi",
+    "leaf_en": "Agricultural Systems Analysis and Modelling",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.7336
+   },
+   {
+    "leaf_id": 2999,
+    "leaf_tr": "Tarım Ticareti",
+    "leaf_en": "Agricultural Trade",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.7144
+   },
+   {
+    "leaf_id": 2997,
+    "leaf_tr": "Tarımsal Yayım ve Haberleşme",
+    "leaf_en": "Agricultural Extension and Communication",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.7112
+   },
+   {
+    "leaf_id": 3011,
+    "leaf_tr": "Tarımsal Mekansal Analiz ve Modelleme",
+    "leaf_en": "Agricultural Spatial Analysis and Modelling",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.7107
+   }
+  ]
+ },
+ {
+  "topic_id": "T10900",
+  "topic_name": "Listeria monocytogenes in Food Safety",
+  "keywords": [
+   "Listeria monocytogenes",
+   "foodborne illness",
+   "pathogenicity",
+   "fresh produce",
+   "virulence determinants",
+   "UV radiation",
+   "bacterial contamination",
+   "food safety",
+   "outbreaks",
+   "microbial inactivation"
+  ],
+  "subfield": "Biotechnology",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "mevcut": {
+   "leaf_id": 239,
+   "leaf_tr": "Endüstriyel Mikrobiyoloji",
+   "yol": "Biyoloji > Endüstriyel Biyoteknoloji",
+   "sim": 0.47443100810050964
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2929,
+    "leaf_tr": "Gıda Güvenliği, İzlenebilirliği, Sertifikasyonu ve Özgünlüğü",
+    "leaf_en": "Food Safety, Traceability, Certification and Authenticity",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Gıda Bilimleri",
+    "skor": 0.5895
+   },
+   {
+    "leaf_id": 2920,
+    "leaf_tr": "Pestisititler ve Toksikoloji",
+    "leaf_en": "Pesticides and Toxicology",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Bitki Koruma",
+    "skor": 0.5681
+   },
+   {
+    "leaf_id": 2931,
+    "leaf_tr": "Gıda Mikrobiyolojisi",
+    "leaf_en": "Food Microbiology",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Gıda Bilimleri",
+    "skor": 0.5584
+   },
+   {
+    "leaf_id": 2984,
+    "leaf_tr": "Balık Zararlıları ve Hastalıkları",
+    "leaf_en": "Fish Pests and Diseases",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Sucul Kültür ve Balıkçılık",
+    "skor": 0.5531
+   },
+   {
+    "leaf_id": 309,
+    "leaf_tr": "Gıda Özellikleri",
+    "leaf_en": "Food Properties",
+    "yol": "Biyomedikal ve Klinik Bilimler > Beslenme ve Diyetetik",
+    "skor": 0.5521
+   },
+   {
+    "leaf_id": 2932,
+    "leaf_tr": "Gıda Sürdürülebilirliği",
+    "leaf_en": "Food Sustainability",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Gıda Bilimleri",
+    "skor": 0.5512
+   },
+   {
+    "leaf_id": 485,
+    "leaf_tr": "Nanotoksikoloji, Sağlık ve Güvenlik",
+    "leaf_en": "Nanotoxicology, Health and Safety",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.55
+   },
+   {
+    "leaf_id": 335,
+    "leaf_tr": "Çocuk Bulaşıcı Hastalıkları",
+    "leaf_en": "Pediatric Infectious Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5484
+   }
+  ]
+ },
+ {
+  "topic_id": "T12463",
+  "topic_name": "Amoebic Infections and Treatments",
+  "keywords": [
+   "Entamoeba histolytica",
+   "pyogenic liver abscess",
+   "diagnosis",
+   "treatment",
+   "pathogenesis",
+   "laboratory diagnosis",
+   "cysteine proteases",
+   "epidemiology",
+   "percutaneous drainage",
+   "immune response"
+  ],
+  "subfield": "Infectious Diseases",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2220,
+   "leaf_tr": "Sağlık Okuryazarlığı",
+   "yol": "Sağlık Bilimleri > Halk Sağlığı",
+   "sim": 0.4771159589290619
+  },
+  "adaylar": [
+   {
+    "leaf_id": 478,
+    "leaf_tr": "Tıbbi Biyokimya - Lipidler",
+    "leaf_en": "Medical Biochemistry - Lipids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5979
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5874
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.581
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5755
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5726
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5715
+   },
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5692
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5686
+   }
+  ]
+ },
+ {
+  "topic_id": "T11238",
+  "topic_name": "Simulation-Based Education in Healthcare",
+  "keywords": [
+   "Simulation",
+   "Medical Education",
+   "Debriefing",
+   "Clinical Judgment",
+   "High-Fidelity Simulations",
+   "Team Training",
+   "Mastery Learning",
+   "Patient Safety",
+   "Non-Technical Skills",
+   "Virtual Patients"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 495,
+   "leaf_tr": "Tıbbi Fizyoloji (Diğer)",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.4772733151912689
+  },
+  "adaylar": [
+   {
+    "leaf_id": 795,
+    "leaf_tr": "Sağlık Bilimleri Eğitimi ve Program Geliştirme: Tıp, Hemşirelik ve Sağlık Bilimleri",
+    "leaf_en": "Health Sciences Education and Development of Programs: Medicine, Nursing and Health Sciences",
+    "yol": "Eğitim > Alan Eğitimleri",
+    "skor": 0.6994
+   },
+   {
+    "leaf_id": 2282,
+    "leaf_tr": "Tıp Eğitimi",
+    "leaf_en": "Medical Education",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.6679
+   },
+   {
+    "leaf_id": 724,
+    "leaf_tr": "Similasyon çalışmaları",
+    "leaf_en": "Similation Study",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.6575
+   },
+   {
+    "leaf_id": 2283,
+    "leaf_tr": "Uygulama Bilimi ve Değerlendirme",
+    "leaf_en": "Implementation Science and Evaluation",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.6475
+   },
+   {
+    "leaf_id": 725,
+    "leaf_tr": "Eğitimde Ölçme ve Değerlendirme (Diğer)",
+    "leaf_en": "Measurement and Evaluation in Education (Other)",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.644
+   },
+   {
+    "leaf_id": 2266,
+    "leaf_tr": "Hasta Güvenliği",
+    "leaf_en": "Patient Safety",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.6421
+   },
+   {
+    "leaf_id": 772,
+    "leaf_tr": "STEM Eğitimi",
+    "leaf_en": "STEM Education",
+    "yol": "Eğitim > Fen ve Matematik Alanları Eğitimi",
+    "skor": 0.6419
+   },
+   {
+    "leaf_id": 723,
+    "leaf_tr": "Eğitimin Kültürler Arası Karşılaştırmaları:Uluslararası Sınavlar",
+    "leaf_en": "Cross-Cultural Comparisons of Education: International Examinations",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.6413
+   }
+  ]
+ },
+ {
+  "topic_id": "T13761",
+  "topic_name": "HIV/AIDS oral health manifestations",
+  "keywords": [
+   "HIV",
+   "oral manifestations",
+   "highly active antiretroviral therapy",
+   "noma",
+   "opportunistic infections",
+   "CD4 count",
+   "oral warts",
+   "periodontal disease",
+   "candidiasis",
+   "immune suppression"
+  ],
+  "subfield": "Public Health, Environmental and Occupational Health",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2220,
+   "leaf_tr": "Sağlık Okuryazarlığı",
+   "yol": "Sağlık Bilimleri > Halk Sağlığı",
+   "sim": 0.4774782061576843
+  },
+  "adaylar": [
+   {
+    "leaf_id": 362,
+    "leaf_tr": "Oral Tıp ve Patoloji",
+    "leaf_en": "Oral Medicine and Pathology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5811
+   },
+   {
+    "leaf_id": 355,
+    "leaf_tr": "Ağız, Diş ve Çene Radyolojisi",
+    "leaf_en": "Oral and Maxillofacial Radiology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5604
+   },
+   {
+    "leaf_id": 370,
+    "leaf_tr": "Toplum Ağız ve Diş Sağlığı",
+    "leaf_en": "Dental Public Health",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5497
+   },
+   {
+    "leaf_id": 361,
+    "leaf_tr": "Oral İmplantoloji",
+    "leaf_en": "Oral Implantology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5456
+   },
+   {
+    "leaf_id": 367,
+    "leaf_tr": "Restoratif Diş Tedavisi",
+    "leaf_en": "Restorative Dentistry",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5443
+   },
+   {
+    "leaf_id": 2246,
+    "leaf_tr": "Konuşma Patolojisi",
+    "leaf_en": "Speech Pathology",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.5415
+   },
+   {
+    "leaf_id": 358,
+    "leaf_tr": "Diş Terapötikleri, Farmakoloji ve Toksikoloji",
+    "leaf_en": "Dental Therapeutics, Pharmacology and Toxicology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5383
+   },
+   {
+    "leaf_id": 363,
+    "leaf_tr": "Ortodonti ve Dentofasiyal Ortopedi",
+    "leaf_en": "Orthodontics and Dentofacial Orthopaedics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Diş Hekimliği",
+    "skor": 0.5347
+   }
+  ]
+ },
+ {
+  "topic_id": "T11811",
+  "topic_name": "Cutaneous lymphoproliferative disorders research",
+  "keywords": [
+   "Cutaneous Lymphomas",
+   "Mycosis Fungoides",
+   "Sézary Syndrome",
+   "EORTC Classification",
+   "T-Cell Lymphoma",
+   "CD30+ Lymphoproliferative Disorders",
+   "Primary Cutaneous Lymphomas",
+   "Bexarotene Treatment",
+   "Prognostic Factors",
+   "Clinical End Points"
+  ],
+  "subfield": "Dermatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.47758767008781433
+  },
+  "adaylar": [
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5769
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5648
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5619
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5504
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5493
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5451
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5432
+   },
+   {
+    "leaf_id": 478,
+    "leaf_tr": "Tıbbi Biyokimya - Lipidler",
+    "leaf_en": "Medical Biochemistry - Lipids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5422
+   }
+  ]
+ },
+ {
+  "topic_id": "T11873",
+  "topic_name": "PAPR reduction in OFDM",
+  "keywords": [
+   "OFDM",
+   "Multicarrier Transmission",
+   "PAPR Reduction",
+   "5G Networks",
+   "Waveform Design",
+   "Filter Bank Modulation",
+   "Nonlinear Distortion",
+   "Channel Estimation",
+   "Orthogonal Time Frequency Space Modulation",
+   "Spectral Efficiency"
+  ],
+  "subfield": "Electrical and Electronic Engineering",
+  "field": "Engineering",
+  "mevcut": {
+   "leaf_id": 1750,
+   "leaf_tr": "Elektrik Enerjisi Taşıma, Şebeke ve Sistemleri",
+   "yol": "Mühendislik > Elektrik Mühendisliği",
+   "sim": 0.47823566198349
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1798,
+    "leaf_tr": "Kablosuz Haberleşme Sistemleri ve Teknolojileri (Mikro Dalga ve Milimetrik Dalga dahil)",
+    "leaf_en": "Wireless Communication Systems and Technologies (Incl. Microwave and Millimetrewave)",
+    "yol": "Mühendislik > İletişim Mühendisliği",
+    "skor": 0.5105
+   },
+   {
+    "leaf_id": 1008,
+    "leaf_tr": "Fotonik, Optoelektronik ve Optik İletişim",
+    "leaf_en": "Photonics, Optoelectronics and Optical Communications",
+    "yol": "Fizik > Atomik, Moleküler ve Optik Fizik",
+    "skor": 0.5067
+   },
+   {
+    "leaf_id": 1062,
+    "leaf_tr": "Yoğun Madde Modellemesi ve Yoğunluk Fonksiyonel Teorisi",
+    "leaf_en": "Condensed Matter Modelling and Density Functional Theory",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.4931
+   },
+   {
+    "leaf_id": 1061,
+    "leaf_tr": "Yoğun Madde Karakterizasyon Tekniği Geliştirme",
+    "leaf_en": "Condensed Matter Characterisation Technique Development",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.4874
+   },
+   {
+    "leaf_id": 1797,
+    "leaf_tr": "Fiber Optik Haberleşme Sistemleri ve Teknolojileri",
+    "leaf_en": "Optical Fibre Communication Systems and Technologies",
+    "yol": "Mühendislik > İletişim Mühendisliği",
+    "skor": 0.4872
+   },
+   {
+    "leaf_id": 1063,
+    "leaf_tr": "Yoğun Maddenin Elektronik ve Manyetik Özellikleri; Süperiletkenlik",
+    "leaf_en": "Electronic and Magnetic Properties of Condensed Matter; Superconductivity",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.4869
+   },
+   {
+    "leaf_id": 1034,
+    "leaf_tr": "Plazma Fiziği; Füzyon Plazmaları; Elektrik Deşarjları",
+    "leaf_en": "Plasma Physics; Fusion Plasmas; Electrical Discharges",
+    "yol": "Fizik > Nükleer ve Plazma Fiziği",
+    "skor": 0.4855
+   },
+   {
+    "leaf_id": 1007,
+    "leaf_tr": "Doğrusal Olmayan Optik ve Spektroskopi",
+    "leaf_en": "Nonlinear Optics and Spectroscopy",
+    "yol": "Fizik > Atomik, Moleküler ve Optik Fizik",
+    "skor": 0.4818
+   }
+  ]
+ },
+ {
+  "topic_id": "T11934",
+  "topic_name": "Syphilis Diagnosis and Treatment",
+  "keywords": [
+   "Syphilis",
+   "Neurosyphilis",
+   "HIV Coinfection",
+   "Pregnancy Outcomes",
+   "Antibiotic Resistance",
+   "Global Epidemiology",
+   "Point-of-Care Testing",
+   "Maternal Transmission",
+   "Ocular Manifestations",
+   "Immunopathogenesis"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 491,
+   "leaf_tr": "Fizyopatoloji",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.47826558351516724
+  },
+  "adaylar": [
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5808
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5634
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.559
+   },
+   {
+    "leaf_id": 446,
+    "leaf_tr": "Venereoloji (Cinsel Yolla Bulaşan Hastalık Bilimi)",
+    "leaf_en": "Venereology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.5495
+   },
+   {
+    "leaf_id": 507,
+    "leaf_tr": "Fetal Gelişim ve Tıp",
+    "leaf_en": "Foetal Development and Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5473
+   },
+   {
+    "leaf_id": 405,
+    "leaf_tr": "Nakil İmmünolojisi",
+    "leaf_en": "Transplantation Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > İmmünoloji",
+    "skor": 0.5446
+   },
+   {
+    "leaf_id": 398,
+    "leaf_tr": "Göz Hastalıkları ve Göz Ölçümleri (Diğer)",
+    "leaf_en": "Ophthalmology and Optometry (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Göz Hastalıkları ve Göz Ölçümleri",
+    "skor": 0.5383
+   },
+   {
+    "leaf_id": 217,
+    "leaf_tr": "Genotoksisite ve Sitotoksisite",
+    "leaf_en": "Genotoxicity and Cytotoxicity",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.537
+   }
+  ]
+ },
+ {
+  "topic_id": "T12055",
+  "topic_name": "Boron Compounds in Chemistry",
+  "keywords": [
+   "Boron Neutron Capture Therapy",
+   "Carboranes",
+   "Boron Clusters",
+   "Medicinal Chemistry",
+   "Cancer Treatment",
+   "Drug Design",
+   "Luminescent Materials",
+   "Metallacarboranes",
+   "Chemical Synthesis",
+   "Biological Applications"
+  ],
+  "subfield": "Radiology, Nuclear Medicine and Imaging",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2277,
+   "leaf_tr": "Sağlık Sistemleri",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.47958871722221375
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6002
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5934
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.591
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5902
+   },
+   {
+    "leaf_id": 1495,
+    "leaf_tr": "Biyomoleküler Modelleme ve Tasarım",
+    "leaf_en": "Biomolecular Modelling and Design",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5887
+   },
+   {
+    "leaf_id": 1500,
+    "leaf_tr": "Tıbbi ve Biyomoleküler Kimya (Diğer)",
+    "leaf_en": "Medicinal and Biomolecular Chemistry (Other)",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5765
+   },
+   {
+    "leaf_id": 1861,
+    "leaf_tr": "Karbon Yakalama Mühendisliği (Sekestrasyon/Ayırma) Hariç)",
+    "leaf_en": "Carbon Capture Engineering (Excl. Sequestration)",
+    "yol": "Mühendislik > Kimya Mühendisliği",
+    "skor": 0.5734
+   },
+   {
+    "leaf_id": 1462,
+    "leaf_tr": "Metal Küme Kimyası",
+    "leaf_en": "Metal Cluster Chemistry",
+    "yol": "Kimya > İnorganik Kimya",
+    "skor": 0.5594
+   }
+  ]
+ },
+ {
+  "topic_id": "T12049",
+  "topic_name": "Tuberous Sclerosis Complex Research",
+  "keywords": [
+   "Tuberous Sclerosis Complex",
+   "Lymphangioleiomyomatosis",
+   "Angiomyolipoma",
+   "mTOR Inhibitors",
+   "Neurological Manifestations",
+   "Genetic Mutations",
+   "Epilepsy",
+   "Diagnostic Criteria",
+   "Hamartin and Tuberin Proteins",
+   "Cognitive Impairment"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 495,
+   "leaf_tr": "Tıbbi Fizyoloji (Diğer)",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.4805947244167328
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5054
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5052
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.4968
+   },
+   {
+    "leaf_id": 444,
+    "leaf_tr": "Tıbbi Genetik (Kanser Genetiği hariç)",
+    "leaf_en": "Medical Genetics (Excl. Cancer Genetics)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.4968
+   },
+   {
+    "leaf_id": 269,
+    "leaf_tr": "Moleküler Evrim",
+    "leaf_en": "Molecular Evolution",
+    "yol": "Biyoloji > Genetik",
+    "skor": 0.496
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.4873
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.4844
+   },
+   {
+    "leaf_id": 795,
+    "leaf_tr": "Sağlık Bilimleri Eğitimi ve Program Geliştirme: Tıp, Hemşirelik ve Sağlık Bilimleri",
+    "leaf_en": "Health Sciences Education and Development of Programs: Medicine, Nursing and Health Sciences",
+    "yol": "Eğitim > Alan Eğitimleri",
+    "skor": 0.4828
+   }
+  ]
+ },
+ {
+  "topic_id": "T11149",
+  "topic_name": "Veterinary Oncology Research",
+  "keywords": [
+   "Canine Cancer",
+   "Comparative Oncology",
+   "Translational Research",
+   "Tumor Models",
+   "Cancer Treatment",
+   "Molecular Pathology",
+   "Tasmanian Devil Facial Tumor Disease",
+   "Histological Grading",
+   "Immunotherapy",
+   "Genomic Analysis"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2283,
+   "leaf_tr": "Uygulama Bilimi ve Değerlendirme",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4810030460357666
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6385
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6307
+   },
+   {
+    "leaf_id": 286,
+    "leaf_tr": "Hayvan Hücresi ve Moleküler Biyoloji",
+    "leaf_en": "Animal Cell and Molecular Biology",
+    "yol": "Biyoloji > Hayvan Bilimi",
+    "skor": 0.6219
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6197
+   },
+   {
+    "leaf_id": 453,
+    "leaf_tr": "Kanser Genetiği",
+    "leaf_en": "Cancer Genetics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6109
+   },
+   {
+    "leaf_id": 287,
+    "leaf_tr": "Hayvan İmmünolojisi",
+    "leaf_en": "Animal Immunology",
+    "yol": "Biyoloji > Hayvan Bilimi",
+    "skor": 0.6094
+   },
+   {
+    "leaf_id": 407,
+    "leaf_tr": "Tümör İmmünolojisi",
+    "leaf_en": "Tumour Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > İmmünoloji",
+    "skor": 0.6087
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6086
+   }
+  ]
+ },
+ {
+  "topic_id": "T12265",
+  "topic_name": "Gun Ownership and Violence Research",
+  "keywords": [
+   "Firearm Violence",
+   "Gun Ownership",
+   "Suicide Prevention",
+   "Youth Violence",
+   "Mass Shootings",
+   "Public Health",
+   "Firearm Legislation",
+   "Injury Prevention",
+   "Mental Health",
+   "Homicide Rates"
+  ],
+  "subfield": "Health",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1302,
+   "leaf_tr": "Aile Kaynakları Eğitimi",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.48103293776512146
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1250,
+    "leaf_tr": "Polis ve İç Güvenlik Araştırmaları",
+    "leaf_en": "Police and Internal Security Studies",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5546
+   },
+   {
+    "leaf_id": 1257,
+    "leaf_tr": "Teknoloji, Suç ve Gözetim",
+    "leaf_en": "Technology, Crime and Surveillance",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5477
+   },
+   {
+    "leaf_id": 716,
+    "leaf_tr": "Eğitimde ve Psikolojide Ölçme Teorileri ve Uygulamaları",
+    "leaf_en": "Measurement Theories and Applications in Education and Psychology",
+    "yol": "Eğitim > Eğitimde Ölçme ve Değerlendirme",
+    "skor": 0.5468
+   },
+   {
+    "leaf_id": 1090,
+    "leaf_tr": "Hukuk Teorisi, İçtihat ve Hukuki Yorum",
+    "leaf_en": "Legal Theory, Jurisprudence and Legal Interpretation",
+    "yol": "Hukuk ve Yasal Çalışmalar > Hukuk",
+    "skor": 0.5426
+   },
+   {
+    "leaf_id": 2645,
+    "leaf_tr": "İş ve İşyeri Sağlığı ve Güvenliği",
+    "leaf_en": "Occupation and Workplace Health and Safety",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.5405
+   },
+   {
+    "leaf_id": 1255,
+    "leaf_tr": "Suçun Nedenleri ve Önlenmesi",
+    "leaf_en": "Causes and Prevention of Crime",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5403
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5352
+   },
+   {
+    "leaf_id": 2145,
+    "leaf_tr": "Madde Bağımlılığı",
+    "leaf_en": "Subtance Abuse",
+    "yol": "Psikoloji > Sosyal ve Kişilik Psikolojisi",
+    "skor": 0.5326
+   }
+  ]
+ },
+ {
+  "topic_id": "T13927",
+  "topic_name": "Cyberloafing and Workplace Behavior",
+  "keywords": [
+   "Cyberloafing",
+   "Workplace",
+   "Internet Use",
+   "Organizational Justice",
+   "Employee Behavior",
+   "Personal Web Usage",
+   "Job Attitudes",
+   "Deterrence Measures",
+   "Social Media Use",
+   "Employee Productivity"
+  ],
+  "subfield": "Demography",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1203,
+   "leaf_tr": "Nüfus Eğilimleri ve Politikaları",
+   "yol": "Sosyal ve Beşeri Bilimler > Demografi",
+   "sim": 0.48172205686569214
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2648,
+    "leaf_tr": "İşyeri Refahı ve Çalışma Hayatının Kalitesi",
+    "leaf_en": "Workplace Wellbeing and Quality of Working Life",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.6255
+   },
+   {
+    "leaf_id": 2736,
+    "leaf_tr": "Örgütsel Davranış",
+    "leaf_en": "Organisational Behaviour",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.5848
+   },
+   {
+    "leaf_id": 2745,
+    "leaf_tr": "Strateji, Yönetim ve Örgütsel Davranış (Diğer)",
+    "leaf_en": "Strategy, Management and Organisational Behaviour (Other)",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.5839
+   },
+   {
+    "leaf_id": 2130,
+    "leaf_tr": "Çalışma Psikolojisi",
+    "leaf_en": "Labor Psychology",
+    "yol": "Psikoloji > Sosyal ve Kişilik Psikolojisi",
+    "skor": 0.5794
+   },
+   {
+    "leaf_id": 2645,
+    "leaf_tr": "İş ve İşyeri Sağlığı ve Güvenliği",
+    "leaf_en": "Occupation and Workplace Health and Safety",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.5785
+   },
+   {
+    "leaf_id": 2744,
+    "leaf_tr": "Yönetimde Kurumsal Sosyal Sorumluluk",
+    "leaf_en": "Corporate Social Responsibility in Management",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.5769
+   },
+   {
+    "leaf_id": 2653,
+    "leaf_tr": "Sanayi ve Çalışan İlişkileri",
+    "leaf_en": "Industrial and Employee Relations",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.5712
+   },
+   {
+    "leaf_id": 2647,
+    "leaf_tr": "İstihdam Eşitliği ve Çeşitliliği",
+    "leaf_en": "Employment Equity and Diversity",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "skor": 0.5711
+   }
+  ]
+ },
+ {
+  "topic_id": "T12587",
+  "topic_name": "Gestational Trophoblastic Disease Studies",
+  "keywords": [
+   "Gestational Trophoblastic Disease",
+   "Hydatidiform Mole",
+   "Choriocarcinoma",
+   "Trophoblastic Tumor",
+   "Molar Pregnancy",
+   "Placental Site Trophoblastic Tumor",
+   "Genetic and Epigenetic Analysis",
+   "Chemotherapy",
+   "Immunohistochemistry",
+   "Prenatal Diagnosis"
+  ],
+  "subfield": "Public Health, Environmental and Occupational Health",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2217,
+   "leaf_tr": "Toplum Çocuk Sağlığı",
+   "yol": "Sağlık Bilimleri > Halk Sağlığı",
+   "sim": 0.4830353260040283
+  },
+  "adaylar": [
+   {
+    "leaf_id": 339,
+    "leaf_tr": "Çocuk Göğüs Hastalıkları",
+    "leaf_en": "Pediatric Chest Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5947
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5732
+   },
+   {
+    "leaf_id": 343,
+    "leaf_tr": "Çocuk Metabolizma Hastalıkları",
+    "leaf_en": "Pediatric Metabolism Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.573
+   },
+   {
+    "leaf_id": 425,
+    "leaf_tr": "Göğüs Hastalıkları",
+    "leaf_en": "Chest Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.5725
+   },
+   {
+    "leaf_id": 338,
+    "leaf_tr": "Çocuk Genetik Hastalıkları",
+    "leaf_en": "Pediatric Genetic Illnesses",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5714
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5644
+   },
+   {
+    "leaf_id": 507,
+    "leaf_tr": "Fetal Gelişim ve Tıp",
+    "leaf_en": "Foetal Development and Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.563
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5613
+   }
+  ]
+ },
+ {
+  "topic_id": "T12411",
+  "topic_name": "Shoulder and Clavicle Injuries",
+  "keywords": [
+   "Clavicle Fractures",
+   "Acromioclavicular Joint",
+   "Nonoperative Treatment",
+   "Surgical Management",
+   "Epidemiology",
+   "Coracoclavicular Ligament Reconstruction",
+   "Midshaft Fractures",
+   "Anatomical Reconstruction",
+   "Biomechanical Evaluation",
+   "Complications"
+  ],
+  "subfield": "Epidemiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2195,
+   "leaf_tr": "Başlıca Küresel Hastalık Yükleri",
+   "yol": "Sağlık Bilimleri > Epidemiyoloji",
+   "sim": 0.4836113750934601
+  },
+  "adaylar": [
+   {
+    "leaf_id": 328,
+    "leaf_tr": "Plastik, Rekonstrüktif ve Estetik Cerrahi",
+    "leaf_en": "Plastic Reconstructive and Aesthetic Surgery",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5519
+   },
+   {
+    "leaf_id": 318,
+    "leaf_tr": "Beyin ve Sinir Cerrahisi (Nöroşirurji)",
+    "leaf_en": "Brain and Nerve Surgery (Neurosurgery)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5301
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5258
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.524
+   },
+   {
+    "leaf_id": 414,
+    "leaf_tr": "Kardiyovasküler Tıp ve Hematoloji (Diğer)",
+    "leaf_en": "Cardiovascular Medicine and Haematology (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5234
+   },
+   {
+    "leaf_id": 324,
+    "leaf_tr": "Göğüs Cerrahisi",
+    "leaf_en": "Thoracic Surgery",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.521
+   },
+   {
+    "leaf_id": 1244,
+    "leaf_tr": "Islah Teorisi, Suçlu Tedavisi ve Rehabilitasyon",
+    "leaf_en": "Correctional Theory, Offender Treatment and Rehabilitation",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5209
+   },
+   {
+    "leaf_id": 317,
+    "leaf_tr": "Ağız, Yüz ve Çene Cerrahisi",
+    "leaf_en": "Facial Plastic Surgery",
+    "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+    "skor": 0.5208
+   }
+  ]
+ },
+ {
+  "topic_id": "T13962",
+  "topic_name": "Omental and Epiploic Conditions",
+  "keywords": [
+   "Omental Infarction",
+   "Epiploic Appendagitis",
+   "CT Diagnosis",
+   "Abdominal Pain",
+   "Imaging Manifestations",
+   "Pediatric Patients",
+   "Surgical Management",
+   "Radiologic Features",
+   "Conservative Treatment",
+   "Anatomical Study"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2251,
+   "leaf_tr": "Protez ve Ortez",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.484080970287323
+  },
+  "adaylar": [
+   {
+    "leaf_id": 342,
+    "leaf_tr": "Çocuk Kardiyolojisi",
+    "leaf_en": "Pediatric Cardiology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5995
+   },
+   {
+    "leaf_id": 340,
+    "leaf_tr": "Çocuk Hematolojisi ve Onkolojisi",
+    "leaf_en": "Pediatric Hematology and Oncology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5698
+   },
+   {
+    "leaf_id": 346,
+    "leaf_tr": "Çocuk Romatolojisi",
+    "leaf_en": "Pediatric Rheumatology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5649
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5642
+   },
+   {
+    "leaf_id": 336,
+    "leaf_tr": "Çocuk Endokrinolojisi",
+    "leaf_en": "Pediatric Endocrinology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5631
+   },
+   {
+    "leaf_id": 339,
+    "leaf_tr": "Çocuk Göğüs Hastalıkları",
+    "leaf_en": "Pediatric Chest Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5517
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.551
+   },
+   {
+    "leaf_id": 334,
+    "leaf_tr": "Çocuk Acil",
+    "leaf_en": "Pediatric Emergency",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5478
+   }
+  ]
+ },
+ {
+  "topic_id": "T13677",
+  "topic_name": "Magnolia and Illicium research",
+  "keywords": [
+   "Honokiol",
+   "Magnolia Family",
+   "Anticancer",
+   "Neuroprotective",
+   "Anti-inflammatory",
+   "Antioxidative",
+   "Apoptosis Induction",
+   "Angiogenesis Inhibition",
+   "Chemotherapy Candidate",
+   "Natural Product"
+  ],
+  "subfield": "Rehabilitation",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2252,
+   "leaf_tr": "Rehabilitasyon",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.48429638147354126
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5175
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5122
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5099
+   },
+   {
+    "leaf_id": 1479,
+    "leaf_tr": "Doğal Ürünler ve Biyoaktif Bileşikler",
+    "leaf_en": "Natural Products and Bioactive Compounds",
+    "yol": "Kimya > Organik Kimya",
+    "skor": 0.5057
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.4994
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.4984
+   },
+   {
+    "leaf_id": 1498,
+    "leaf_tr": "Moleküler İlaç",
+    "leaf_en": "Molecular Medicine",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.4979
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.4972
+   }
+  ]
+ },
+ {
+  "topic_id": "T10329",
+  "topic_name": "Thyroid Cancer Diagnosis and Treatment",
+  "keywords": [
+   "Thyroid Nodules",
+   "Differentiated Thyroid Cancer",
+   "Management Guidelines",
+   "Thyroid Carcinoma",
+   "BRAF Mutation",
+   "Ultrasound",
+   "Radioactive Iodine Therapy",
+   "Molecular Genetics",
+   "Medullary Thyroid Cancer",
+   "Fine-Needle Aspiration"
+  ],
+  "subfield": "Endocrinology, Diabetes and Metabolism",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 479,
+   "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+   "sim": 0.4857046604156494
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.659
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6154
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6076
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5942
+   },
+   {
+    "leaf_id": 444,
+    "leaf_tr": "Tıbbi Genetik (Kanser Genetiği hariç)",
+    "leaf_en": "Medical Genetics (Excl. Cancer Genetics)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.593
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5928
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5841
+   },
+   {
+    "leaf_id": 463,
+    "leaf_tr": "Onkoloji ve Karsinogenez (Diğer)",
+    "leaf_en": "Oncology and Carcinogenesis (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5831
+   }
+  ]
+ },
+ {
+  "topic_id": "T10151",
+  "topic_name": "Hepatitis C virus research",
+  "keywords": [
+   "Hepatitis C Virus",
+   "Treatment",
+   "Ribavirin",
+   "Interferon",
+   "Viral Clearance",
+   "Genetic Variation",
+   "Epidemiology",
+   "Liver Disease",
+   "Immune Response",
+   "Antiviral Therapy"
+  ],
+  "subfield": "Hepatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 319,
+   "leaf_tr": "Cerrahi Onkoloji",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.4857734143733978
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2206,
+    "leaf_tr": "Geleneksel Çin Tıbbı ve Tedavileri",
+    "leaf_en": "Traditional Chinese Medicine and Treatments",
+    "yol": "Sağlık Bilimleri > Geleneksel, Tamamlayıcı ve Bütünleştirici Tıp",
+    "skor": 0.5302
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5279
+   },
+   {
+    "leaf_id": 387,
+    "leaf_tr": "Klinik Farmakoloji ve Terapötikler",
+    "leaf_en": "Clinical Pharmacology and Therapeutics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Eczacılık ve İlaç Bilimleri",
+    "skor": 0.5213
+   },
+   {
+    "leaf_id": 386,
+    "leaf_tr": "Klinik Eczacılık ve Eczacılık Uygulaması",
+    "leaf_en": "Clinical Pharmacy and Pharmacy Practice",
+    "yol": "Biyomedikal ve Klinik Bilimler > Eczacılık ve İlaç Bilimleri",
+    "skor": 0.5121
+   },
+   {
+    "leaf_id": 2913,
+    "leaf_tr": "Sebze Yetiştirme ve Islahı",
+    "leaf_en": "Vegetable Growing and Treatment",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Bahçe Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.5104
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5102
+   },
+   {
+    "leaf_id": 504,
+    "leaf_tr": "Tıbbi Viroloji",
+    "leaf_en": "Medical Virology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Mikrobiyoloji",
+    "skor": 0.5063
+   },
+   {
+    "leaf_id": 3076,
+    "leaf_tr": "Veteriner Histoloji ve Embriyolojisi",
+    "leaf_en": "Veterinary Histology and Embryology",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Veteriner Bilimleri",
+    "skor": 0.5036
+   }
+  ]
+ },
+ {
+  "topic_id": "T10060",
+  "topic_name": "Smoking Behavior and Cessation",
+  "keywords": [
+   "Smoking Cessation",
+   "Tobacco Use",
+   "Nicotine Addiction",
+   "Health Consequences",
+   "E-Cigarettes",
+   "Public Health Campaigns",
+   "Secondhand Smoke",
+   "Nicotine Metabolism",
+   "Psychiatric Disorders",
+   "Cancer Risk"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 495,
+   "leaf_tr": "Tıbbi Fizyoloji (Diğer)",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.4860716164112091
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5681
+   },
+   {
+    "leaf_id": 2145,
+    "leaf_tr": "Madde Bağımlılığı",
+    "leaf_en": "Subtance Abuse",
+    "yol": "Psikoloji > Sosyal ve Kişilik Psikolojisi",
+    "skor": 0.5593
+   },
+   {
+    "leaf_id": 736,
+    "leaf_tr": "Madde Bağımlılığı Danışmanlığı",
+    "leaf_en": "Drug Addiction Consultancy",
+    "yol": "Eğitim > Rehberlik ve Psikolojik Danışmanlık",
+    "skor": 0.5581
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5478
+   },
+   {
+    "leaf_id": 2181,
+    "leaf_tr": "Fiziksel Aktivite ve Sağlık",
+    "leaf_en": "Physical Activity and Health",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.5476
+   },
+   {
+    "leaf_id": 2191,
+    "leaf_tr": "Egzersiz ve Spor Psikolojisi",
+    "leaf_en": "Exercise and Sports Psychology",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.5428
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5422
+   },
+   {
+    "leaf_id": 2192,
+    "leaf_tr": "Egzersiz ve Spor Bilimleri (Diğer)",
+    "leaf_en": "Sports Science and Exercise (Other)",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.5366
+   }
+  ]
+ },
+ {
+  "topic_id": "T10833",
+  "topic_name": "Vaccine Coverage and Hesitancy",
+  "keywords": [
+   "Vaccine Hesitancy",
+   "COVID-19 Vaccine",
+   "Health Behavior",
+   "Risk Perception",
+   "Herd Immunity",
+   "Vaccination Intention",
+   "Global Access",
+   "Social Media",
+   "Trust in Vaccination",
+   "Immunization Coverage"
+  ],
+  "subfield": "Health",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1305,
+   "leaf_tr": "Sosyal Program Değerlendirmesi",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.48668110370635986
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2220,
+    "leaf_tr": "Sağlık Okuryazarlığı",
+    "leaf_en": "Health Literacy",
+    "yol": "Sağlık Bilimleri > Halk Sağlığı",
+    "skor": 0.5327
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5275
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5202
+   },
+   {
+    "leaf_id": 2929,
+    "leaf_tr": "Gıda Güvenliği, İzlenebilirliği, Sertifikasyonu ve Özgünlüğü",
+    "leaf_en": "Food Safety, Traceability, Certification and Authenticity",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Gıda Bilimleri",
+    "skor": 0.5167
+   },
+   {
+    "leaf_id": 3051,
+    "leaf_tr": "Bitki Besleme ve Toprak Verimliliği",
+    "leaf_en": "Plant Nutrition and Soil Fertility",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Toprak Bilimleri ve Bitki Besleme",
+    "skor": 0.5144
+   },
+   {
+    "leaf_id": 118,
+    "leaf_tr": "Veri ve Bilgi Gizliliği",
+    "leaf_en": "Data and Information Privacy",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Siber Güvenlik ve Gizlilik",
+    "skor": 0.5129
+   },
+   {
+    "leaf_id": 117,
+    "leaf_tr": "Veri Güvenliği ve Korunması",
+    "leaf_en": "Data Security and Protection",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Siber Güvenlik ve Gizlilik",
+    "skor": 0.5124
+   },
+   {
+    "leaf_id": 3050,
+    "leaf_tr": "Arazi Üretim Kapasitesi ve Toprak Verimliliği",
+    "leaf_en": "Land Capability and Soil Productivity",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Toprak Bilimleri ve Bitki Besleme",
+    "skor": 0.5119
+   }
+  ]
+ },
+ {
+  "topic_id": "T10883",
+  "topic_name": "Ethics and Social Impacts of AI",
+  "keywords": [
+   "Ethics",
+   "Fairness",
+   "Algorithmic Bias",
+   "Big Data",
+   "Machine Learning",
+   "Artificial Intelligence",
+   "Surveillance",
+   "Transparency",
+   "Discrimination",
+   "Accountability"
+  ],
+  "subfield": "Safety Research",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1305,
+   "leaf_tr": "Sosyal Program Değerlendirmesi",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.4877324104309082
+  },
+  "adaylar": [
+   {
+    "leaf_id": 70,
+    "leaf_tr": "Bilgisayar Sistemlerinin Adalet, Hesap Verebilirlik, Şeffaflık, Güven ve Etiği",
+    "leaf_en": "Fairness, Accountability, Transparency, Trust and Ethics of Computer Systems",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > İnsan Merkezli Bilgi İşleme",
+    "skor": 0.7214
+   },
+   {
+    "leaf_id": 1393,
+    "leaf_tr": "Uygulamalı Sosyoloji, Program Değerlendirmesi ve Sosyal Etki Değerlendirmesi",
+    "leaf_en": "Applied Sociology, Program Evaluation and Social Impact Assessment",
+    "yol": "Sosyal ve Beşeri Bilimler > Sosyoloji",
+    "skor": 0.5626
+   },
+   {
+    "leaf_id": 957,
+    "leaf_tr": "Yapay Zekâ Felsefesi",
+    "leaf_en": "Philosophy of Artificial Intelligence",
+    "yol": "Felsefe > Sistematik Felsefe",
+    "skor": 0.558
+   },
+   {
+    "leaf_id": 104,
+    "leaf_tr": "Makine Öğrenmesi Algoritmaları",
+    "leaf_en": "Machine Learning Algorithms",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Makine Öğrenme",
+    "skor": 0.5548
+   },
+   {
+    "leaf_id": 76,
+    "leaf_tr": "Sosyal Robotik",
+    "leaf_en": "Social Robotics",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > İnsan Merkezli Bilgi İşleme",
+    "skor": 0.5505
+   },
+   {
+    "leaf_id": 86,
+    "leaf_tr": "Bilgi Yönetişimi, Politika ve Etik",
+    "leaf_en": "Information Governance, Policy and Ethics",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Kütüphane ve Bilgi Çalışmaları",
+    "skor": 0.5452
+   },
+   {
+    "leaf_id": 1257,
+    "leaf_tr": "Teknoloji, Suç ve Gözetim",
+    "leaf_en": "Technology, Crime and Surveillance",
+    "yol": "Sosyal ve Beşeri Bilimler > Kriminoloji",
+    "skor": 0.5446
+   },
+   {
+    "leaf_id": 539,
+    "leaf_tr": "İklim Değişikliğinin ve İnsan Adaptasyonunun Beşeri Etkileri",
+    "leaf_en": "Human Impacts of Climate Change and Human Adaptation",
+    "yol": "Çevre Bilimleri > İklim Değişikliği-Etkiler ve Adaptasyon",
+    "skor": 0.5441
+   }
+  ]
+ },
+ {
+  "topic_id": "T12937",
+  "topic_name": "Chemotherapy-related skin toxicity",
+  "keywords": [
+   "Chemotherapy",
+   "Dermatological Toxicity",
+   "Extravasation",
+   "Hand-Foot Syndrome",
+   "Radiation Recall",
+   "Pegylated Liposomal Doxorubicin",
+   "Management",
+   "Erythrodysesthesia",
+   "Nail Changes",
+   "Prevention"
+  ],
+  "subfield": "Dermatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2266,
+   "leaf_tr": "Hasta Güvenliği",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4882429838180542
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6096
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6069
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5758
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5643
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5534
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5507
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5482
+   },
+   {
+    "leaf_id": 421,
+    "leaf_tr": "Dermatoloji",
+    "leaf_en": "Dermatology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.5445
+   }
+  ]
+ },
+ {
+  "topic_id": "T10684",
+  "topic_name": "Acute Kidney Injury Research",
+  "keywords": [
+   "Acute Kidney Injury",
+   "Biomarkers",
+   "Renal Failure",
+   "Nephrotoxicity",
+   "Critical Care",
+   "Sepsis",
+   "Chronic Kidney Disease",
+   "Hemodialysis",
+   "Contrast-Induced Nephropathy",
+   "Prognosis"
+  ],
+  "subfield": "Nephrology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2283,
+   "leaf_tr": "Uygulama Bilimi ve Değerlendirme",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.48826146125793457
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.5638
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5479
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5448
+   },
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5364
+   },
+   {
+    "leaf_id": 344,
+    "leaf_tr": "Çocuk Nefrolojisi",
+    "leaf_en": "Pediatric Nephrology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5361
+   },
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5343
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.533
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5318
+   }
+  ]
+ },
+ {
+  "topic_id": "T10696",
+  "topic_name": "Gastric Cancer Management and Outcomes",
+  "keywords": [
+   "Gastric Cancer",
+   "Chemotherapy",
+   "Endoscopic Resection",
+   "Molecular Characterization",
+   "Lymph Node Dissection",
+   "Adjuvant Therapy",
+   "Clinical Practice Guidelines",
+   "Neoadjuvant Chemotherapy",
+   "Metastatic Gastric Cancer",
+   "Survival Analysis"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2283,
+   "leaf_tr": "Uygulama Bilimi ve Değerlendirme",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4895538091659546
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.7051
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6328
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5992
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.597
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5916
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5886
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5882
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5868
+   }
+  ]
+ },
+ {
+  "topic_id": "T10308",
+  "topic_name": "Systemic Lupus Erythematosus Research",
+  "keywords": [
+   "Systemic Lupus Erythematosus",
+   "Antiphospholipid Syndrome",
+   "Autoantibodies",
+   "Interferon-inducible Genes",
+   "Lupus Nephritis",
+   "B Lymphocyte Depletion",
+   "Thrombosis Risk",
+   "Immunopathogenesis",
+   "Toll-like Receptors",
+   "Autoimmune Disease Epidemiology"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2246,
+   "leaf_tr": "Konuşma Patolojisi",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.4897725284099579
+  },
+  "adaylar": [
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5124
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5092
+   },
+   {
+    "leaf_id": 408,
+    "leaf_tr": "Uygulamalı İmmünoloji",
+    "leaf_en": "Applied Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > İmmünoloji",
+    "skor": 0.5024
+   },
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.4974
+   },
+   {
+    "leaf_id": 501,
+    "leaf_tr": "Tıbbi Enfeksiyon Ajanları",
+    "leaf_en": "Medical Infection Agents",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Mikrobiyoloji",
+    "skor": 0.493
+   },
+   {
+    "leaf_id": 497,
+    "leaf_tr": "Temel İmmünoloji",
+    "leaf_en": "Basic Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Mikrobiyoloji",
+    "skor": 0.4925
+   },
+   {
+    "leaf_id": 2200,
+    "leaf_tr": "Epidemiyolojik Yöntemler",
+    "leaf_en": "Epidemiological Methods",
+    "yol": "Sağlık Bilimleri > Epidemiyoloji",
+    "skor": 0.4909
+   },
+   {
+    "leaf_id": 444,
+    "leaf_tr": "Tıbbi Genetik (Kanser Genetiği hariç)",
+    "leaf_en": "Medical Genetics (Excl. Cancer Genetics)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.4909
+   }
+  ]
+ },
+ {
+  "topic_id": "T11338",
+  "topic_name": "Advancements in Photolithography Techniques",
+  "keywords": [
+   "Electron Beam Lithography",
+   "Nanofabrication",
+   "Resolution Limits",
+   "Chemically Amplified Resists",
+   "Extreme Ultraviolet Lithography",
+   "Line Edge Roughness",
+   "Nanolithography Techniques",
+   "Patterning Materials",
+   "High-Resolution Patterning",
+   "Mask Design"
+  ],
+  "subfield": "Electrical and Electronic Engineering",
+  "field": "Engineering",
+  "mevcut": {
+   "leaf_id": 1756,
+   "leaf_tr": "Yüksek Gerilim",
+   "yol": "Mühendislik > Elektrik Mühendisliği",
+   "sim": 0.48988524079322815
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1495,
+    "leaf_tr": "Biyomoleküler Modelleme ve Tasarım",
+    "leaf_en": "Biomolecular Modelling and Design",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5499
+   },
+   {
+    "leaf_id": 1008,
+    "leaf_tr": "Fotonik, Optoelektronik ve Optik İletişim",
+    "leaf_en": "Photonics, Optoelectronics and Optical Communications",
+    "yol": "Fizik > Atomik, Moleküler ve Optik Fizik",
+    "skor": 0.5419
+   },
+   {
+    "leaf_id": 1063,
+    "leaf_tr": "Yoğun Maddenin Elektronik ve Manyetik Özellikleri; Süperiletkenlik",
+    "leaf_en": "Electronic and Magnetic Properties of Condensed Matter; Superconductivity",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.5416
+   },
+   {
+    "leaf_id": 1968,
+    "leaf_tr": "Nanofabrikasyon, Büyüme ve Kendi Kendine Kurulum",
+    "leaf_en": "Nanofabrication, Growth and Self Assembly",
+    "yol": "Mühendislik > Nanoteknoloji",
+    "skor": 0.5409
+   },
+   {
+    "leaf_id": 1061,
+    "leaf_tr": "Yoğun Madde Karakterizasyon Tekniği Geliştirme",
+    "leaf_en": "Condensed Matter Characterisation Technique Development",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.5405
+   },
+   {
+    "leaf_id": 1969,
+    "leaf_tr": "Nanofotonik",
+    "leaf_en": "Nanophotonics",
+    "yol": "Mühendislik > Nanoteknoloji",
+    "skor": 0.5398
+   },
+   {
+    "leaf_id": 1009,
+    "leaf_tr": "Lazerler ve Kuantum Elektroniği",
+    "leaf_en": "Lasers and Quantum Electronics",
+    "yol": "Fizik > Atomik, Moleküler ve Optik Fizik",
+    "skor": 0.5392
+   },
+   {
+    "leaf_id": 1007,
+    "leaf_tr": "Doğrusal Olmayan Optik ve Spektroskopi",
+    "leaf_en": "Nonlinear Optics and Spectroscopy",
+    "yol": "Fizik > Atomik, Moleküler ve Optik Fizik",
+    "skor": 0.5343
+   }
+  ]
+ },
+ {
+  "topic_id": "T11571",
+  "topic_name": "Sarcoidosis and Beryllium Toxicity Research",
+  "keywords": [
+   "Sarcoidosis",
+   "Cardiac",
+   "Diagnosis",
+   "Management",
+   "Pulmonary",
+   "Neurosarcoidosis",
+   "Granulomatous Inflammation",
+   "Genetic Susceptibility",
+   "Imaging",
+   "Therapy"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 491,
+   "leaf_tr": "Fizyopatoloji",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.49049806594848633
+  },
+  "adaylar": [
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5806
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5773
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5769
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5739
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.568
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5677
+   },
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5659
+   },
+   {
+    "leaf_id": 478,
+    "leaf_tr": "Tıbbi Biyokimya - Lipidler",
+    "leaf_en": "Medical Biochemistry - Lipids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5647
+   }
+  ]
+ },
+ {
+  "topic_id": "T10694",
+  "topic_name": "Menopause: Health Impacts and Treatments",
+  "keywords": [
+   "Estrogen",
+   "Hormone Therapy",
+   "Menopause",
+   "Cardiovascular Disease",
+   "Breast Cancer",
+   "Cognitive Function",
+   "Vasomotor Symptoms",
+   "Ovarian Cancer",
+   "Bone Mineral Density",
+   "Depression"
+  ],
+  "subfield": "Endocrinology, Diabetes and Metabolism",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 476,
+   "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+   "sim": 0.4909994304180145
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5897
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5412
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5383
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5382
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5367
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5314
+   },
+   {
+    "leaf_id": 2166,
+    "leaf_tr": "Yaşlanma Psikolojisi",
+    "leaf_en": "Psychology of Ageing",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.5286
+   },
+   {
+    "leaf_id": 2121,
+    "leaf_tr": "Psikoterapi Uygulama ve Araştırmaları",
+    "leaf_en": "Psychotherapy Practise and Research",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.5283
+   }
+  ]
+ },
+ {
+  "topic_id": "T12689",
+  "topic_name": "Silymarin and Mushroom Poisoning",
+  "keywords": [
+   "Silymarin",
+   "Liver Diseases",
+   "Hepatoprotective",
+   "Antioxidant",
+   "Cancer Treatment",
+   "Pharmacokinetics",
+   "Milk Thistle",
+   "Hepatitis C",
+   "Chemoprevention",
+   "Toxicity"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2266,
+   "leaf_tr": "Hasta Güvenliği",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.491421103477478
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2920,
+    "leaf_tr": "Pestisititler ve Toksikoloji",
+    "leaf_en": "Pesticides and Toxicology",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Bitki Koruma",
+    "skor": 0.5394
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5382
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5366
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5346
+   },
+   {
+    "leaf_id": 3033,
+    "leaf_tr": "Agrokimyasallar ve Biyositler (Uygulama dahil)",
+    "leaf_en": "Agrochemicals and Biocides (Incl. Application)",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarla Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.5334
+   },
+   {
+    "leaf_id": 1498,
+    "leaf_tr": "Moleküler İlaç",
+    "leaf_en": "Molecular Medicine",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.529
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5277
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.527
+   }
+  ]
+ },
+ {
+  "topic_id": "T13775",
+  "topic_name": "Hydrogen's biological and therapeutic effects",
+  "keywords": [
+   "Molecular Hydrogen",
+   "Therapeutic Gas",
+   "Oxidative Stress",
+   "Antioxidant",
+   "Inflammation",
+   "Neuroprotection",
+   "Ischemia-Reperfusion Injury",
+   "Metabolic Syndrome",
+   "Diabetes",
+   "Cardiovascular Disorders"
+  ],
+  "subfield": "Surgery",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 330,
+   "leaf_tr": "Radyocerrahi",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.49142321944236755
+  },
+  "adaylar": [
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5816
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.566
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5649
+   },
+   {
+    "leaf_id": 2254,
+    "leaf_tr": "Tıbbi Ekoloji ve Hidroklimatoloji",
+    "leaf_en": "Medical Ecology and Hydroclimatology",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.5633
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5579
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5576
+   },
+   {
+    "leaf_id": 481,
+    "leaf_tr": "Tıbbi Biyokimya ve Metabolomik (Diğer)",
+    "leaf_en": "Medical Biochemistry and Metabolomics (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5537
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5508
+   }
+  ]
+ },
+ {
+  "topic_id": "T12600",
+  "topic_name": "Eosinophilic Disorders and Syndromes",
+  "keywords": [
+   "Hypereosinophilic Syndrome",
+   "Fusion Genes",
+   "Imatinib Mesylate",
+   "Eosinophilia",
+   "PDGFRA",
+   "Classification",
+   "Molecular Pathogenesis",
+   "Cardiac Manifestations",
+   "Therapeutic Management",
+   "Eosinophilic Disorders"
+  ],
+  "subfield": "Rheumatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2246,
+   "leaf_tr": "Konuşma Patolojisi",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.4918336272239685
+  },
+  "adaylar": [
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5503
+   },
+   {
+    "leaf_id": 266,
+    "leaf_tr": "Genom Yapısı ve Düzenlemesi",
+    "leaf_en": "Genome Structure and Regulation",
+    "yol": "Biyoloji > Genetik",
+    "skor": 0.5497
+   },
+   {
+    "leaf_id": 209,
+    "leaf_tr": "Proteomik ve Moleküller Arası Etkileşimler",
+    "leaf_en": "Proteomics and Intermolecular Interactions",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.5455
+   },
+   {
+    "leaf_id": 2147,
+    "leaf_tr": "Yeme Bozuklukları",
+    "leaf_en": "Eating Disorders",
+    "yol": "Psikoloji > Sosyal ve Kişilik Psikolojisi",
+    "skor": 0.5449
+   },
+   {
+    "leaf_id": 204,
+    "leaf_tr": "Hücre Gelişimi, Proliferasyon ve Ölümü",
+    "leaf_en": "Cell Development, Proliferation and Death",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.539
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5388
+   },
+   {
+    "leaf_id": 1034,
+    "leaf_tr": "Plazma Fiziği; Füzyon Plazmaları; Elektrik Deşarjları",
+    "leaf_en": "Plasma Physics; Fusion Plasmas; Electrical Discharges",
+    "yol": "Fizik > Nükleer ve Plazma Fiziği",
+    "skor": 0.5373
+   },
+   {
+    "leaf_id": 343,
+    "leaf_tr": "Çocuk Metabolizma Hastalıkları",
+    "leaf_en": "Pediatric Metabolism Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5373
+   }
+  ]
+ },
+ {
+  "topic_id": "T11306",
+  "topic_name": "Nonmelanoma Skin Cancer Studies",
+  "keywords": [
+   "Skin Cancers",
+   "Nonmelanoma Skin Cancer",
+   "Organ Transplant Recipients",
+   "Actinic Keratoses",
+   "Squamous Cell Carcinoma",
+   "Basal Cell Carcinoma",
+   "Photodynamic Therapy",
+   "Imiquimod Cream",
+   "Metastasis",
+   "Sun Exposure"
+  ],
+  "subfield": "Epidemiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2204,
+   "leaf_tr": "Epidemiyoloji (Diğer)",
+   "yol": "Sağlık Bilimleri > Epidemiyoloji",
+   "sim": 0.4918607473373413
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6366
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.6001
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5774
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5729
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5686
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5684
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5622
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5592
+   }
+  ]
+ },
+ {
+  "topic_id": "T10439",
+  "topic_name": "Climate change impacts on agriculture",
+  "keywords": [
+   "Climate Change",
+   "Agriculture",
+   "Adaptation",
+   "Food Security",
+   "Vulnerability",
+   "Crop Production",
+   "Sustainability",
+   "Global Warming",
+   "Water Management",
+   "Extreme Weather"
+  ],
+  "subfield": "Ecology, Evolution, Behavior and Systematics",
+  "field": "Agricultural and Biological Sciences",
+  "mevcut": {
+   "leaf_id": 225,
+   "leaf_tr": "Küresel Değişim Biyolojisi",
+   "yol": "Biyoloji > Ekoloji",
+   "sim": 0.49193766713142395
+  },
+  "adaylar": [
+   {
+    "leaf_id": 538,
+    "leaf_tr": "İklim Değişikliğinin Ekolojik Etkileri ve Ekolojik Adaptasyon",
+    "leaf_en": "Ecological Impacts of Climate Change and Ecological Adaptation",
+    "yol": "Çevre Bilimleri > İklim Değişikliği-Etkiler ve Adaptasyon",
+    "skor": 0.7015
+   },
+   {
+    "leaf_id": 541,
+    "leaf_tr": "İklim Değişikliği Etkileri ve Uyarlama (Diğer)",
+    "leaf_en": "Climate Change Impacts and Adaptation (Other)",
+    "yol": "Çevre Bilimleri > İklim Değişikliği-Etkiler ve Adaptasyon",
+    "skor": 0.6961
+   },
+   {
+    "leaf_id": 539,
+    "leaf_tr": "İklim Değişikliğinin ve İnsan Adaptasyonunun Beşeri Etkileri",
+    "leaf_en": "Human Impacts of Climate Change and Human Adaptation",
+    "yol": "Çevre Bilimleri > İklim Değişikliği-Etkiler ve Adaptasyon",
+    "skor": 0.6829
+   },
+   {
+    "leaf_id": 2995,
+    "leaf_tr": "Sürdürülebilir Tarımsal Kalkınma",
+    "leaf_en": "Sustainable Agricultural Development",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım Ekonomisi",
+    "skor": 0.6453
+   },
+   {
+    "leaf_id": 3050,
+    "leaf_tr": "Arazi Üretim Kapasitesi ve Toprak Verimliliği",
+    "leaf_en": "Land Capability and Soil Productivity",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Toprak Bilimleri ve Bitki Besleme",
+    "skor": 0.6414
+   },
+   {
+    "leaf_id": 252,
+    "leaf_tr": "İklim Değişikliğinin Evrimsel Etkileri",
+    "leaf_en": "Evolutionary Impacts of Climate Change",
+    "yol": "Biyoloji > Evrimsel Biyoloji",
+    "skor": 0.6413
+   },
+   {
+    "leaf_id": 3042,
+    "leaf_tr": "Tarım-Ekosistem İşlevi ve Tahmini",
+    "leaf_en": "Agro-Ecosystem Function and Prediction",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarla Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.6312
+   },
+   {
+    "leaf_id": 3008,
+    "leaf_tr": "Tarım Sistemleri Analizi ve Modellemesi",
+    "leaf_en": "Agricultural Systems Analysis and Modelling",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.6306
+   }
+  ]
+ },
+ {
+  "topic_id": "T10073",
+  "topic_name": "Hepatocellular Carcinoma Treatment and Prognosis",
+  "keywords": [
+   "Hepatocellular Carcinoma",
+   "Liver Cancer",
+   "Management",
+   "Treatment",
+   "Diagnosis",
+   "Radiofrequency Ablation",
+   "Sorafenib",
+   "Clinical Practice Guidelines",
+   "Liver Resection",
+   "Survival"
+  ],
+  "subfield": "Hepatology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 319,
+   "leaf_tr": "Cerrahi Onkoloji",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.4920625686645508
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6365
+   },
+   {
+    "leaf_id": 461,
+    "leaf_tr": "Radyoterapi",
+    "leaf_en": "Radiation Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5907
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5781
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.577
+   },
+   {
+    "leaf_id": 454,
+    "leaf_tr": "Kanser Hücre Biyolojisi",
+    "leaf_en": "Cancer Cell Biology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.567
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5652
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5564
+   },
+   {
+    "leaf_id": 458,
+    "leaf_tr": "Kemoterapi",
+    "leaf_en": "Chemotherapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5556
+   }
+  ]
+ },
+ {
+  "topic_id": "T13492",
+  "topic_name": "Science, Technology, and Education in Latin America",
+  "keywords": [
+   "Latin American Universities",
+   "Technology and Innovation",
+   "University-Industry Relationships",
+   "Social Impact of Science",
+   "Global Knowledge Networks",
+   "Sustainable Development",
+   "Science and Society Studies",
+   "Inequality and Innovation",
+   "Knowledge Transfer",
+   "Higher Education Policies"
+  ],
+  "subfield": "Demography",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1203,
+   "leaf_tr": "Nüfus Eğilimleri ve Politikaları",
+   "yol": "Sosyal ve Beşeri Bilimler > Demografi",
+   "sim": 0.4924497902393341
+  },
+  "adaylar": [
+   {
+    "leaf_id": 611,
+    "leaf_tr": "Latin Amerika Dilleri, Edebiyatları ve Kültürleri",
+    "leaf_en": "Latin American Language, Literature and Culture",
+    "yol": "Dil, İletişim ve Kültür > Dünya Dilleri, Edebiyatı ve Kültürü",
+    "skor": 0.6749
+   },
+   {
+    "leaf_id": 1262,
+    "leaf_tr": "Araştırma, Bilim ve Teknoloji Politikası",
+    "leaf_en": "Research, Science and Technology Policy",
+    "yol": "Sosyal ve Beşeri Bilimler > Politika ve Yönetim",
+    "skor": 0.6527
+   },
+   {
+    "leaf_id": 792,
+    "leaf_tr": "Bilim, Teknoloji ve Mühendislik Eğitimi ve Programlarının Geliştirilmesi",
+    "leaf_en": "Development of Science, Technology and Engineering Education and Programs",
+    "yol": "Eğitim > Alan Eğitimleri",
+    "skor": 0.6393
+   },
+   {
+    "leaf_id": 1350,
+    "leaf_tr": "Bilim ve Teknoloji Sosyolojisi ve Sosyal Bilimler",
+    "leaf_en": "Sociology and Social Studies of Science and Technology",
+    "yol": "Sosyal ve Beşeri Bilimler > Sosyoloji",
+    "skor": 0.6347
+   },
+   {
+    "leaf_id": 723,
+    "leaf_tr": "Eğitimin Kültürler Arası Karşılaştırmaları:Uluslararası Sınavlar",
+    "leaf_en": "Cross-Cultural Comparisons of Education: International Examinations",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.622
+   },
+   {
+    "leaf_id": 610,
+    "leaf_tr": "Kuzey Amerika Dilleri, Edebiyatları ve Kültürleri",
+    "leaf_en": "North American Language, Literature and Culture",
+    "yol": "Dil, İletişim ve Kültür > Dünya Dilleri, Edebiyatı ve Kültürü",
+    "skor": 0.6112
+   },
+   {
+    "leaf_id": 604,
+    "leaf_tr": "İspanyol Dili, Edebiyatı ve Kültürü",
+    "leaf_en": "Spanish Language, Literature and Culture",
+    "yol": "Dil, İletişim ve Kültür > Dünya Dilleri, Edebiyatı ve Kültürü",
+    "skor": 0.6028
+   },
+   {
+    "leaf_id": 538,
+    "leaf_tr": "İklim Değişikliğinin Ekolojik Etkileri ve Ekolojik Adaptasyon",
+    "leaf_en": "Ecological Impacts of Climate Change and Ecological Adaptation",
+    "yol": "Çevre Bilimleri > İklim Değişikliği-Etkiler ve Adaptasyon",
+    "skor": 0.5984
+   }
+  ]
+ },
+ {
+  "topic_id": "T10234",
+  "topic_name": "Obstructive Sleep Apnea Research",
+  "keywords": [
+   "Sleep-Disordered Breathing",
+   "Obstructive Sleep Apnea",
+   "Hypertension",
+   "Cardiovascular Disease",
+   "Continuous Positive Airway Pressure",
+   "Epidemiology",
+   "Insulin Resistance",
+   "Pediatric Sleep Apnea",
+   "Mortality",
+   "Neurobehavioral Implications"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 493,
+   "leaf_tr": "İnsan Biyofiziği",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.49284765124320984
+  },
+  "adaylar": [
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5408
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5319
+   },
+   {
+    "leaf_id": 345,
+    "leaf_tr": "Çocuk Nörolojisi",
+    "leaf_en": "Pediatric Neurology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5224
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.52
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.5068
+   },
+   {
+    "leaf_id": 2168,
+    "leaf_tr": "Uygulamalı ve Gelişimsel Psikoloji (Diğer)",
+    "leaf_en": "Applied and Developmental Psychology (Other)",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.5046
+   },
+   {
+    "leaf_id": 348,
+    "leaf_tr": "Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları",
+    "leaf_en": "Child and Adolescent Psychiatry",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5045
+   },
+   {
+    "leaf_id": 2121,
+    "leaf_tr": "Psikoterapi Uygulama ve Araştırmaları",
+    "leaf_en": "Psychotherapy Practise and Research",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.5039
+   }
+  ]
+ },
+ {
+  "topic_id": "T11802",
+  "topic_name": "Chemical Looping and Thermochemical Processes",
+  "keywords": [
+   "Chemical-Looping Combustion",
+   "Solar Thermochemical Production",
+   "CO2 Capture",
+   "Oxygen Carriers",
+   "Hydrogen Production",
+   "Thermochemical Cycles",
+   "High-Temperature Solar Chemistry",
+   "Sorption-Enhanced Reforming",
+   "Solid Fuels",
+   "Redox Reactions"
+  ],
+  "subfield": "Biomedical Engineering",
+  "field": "Engineering",
+  "mevcut": {
+   "leaf_id": 1687,
+   "leaf_tr": "Biyomedikal Mühendisliğinde Biyomateryaller",
+   "yol": "Mühendislik > Biyomedikal Mühendisliği",
+   "sim": 0.49312806129455566
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1859,
+    "leaf_tr": "Enerji ve Yakmada Kimyasal ve Termal Süreçler",
+    "leaf_en": "Chemical and Thermal Processes in Energy and Combustion",
+    "yol": "Mühendislik > Kimya Mühendisliği",
+    "skor": 0.689
+   },
+   {
+    "leaf_id": 1674,
+    "leaf_tr": "Çoklu Fizik Akışları (Çok Fazlı ve Reaksiyona Giren Akışlar Dahil)",
+    "leaf_en": "Multiphysics Flows (Incl. Multiphase and Reacting Flows)",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.6369
+   },
+   {
+    "leaf_id": 1670,
+    "leaf_tr": "Akışkan Akışı, Isı ve Kütle Transferinde Hesaplamalı Yöntemler (Hesaplamalı Akışkanlar Dinamiği Dahil)",
+    "leaf_en": "Computational Methods in Fluid Flow, Heat and Mass Transfer (Incl. Computational Fluid Dynamics)",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.6339
+   },
+   {
+    "leaf_id": 1913,
+    "leaf_tr": "Enerji Üretimi, Dönüşüm ve Depolama (Kimyasal ve Elektiksel hariç)",
+    "leaf_en": "Energy Generation, Conversion and Storage (Excl. Chemical and Electrical)",
+    "yol": "Mühendislik > Makine Mühendisliği",
+    "skor": 0.6224
+   },
+   {
+    "leaf_id": 1490,
+    "leaf_tr": "Teorik ve Hesaplamalı Kimya (Diğer)",
+    "leaf_en": "Theoretical and Computational Chemistry (Other)",
+    "yol": "Kimya > Teorik ve Hesaplamalı Kimya",
+    "skor": 0.6223
+   },
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6109
+   },
+   {
+    "leaf_id": 1669,
+    "leaf_tr": "Akışkan Akışı, Isı ve Kütle Transferinde Deneysel Yöntemler",
+    "leaf_en": "Experimental Methods in Fluid Flow, Heat and Mass Transfer",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.6106
+   },
+   {
+    "leaf_id": 1681,
+    "leaf_tr": "Akışkan Mekaniği ve Termal Mühendislik (Diğer)",
+    "leaf_en": "Fluid Mechanics and Thermal Engineering (Other)",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.6104
+   }
+  ]
+ },
+ {
+  "topic_id": "T13730",
+  "topic_name": "Martial Arts: Techniques, Psychology, and Education",
+  "keywords": [
+   "Martial Arts",
+   "Combat Sports",
+   "Physical Activity",
+   "Health Benefits",
+   "Aggression",
+   "Cognitive Function",
+   "Youth Development",
+   "Cultural Practices",
+   "Self-Defense",
+   "Pedagogical Approaches"
+  ],
+  "subfield": "Safety Research",
+  "field": "Social Sciences",
+  "mevcut": {
+   "leaf_id": 1302,
+   "leaf_tr": "Aile Kaynakları Eğitimi",
+   "yol": "Sosyal ve Beşeri Bilimler > Sosyal Hizmetler",
+   "sim": 0.4945468008518219
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2177,
+    "leaf_tr": "Beden Eğitimi ve Oyun",
+    "leaf_en": "Physical Training and Sports",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6684
+   },
+   {
+    "leaf_id": 2178,
+    "leaf_tr": "Beden Eğitimi ve Spor Pedagojisi",
+    "leaf_en": "Physical Training and Sports Pedagogy",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6665
+   },
+   {
+    "leaf_id": 2165,
+    "leaf_tr": "Spor ve Egzersiz Psikolojisi",
+    "leaf_en": "Sport and Exercise Psychology",
+    "yol": "Psikoloji > Uygulamalı ve Gelişimsel Psikoloji",
+    "skor": 0.6601
+   },
+   {
+    "leaf_id": 2180,
+    "leaf_tr": "Engelliler için Beden Eğitimi, Spor ve Fiziksel Aktivite",
+    "leaf_en": "Physical Training, Sports and Physical Activity For Disabled",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6525
+   },
+   {
+    "leaf_id": 790,
+    "leaf_tr": "Beden Eğitimi ve Eğitim Programlarının Geliştirilmesi",
+    "leaf_en": "Development of Physical Education and Education Programs",
+    "yol": "Eğitim > Alan Eğitimleri",
+    "skor": 0.6524
+   },
+   {
+    "leaf_id": 2191,
+    "leaf_tr": "Egzersiz ve Spor Psikolojisi",
+    "leaf_en": "Exercise and Sports Psychology",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6473
+   },
+   {
+    "leaf_id": 2181,
+    "leaf_tr": "Fiziksel Aktivite ve Sağlık",
+    "leaf_en": "Physical Activity and Health",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.641
+   },
+   {
+    "leaf_id": 2192,
+    "leaf_tr": "Egzersiz ve Spor Bilimleri (Diğer)",
+    "leaf_en": "Sports Science and Exercise (Other)",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6292
+   }
+  ]
+ },
+ {
+  "topic_id": "T11314",
+  "topic_name": "Clinical Laboratory Practices and Quality Control",
+  "keywords": [
+   "Reference Intervals",
+   "Preanalytical Variables",
+   "Quality Indicators",
+   "Hematology Analyzers",
+   "Point-of-Care Testing",
+   "Biological Variation",
+   "Clinical Laboratory Guidelines",
+   "Diagnostic Errors",
+   "Laboratory Quality Management",
+   "Hemolysis Interference"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 491,
+   "leaf_tr": "Fizyopatoloji",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.49458956718444824
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.6639
+   },
+   {
+    "leaf_id": 2823,
+    "leaf_tr": "Hava Kirliliği Süreçleri ve Hava Kalitesi Ölçümü",
+    "leaf_en": "Air Pollution Processes and Air Quality Measurement",
+    "yol": "Yer Bilimleri > Atmosfer Bilimleri",
+    "skor": 0.6057
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.6032
+   },
+   {
+    "leaf_id": 1497,
+    "leaf_tr": "Keminformatik ve Nicel Yapı-Aktivite İlişkileri",
+    "leaf_en": "Cheminformatics and Quantitative Structure-Activity Relationships",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5989
+   },
+   {
+    "leaf_id": 414,
+    "leaf_tr": "Kardiyovasküler Tıp ve Hematoloji (Diğer)",
+    "leaf_en": "Cardiovascular Medicine and Haematology (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5974
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5934
+   },
+   {
+    "leaf_id": 429,
+    "leaf_tr": "Klinik Kimya",
+    "leaf_en": "Clinical Chemistry",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.5925
+   },
+   {
+    "leaf_id": 481,
+    "leaf_tr": "Tıbbi Biyokimya ve Metabolomik (Diğer)",
+    "leaf_en": "Medical Biochemistry and Metabolomics (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5894
+   }
+  ]
+ },
+ {
+  "topic_id": "T12625",
+  "topic_name": "Sympathectomy and Hyperhidrosis Treatments",
+  "keywords": [
+   "Hyperhidrosis",
+   "Treatment",
+   "Axillary Hyperhidrosis",
+   "Botulinum Toxin",
+   "Quality of Life",
+   "Sympathectomy",
+   "Sweat Glands",
+   "Thoracic Sympathectomy",
+   "Compensatory Sweating",
+   "Epidemiological Study"
+  ],
+  "subfield": "Physiology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 495,
+   "leaf_tr": "Tıbbi Fizyoloji (Diğer)",
+   "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Fizyoloji",
+   "sim": 0.4946180582046509
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2280,
+    "leaf_tr": "Sualtı Hekimliği ve Hiperbarik Tıp",
+    "leaf_en": "Underwater and Hyperbaric Medicine",
+    "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+    "skor": 0.5515
+   },
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5462
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5352
+   },
+   {
+    "leaf_id": 547,
+    "leaf_tr": "Yüzey Suyu Kalite Süreçleri ve Bozulmuş Tortu Ölçümü",
+    "leaf_en": "Surface Water Quality Processes and Contaminated Sediment Assessment",
+    "yol": "Çevre Bilimleri > Kirlilik ve Kontaminasyon",
+    "skor": 0.5321
+   },
+   {
+    "leaf_id": 462,
+    "leaf_tr": "Sıvı Biyopsileri",
+    "leaf_en": "Liquid Biopsies",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5314
+   },
+   {
+    "leaf_id": 546,
+    "leaf_tr": "Yeraltı Suyu Kalite Süreçleri ve Bozulmuş Arazi Ölçümü",
+    "leaf_en": "Groundwater Quality Processes and Contaminated Land Assessment",
+    "yol": "Çevre Bilimleri > Kirlilik ve Kontaminasyon",
+    "skor": 0.5309
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5256
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5254
+   }
+  ]
+ },
+ {
+  "topic_id": "T11326",
+  "topic_name": "Stock Market Forecasting Methods",
+  "keywords": [
+   "Stock Market Prediction",
+   "Time Series Forecasting",
+   "Neural Networks",
+   "Financial Time Series",
+   "Deep Learning",
+   "Support Vector Machines",
+   "LSTM Networks",
+   "Forecasting Models",
+   "Sentiment Analysis",
+   "Twitter Data"
+  ],
+  "subfield": "Management Science and Operations Research",
+  "field": "Decision Sciences",
+  "mevcut": {
+   "leaf_id": 2726,
+   "leaf_tr": "Kâr Amacı Gütmeyen İşletme ve Yönetim",
+   "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+   "sim": 0.4951033890247345
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2626,
+    "leaf_tr": "Finansal Öngörü ve Modelleme",
+    "leaf_en": "Financial Forecast and Modelling",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Finans ve Yatırım",
+    "skor": 0.6011
+   },
+   {
+    "leaf_id": 1522,
+    "leaf_tr": "Zaman Serileri ve Mekansal Modelleme",
+    "leaf_en": "Time Series and Spatial Modelling",
+    "yol": "Matematik > İstatistik",
+    "skor": 0.5657
+   },
+   {
+    "leaf_id": 141,
+    "leaf_tr": "Veri Modelleri, Depolama ve Dizinleme",
+    "leaf_en": "Data Models, Storage and Indexing",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Veri Yönetimi ve Veri Bilimi",
+    "skor": 0.5517
+   },
+   {
+    "leaf_id": 3008,
+    "leaf_tr": "Tarım Sistemleri Analizi ve Modellemesi",
+    "leaf_en": "Agricultural Systems Analysis and Modelling",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.5499
+   },
+   {
+    "leaf_id": 3011,
+    "leaf_tr": "Tarımsal Mekansal Analiz ve Modelleme",
+    "leaf_en": "Agricultural Spatial Analysis and Modelling",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarım, Arazi ve Çiftlik Yönetimi",
+    "skor": 0.5499
+   },
+   {
+    "leaf_id": 1670,
+    "leaf_tr": "Akışkan Akışı, Isı ve Kütle Transferinde Hesaplamalı Yöntemler (Hesaplamalı Akışkanlar Dinamiği Dahil)",
+    "leaf_en": "Computational Methods in Fluid Flow, Heat and Mass Transfer (Incl. Computational Fluid Dynamics)",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.5457
+   },
+   {
+    "leaf_id": 3042,
+    "leaf_tr": "Tarım-Ekosistem İşlevi ve Tahmini",
+    "leaf_en": "Agro-Ecosystem Function and Prediction",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarla Bitkileri Yetiştirme ve Islahı",
+    "skor": 0.5449
+   },
+   {
+    "leaf_id": 104,
+    "leaf_tr": "Makine Öğrenmesi Algoritmaları",
+    "leaf_en": "Machine Learning Algorithms",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Makine Öğrenme",
+    "skor": 0.5433
+   }
+  ]
+ },
+ {
+  "topic_id": "T13314",
+  "topic_name": "Lymphadenopathy Diagnosis and Analysis",
+  "keywords": [
+   "Kikuchi-Fujimoto Disease",
+   "Lymphadenopathy",
+   "COVID-19 Vaccine",
+   "Pediatric",
+   "Diagnosis",
+   "Management",
+   "Fine Needle Aspiration Biopsy",
+   "Systemic Lupus Erythematosus",
+   "Histiocytic Necrotizing Lymphadenitis",
+   "FDG PET/CT"
+  ],
+  "subfield": "Surgery",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 329,
+   "leaf_tr": "Organ Nakli",
+   "yol": "Biyomedikal ve Klinik Bilimler > Cerrahi",
+   "sim": 0.4952985346317291
+  },
+  "adaylar": [
+   {
+    "leaf_id": 462,
+    "leaf_tr": "Sıvı Biyopsileri",
+    "leaf_en": "Liquid Biopsies",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5399
+   },
+   {
+    "leaf_id": 335,
+    "leaf_tr": "Çocuk Bulaşıcı Hastalıkları",
+    "leaf_en": "Pediatric Infectious Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.537
+   },
+   {
+    "leaf_id": 413,
+    "leaf_tr": "Solunum Hastalıkları",
+    "leaf_en": "Respiratory Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Kardiyovasküler Tıp ve Hematoloji",
+    "skor": 0.5255
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5241
+   },
+   {
+    "leaf_id": 343,
+    "leaf_tr": "Çocuk Metabolizma Hastalıkları",
+    "leaf_en": "Pediatric Metabolism Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5151
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5123
+   },
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5122
+   },
+   {
+    "leaf_id": 340,
+    "leaf_tr": "Çocuk Hematolojisi ve Onkolojisi",
+    "leaf_en": "Pediatric Hematology and Oncology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5089
+   }
+  ]
+ },
+ {
+  "topic_id": "T10253",
+  "topic_name": "Sarcoma Diagnosis and Treatment",
+  "keywords": [
+   "Osteosarcoma",
+   "Soft Tissue Sarcoma",
+   "Ewing's Sarcoma",
+   "Rhabdomyosarcoma",
+   "Synovial Sarcoma",
+   "Chemotherapy",
+   "Prognostic Factors",
+   "Genomic Characterization",
+   "Clinical Practice Guidelines",
+   "Immunohistochemical Marker"
+  ],
+  "subfield": "Pulmonary and Respiratory Medicine",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4957227110862732
+  },
+  "adaylar": [
+   {
+    "leaf_id": 456,
+    "leaf_tr": "Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç)",
+    "leaf_en": "Cancer Therapy (Excl. Chemotherapy and Radiation Therapy)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6818
+   },
+   {
+    "leaf_id": 455,
+    "leaf_tr": "Kanser Tanısı",
+    "leaf_en": "Cancer Diagnosis",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6507
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6376
+   },
+   {
+    "leaf_id": 452,
+    "leaf_tr": "Hematolojik Tümörler",
+    "leaf_en": "Haematological Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6374
+   },
+   {
+    "leaf_id": 453,
+    "leaf_tr": "Kanser Genetiği",
+    "leaf_en": "Cancer Genetics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6358
+   },
+   {
+    "leaf_id": 457,
+    "leaf_tr": "Katı Tümörler",
+    "leaf_en": "Solid Tumours",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6266
+   },
+   {
+    "leaf_id": 463,
+    "leaf_tr": "Onkoloji ve Karsinogenez (Diğer)",
+    "leaf_en": "Oncology and Carcinogenesis (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.6255
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.6238
+   }
+  ]
+ },
+ {
+  "topic_id": "T10498",
+  "topic_name": "Migraine and Headache Studies",
+  "keywords": [
+   "Migraine",
+   "Headache Disorders",
+   "Neurological Disorders",
+   "Calcitonin Gene-Related Peptide",
+   "Chronic Migraine",
+   "Brain Activation",
+   "Trigeminal Nerve",
+   "Cortical Spreading Depression",
+   "Migraine Prevention",
+   "Genetic Influences"
+  ],
+  "subfield": "Psychiatry and Mental health",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.4965500235557556
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5195
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5083
+   },
+   {
+    "leaf_id": 308,
+    "leaf_tr": "Genetik ve Kişiselleştirilmiş Beslenme Bilimi",
+    "leaf_en": "Nutrigenomics and Personalised Nutrition",
+    "yol": "Biyomedikal ve Klinik Bilimler > Beslenme ve Diyetetik",
+    "skor": 0.5026
+   },
+   {
+    "leaf_id": 2190,
+    "leaf_tr": "Spor ve Genetik",
+    "leaf_en": "Sport and Genetic",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.4978
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.4975
+   },
+   {
+    "leaf_id": 2102,
+    "leaf_tr": "Gen-Çevre Etkileşimi",
+    "leaf_en": "Genetics-Environment Interaction",
+    "yol": "Psikoloji > Biyolojik Psikoloji",
+    "skor": 0.4927
+   },
+   {
+    "leaf_id": 469,
+    "leaf_tr": "Nöroloji ve Nöromüsküler Hastalıklar",
+    "leaf_en": "Neurology and Neuromuscular Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.4915
+   },
+   {
+    "leaf_id": 471,
+    "leaf_tr": "Periferik Sinir Sistemi",
+    "leaf_en": "Peripheral Nervous System",
+    "yol": "Biyomedikal ve Klinik Bilimler > Sinirbilim",
+    "skor": 0.4901
+   }
+  ]
+ },
+ {
+  "topic_id": "T12368",
+  "topic_name": "Grey System Theory Applications",
+  "keywords": [
+   "Grey System Theory",
+   "Time Series Prediction",
+   "Energy Consumption Forecasting",
+   "CO2 Emissions",
+   "Renewable Energy Consumption",
+   "Electricity Demand Forecasting",
+   "Nonlinear Grey Models",
+   "Forecasting Model Optimization",
+   "Multivariable Grey Model",
+   "Fractional Grey Model"
+  ],
+  "subfield": "Management Science and Operations Research",
+  "field": "Decision Sciences",
+  "mevcut": {
+   "leaf_id": 2726,
+   "leaf_tr": "Kâr Amacı Gütmeyen İşletme ve Yönetim",
+   "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+   "sim": 0.49667593836784363
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1562,
+    "leaf_tr": "Varyasyon Hesabı, Sistem Teorisinin Matematiksel Yönleri ve Kontrol Teorisi",
+    "leaf_en": "Calculus of Variations, Mathematical Aspects of Systems Theory and Control Theory",
+    "yol": "Matematik > Uygulamalı Matematik",
+    "skor": 0.5955
+   },
+   {
+    "leaf_id": 1670,
+    "leaf_tr": "Akışkan Akışı, Isı ve Kütle Transferinde Hesaplamalı Yöntemler (Hesaplamalı Akışkanlar Dinamiği Dahil)",
+    "leaf_en": "Computational Methods in Fluid Flow, Heat and Mass Transfer (Incl. Computational Fluid Dynamics)",
+    "yol": "Mühendislik > Akışkan Mekaniği ve Termal Mühendislik",
+    "skor": 0.5779
+   },
+   {
+    "leaf_id": 14,
+    "leaf_tr": "Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri",
+    "leaf_en": "Information Systems For Sustainable Development and The Public Good",
+    "yol": "Bilgi ve Bilgi İşleme Bilimleri > Bilgi Sistemleri",
+    "skor": 0.5753
+   },
+   {
+    "leaf_id": 1062,
+    "leaf_tr": "Yoğun Madde Modellemesi ve Yoğunluk Fonksiyonel Teorisi",
+    "leaf_en": "Condensed Matter Modelling and Density Functional Theory",
+    "yol": "Fizik > Yoğun Madde Fiziği",
+    "skor": 0.571
+   },
+   {
+    "leaf_id": 1913,
+    "leaf_tr": "Enerji Üretimi, Dönüşüm ve Depolama (Kimyasal ve Elektiksel hariç)",
+    "leaf_en": "Energy Generation, Conversion and Storage (Excl. Chemical and Electrical)",
+    "yol": "Mühendislik > Makine Mühendisliği",
+    "skor": 0.5646
+   },
+   {
+    "leaf_id": 1774,
+    "leaf_tr": "Kontrol Teorisi ve Uygulamaları",
+    "leaf_en": "Control Theoryand Applications",
+    "yol": "Mühendislik > Elektronik, Sensörler ve Dijital Donanım",
+    "skor": 0.5593
+   },
+   {
+    "leaf_id": 2733,
+    "leaf_tr": "Organizasyon ve Yönetim Teorisi",
+    "leaf_en": "Organisation and Management Theory",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+    "skor": 0.5584
+   },
+   {
+    "leaf_id": 2864,
+    "leaf_tr": "Sera Gazı Stok ve Atıkları",
+    "leaf_en": "Greenhouse Gas Inventories and Fluxes",
+    "yol": "Yer Bilimleri > İklim Değişikliği Bilimi",
+    "skor": 0.5564
+   }
+  ]
+ },
+ {
+  "topic_id": "T12489",
+  "topic_name": "Microbial Metabolites in Food Biotechnology",
+  "keywords": [
+   "Fructans",
+   "Inulin",
+   "Oligofructose",
+   "Prebiotics",
+   "Health Benefits",
+   "Dietary Fiber",
+   "Gut Microbiota",
+   "Calcium Absorption",
+   "Immunomodulation",
+   "Functional Food"
+  ],
+  "subfield": "Nutrition and Dietetics",
+  "field": "Nursing",
+  "mevcut": {
+   "leaf_id": 2231,
+   "leaf_tr": "Hemşirelik Esasları",
+   "yol": "Sağlık Bilimleri > Hemşirelik",
+   "sim": 0.49710264801979065
+  },
+  "adaylar": [
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6389
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6361
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6314
+   },
+   {
+    "leaf_id": 3026,
+    "leaf_tr": "Tarımda Enzim ve Mikrobiyal Biyoteknoloji",
+    "leaf_en": "Enzyme and Microbial Biotechnology in Agriculture",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Tarımsal Biyoteknoloji",
+    "skor": 0.6295
+   },
+   {
+    "leaf_id": 474,
+    "leaf_tr": "Metabolik Tıp",
+    "leaf_en": "Metabolic Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6166
+   },
+   {
+    "leaf_id": 477,
+    "leaf_tr": "Tıbbi Biyokimya - Karbonhidratlar",
+    "leaf_en": "Medical Biochemistry - Carbohydrates",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.6139
+   },
+   {
+    "leaf_id": 205,
+    "leaf_tr": "Hücre Metabolizması",
+    "leaf_en": "Cell Metabolism",
+    "yol": "Biyoloji > Biyokimya ve Hücre Biyolojisi",
+    "skor": 0.6097
+   },
+   {
+    "leaf_id": 2806,
+    "leaf_tr": "Fonksiyonel Gıdalar",
+    "leaf_en": "Functional Foods",
+    "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Gastronomi",
+    "skor": 0.6069
+   }
+  ]
+ },
+ {
+  "topic_id": "T10084",
+  "topic_name": "Musculoskeletal pain and rehabilitation",
+  "keywords": [
+   "Chronic Pain",
+   "Global Burden",
+   "Disability",
+   "Measurement Properties",
+   "Health Status Questionnaires",
+   "Low Back Pain",
+   "Psychological Factors",
+   "Clinical Trials",
+   "Epidemiology",
+   "Musculoskeletal Disorders"
+  ],
+  "subfield": "Pharmacology",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 386,
+   "leaf_tr": "Klinik Eczacılık ve Eczacılık Uygulaması",
+   "yol": "Biyomedikal ve Klinik Bilimler > Eczacılık ve İlaç Bilimleri",
+   "sim": 0.4981476664543152
+  },
+  "adaylar": [
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.6436
+   },
+   {
+    "leaf_id": 2180,
+    "leaf_tr": "Engelliler için Beden Eğitimi, Spor ve Fiziksel Aktivite",
+    "leaf_en": "Physical Training, Sports and Physical Activity For Disabled",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6295
+   },
+   {
+    "leaf_id": 2195,
+    "leaf_tr": "Başlıca Küresel Hastalık Yükleri",
+    "leaf_en": "Major Global Burdens of Disease",
+    "yol": "Sağlık Bilimleri > Epidemiyoloji",
+    "skor": 0.6289
+   },
+   {
+    "leaf_id": 2191,
+    "leaf_tr": "Egzersiz ve Spor Psikolojisi",
+    "leaf_en": "Exercise and Sports Psychology",
+    "yol": "Sağlık Bilimleri > Egzersiz ve Spor Bilimleri",
+    "skor": 0.6202
+   },
+   {
+    "leaf_id": 2243,
+    "leaf_tr": "Fiziksel Tıp ve Rehabilitasyon",
+    "leaf_en": "Physical Medicine and Rehabilitation",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.6135
+   },
+   {
+    "leaf_id": 2252,
+    "leaf_tr": "Rehabilitasyon",
+    "leaf_en": "Rehabilitation",
+    "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "skor": 0.6116
+   },
+   {
+    "leaf_id": 2121,
+    "leaf_tr": "Psikoterapi Uygulama ve Araştırmaları",
+    "leaf_en": "Psychotherapy Practise and Research",
+    "yol": "Psikoloji > Klinik ve Sağlık Psikolojisi",
+    "skor": 0.6112
+   },
+   {
+    "leaf_id": 2154,
+    "leaf_tr": "Ölçme Eşdeğerliliği",
+    "leaf_en": "Measurement Equivalence",
+    "yol": "Psikoloji > Test, Ölçme ve Psikometri",
+    "skor": 0.6097
+   }
+  ]
+ },
+ {
+  "topic_id": "T12849",
+  "topic_name": "Parvovirus B19 Infection Studies",
+  "keywords": [
+   "Parvovirus B19",
+   "Fetal Hydrops",
+   "Autoimmune Disease",
+   "Erythrovirus",
+   "Intrauterine Infection",
+   "Viral Pathogenesis",
+   "Nonimmune Hydrops Fetalis",
+   "Pregnancy Complications",
+   "Immunocompromised Host",
+   "Viral Transmission"
+  ],
+  "subfield": "Infectious Diseases",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2217,
+   "leaf_tr": "Toplum Çocuk Sağlığı",
+   "yol": "Sağlık Bilimleri > Halk Sağlığı",
+   "sim": 0.4981536865234375
+  },
+  "adaylar": [
+   {
+    "leaf_id": 335,
+    "leaf_tr": "Çocuk Bulaşıcı Hastalıkları",
+    "leaf_en": "Pediatric Infectious Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5296
+   },
+   {
+    "leaf_id": 507,
+    "leaf_tr": "Fetal Gelişim ve Tıp",
+    "leaf_en": "Foetal Development and Medicine",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5291
+   },
+   {
+    "leaf_id": 341,
+    "leaf_tr": "Çocuk İmmünolojisi ve Alerji Hastalıkları",
+    "leaf_en": "Pediatric Immunology and Allergic Diseases",
+    "yol": "Biyomedikal ve Klinik Bilimler > Çocuk Sağlığı ve Hastalıkları",
+    "skor": 0.5226
+   },
+   {
+    "leaf_id": 3076,
+    "leaf_tr": "Veteriner Histoloji ve Embriyolojisi",
+    "leaf_en": "Veterinary Histology and Embryology",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Veteriner Bilimleri",
+    "skor": 0.5195
+   },
+   {
+    "leaf_id": 508,
+    "leaf_tr": "Histoloji ve Embriyoloji",
+    "leaf_en": "Histology and Embryology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Üreme Tıbbı",
+    "skor": 0.5097
+   },
+   {
+    "leaf_id": 2172,
+    "leaf_tr": "Doğumun Psikososyal Yönleri ve Perinatal Ruh Sağlığı",
+    "leaf_en": "Psychosocial Aspects of Childbirth and Perinatal Mental Health",
+    "yol": "Sağlık Bilimleri > Ebelik",
+    "skor": 0.5088
+   },
+   {
+    "leaf_id": 3086,
+    "leaf_tr": "Veteriner İç Hastalıkları",
+    "leaf_en": "Veterinary Internal Medicine",
+    "yol": "Ziraat, Veterinerlik ve Gıda Bilimleri > Veteriner Bilimleri",
+    "skor": 0.5021
+   },
+   {
+    "leaf_id": 497,
+    "leaf_tr": "Temel İmmünoloji",
+    "leaf_en": "Basic Immunology",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Mikrobiyoloji",
+    "skor": 0.4989
+   }
+  ]
+ },
+ {
+  "topic_id": "T13279",
+  "topic_name": "Safe Handling of Antineoplastic Drugs",
+  "keywords": [
+   "Antineoplastic Drugs",
+   "Occupational Exposure",
+   "Health Care Workers",
+   "Surface Contamination",
+   "Biological Monitoring",
+   "Closed-System Device",
+   "Genotoxic Effects",
+   "Pharmacy Personnel",
+   "Environmental Monitoring",
+   "Safety Guidelines"
+  ],
+  "subfield": "Occupational Therapy",
+  "field": "Health Professions",
+  "mevcut": {
+   "leaf_id": 2252,
+   "leaf_tr": "Rehabilitasyon",
+   "yol": "Sağlık Bilimleri > Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+   "sim": 0.49831679463386536
+  },
+  "adaylar": [
+   {
+    "leaf_id": 485,
+    "leaf_tr": "Nanotoksikoloji, Sağlık ve Güvenlik",
+    "leaf_en": "Nanotoxicology, Health and Safety",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.6047
+   },
+   {
+    "leaf_id": 479,
+    "leaf_tr": "Tıbbi Biyokimya - Nükleik Asitler",
+    "leaf_en": "Medical Biochemistry - Nucleic Acids",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5875
+   },
+   {
+    "leaf_id": 1437,
+    "leaf_tr": "Kalite Kontrolü, Kemometri, İzlenebilirlik ve Metrolojik Kimya",
+    "leaf_en": "Quality Assurance, Chemometrics, Traceability and Metrological Chemistry",
+    "yol": "Kimya > Analitik Kimya",
+    "skor": 0.5852
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5809
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5784
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.577
+   },
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5725
+   },
+   {
+    "leaf_id": 486,
+    "leaf_tr": "Nükleik Asit ve Proteinlerin Tıbbi Moleküler Mühendisliği",
+    "leaf_en": "Medical Molecular Engineering of Nucleic Acids and Proteins",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5698
+   }
+  ]
+ },
+ {
+  "topic_id": "T11157",
+  "topic_name": "Chronic Lymphocytic Leukemia Research",
+  "keywords": [
+   "Chronic Lymphocytic Leukemia",
+   "Genomic Aberrations",
+   "BTK Inhibitors",
+   "Rituximab",
+   "Ibrutinib",
+   "Prognostic Factors",
+   "TP53 Mutation",
+   "Waldenström Macroglobulinemia",
+   "Immunoglobulin Mutation",
+   "Therapeutic Targets"
+  ],
+  "subfield": "Genetics",
+  "field": "Medicine",
+  "mevcut": {
+   "leaf_id": 2269,
+   "leaf_tr": "Multimorbidite",
+   "yol": "Sağlık Bilimleri > Sağlık Hizmetleri ve Sistemleri",
+   "sim": 0.49937382340431213
+  },
+  "adaylar": [
+   {
+    "leaf_id": 1493,
+    "leaf_tr": "Biyolojik Makromoleküllerin Karakterizasyonu",
+    "leaf_en": "Characterisation of Biological Macromolecules",
+    "yol": "Kimya > Tıbbi ve Biyomoleküler Kimya",
+    "skor": 0.5647
+   },
+   {
+    "leaf_id": 460,
+    "leaf_tr": "Öngörücü ve Prognostik Belirteçler",
+    "leaf_en": "Predictive and Prognostic Markers",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5631
+   },
+   {
+    "leaf_id": 483,
+    "leaf_tr": "Gen ve Moleküler Tedavi",
+    "leaf_en": "Gene and Molecular Therapy",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.5576
+   },
+   {
+    "leaf_id": 476,
+    "leaf_tr": "Tıbbi biyokimya - İnorganik Elementler ve Bileşikler",
+    "leaf_en": "Medical Biochemistry - Inorganic Elements and Compounds",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5448
+   },
+   {
+    "leaf_id": 459,
+    "leaf_tr": "Moleküler Hedefler",
+    "leaf_en": "Molecular Targets",
+    "yol": "Biyomedikal ve Klinik Bilimler > Onkoloji ve Karsinogenez",
+    "skor": 0.5424
+   },
+   {
+    "leaf_id": 480,
+    "leaf_tr": "Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik",
+    "leaf_en": "Medical Biochemistry - Proteins, Peptides and Proteomics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5406
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.54
+   },
+   {
+    "leaf_id": 475,
+    "leaf_tr": "Tıbbi Biyokimya - Amino Asitler ve Metabolitler",
+    "leaf_en": "Medical Biochemistry - Amino Acids and Metabolites",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyokimya ve Metabolomik",
+    "skor": 0.5396
+   }
+  ]
+ },
+ {
+  "topic_id": "T14328",
+  "topic_name": "Diverse scientific research topics",
+  "keywords": [
+   "Log Transformation",
+   "Biomedical Research",
+   "Teaching Methods",
+   "Education",
+   "Statistical Methods",
+   "Scientific Inquiry",
+   "Technology-based Instruction",
+   "Mathematical Models",
+   "Ethnobotanical Survey",
+   "Digital Video Library"
+  ],
+  "subfield": "Management Science and Operations Research",
+  "field": "Decision Sciences",
+  "mevcut": {
+   "leaf_id": 2726,
+   "leaf_tr": "Kâr Amacı Gütmeyen İşletme ve Yönetim",
+   "yol": "Ticaret, Yönetim, Turizm ve Hizmetler > Strateji, Yönetim ve Örgütsel Davranış",
+   "sim": 0.49968838691711426
+  },
+  "adaylar": [
+   {
+    "leaf_id": 723,
+    "leaf_tr": "Eğitimin Kültürler Arası Karşılaştırmaları:Uluslararası Sınavlar",
+    "leaf_en": "Cross-Cultural Comparisons of Education: International Examinations",
+    "yol": "Eğitim > Bilgisayar Tabanlı Sınav Uygulamaları",
+    "skor": 0.6384
+   },
+   {
+    "leaf_id": 530,
+    "leaf_tr": "Biyoemniyet Bilimi ve İstilacı Türler Ekolojisi",
+    "leaf_en": "Biosecurity Science and Invasive Species Ecology",
+    "yol": "Çevre Bilimleri > Ekolojik Uygulamalar",
+    "skor": 0.6331
+   },
+   {
+    "leaf_id": 489,
+    "leaf_tr": "Tıbbi Biyoteknoloji (Diğer)",
+    "leaf_en": "Medical Biotechnology (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.6297
+   },
+   {
+    "leaf_id": 1350,
+    "leaf_tr": "Bilim ve Teknoloji Sosyolojisi ve Sosyal Bilimler",
+    "leaf_en": "Sociology and Social Studies of Science and Technology",
+    "yol": "Sosyal ve Beşeri Bilimler > Sosyoloji",
+    "skor": 0.6204
+   },
+   {
+    "leaf_id": 485,
+    "leaf_tr": "Nanotoksikoloji, Sağlık ve Güvenlik",
+    "leaf_en": "Nanotoxicology, Health and Safety",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.615
+   },
+   {
+    "leaf_id": 450,
+    "leaf_tr": "Klinik Tıp Bilimleri (Diğer)",
+    "leaf_en": "Clinical Sciences (Other)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Klinik Tıp Bilimleri",
+    "skor": 0.6128
+   },
+   {
+    "leaf_id": 487,
+    "leaf_tr": "Rejeneratif Tıp (kök hücreler dahil)",
+    "leaf_en": "Regenerative Medicine (Incl. Stem Cells)",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.6112
+   },
+   {
+    "leaf_id": 488,
+    "leaf_tr": "Tıbbi Biyoteknolojik Tanılama",
+    "leaf_en": "Medical Biotechnology Diagnostics",
+    "yol": "Biyomedikal ve Klinik Bilimler > Tıbbi Biyoteknoloji",
+    "skor": 0.61
+   }
+  ]
+ }
+]
