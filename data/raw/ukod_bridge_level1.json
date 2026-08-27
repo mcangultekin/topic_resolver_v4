@@ -1,0 +1,41 @@
+{
+  "_aciklama": "OpenAlex field (26) <-> UKOD Seviye-1 (23) elle eşleme. primary=en iyi eşleşme, secondary=ikincil aday (varsa). Adım 2/3'te aday havuzunu daraltmak için kullanılacak.",
+  "mappings": [
+    {"openalex_field": "Agricultural and Biological Sciences", "field_id": "https://openalex.org/fields/11", "primary": "Ziraat, Veterinerlik ve Gıda Bilimleri", "primary_id": 2908, "secondary": "Biyoloji", "secondary_id": 174},
+    {"openalex_field": "Arts and Humanities", "field_id": "https://openalex.org/fields/12", "primary": "Sanat ve Edebiyat", "primary_id": 2286, "secondary": "Sosyal ve Beşeri Bilimler", "secondary_id": 1154},
+    {"openalex_field": "Biochemistry, Genetics and Molecular Biology", "field_id": "https://openalex.org/fields/13", "primary": "Biyoloji", "primary_id": 174, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Business, Management and Accounting", "field_id": "https://openalex.org/fields/14", "primary": "Ticaret, Yönetim, Turizm ve Hizmetler", "primary_id": 2598, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Chemical Engineering", "field_id": "https://openalex.org/fields/15", "primary": "Mühendislik", "primary_id": 1666, "secondary": "Kimya", "secondary_id": 1430},
+    {"openalex_field": "Chemistry", "field_id": "https://openalex.org/fields/16", "primary": "Kimya", "primary_id": 1430, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Computer Science", "field_id": "https://openalex.org/fields/17", "primary": "Bilgi ve Bilgi İşleme Bilimleri", "primary_id": 0, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Decision Sciences", "field_id": "https://openalex.org/fields/18", "primary": "Ticaret, Yönetim, Turizm ve Hizmetler", "primary_id": 2598, "secondary": "Mühendislik", "secondary_id": 1666},
+    {"openalex_field": "Dentistry", "field_id": "https://openalex.org/fields/35", "primary": "Sağlık Bilimleri", "primary_id": 2169, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Earth and Planetary Sciences", "field_id": "https://openalex.org/fields/19", "primary": "Yer Bilimleri", "primary_id": 2816, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Economics, Econometrics and Finance", "field_id": "https://openalex.org/fields/20", "primary": "Ekonomi", "primary_id": 834, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Energy", "field_id": "https://openalex.org/fields/21", "primary": "Mühendislik", "primary_id": 1666, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Engineering", "field_id": "https://openalex.org/fields/22", "primary": "Mühendislik", "primary_id": 1666, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Environmental Science", "field_id": "https://openalex.org/fields/23", "primary": "Çevre Bilimleri", "primary_id": 512, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Health Professions", "field_id": "https://openalex.org/fields/36", "primary": "Sağlık Bilimleri", "primary_id": 2169, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Immunology and Microbiology", "field_id": "https://openalex.org/fields/24", "primary": "Biyomedikal ve Klinik Bilimler", "primary_id": 305, "secondary": "Biyoloji", "secondary_id": 174},
+    {"openalex_field": "Materials Science", "field_id": "https://openalex.org/fields/25", "primary": "Mühendislik", "primary_id": 1666, "secondary": "Kimya", "secondary_id": 1430},
+    {"openalex_field": "Mathematics", "field_id": "https://openalex.org/fields/26", "primary": "Matematik", "primary_id": 1501, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Medicine", "field_id": "https://openalex.org/fields/27", "primary": "Sağlık Bilimleri", "primary_id": 2169, "secondary": "Biyomedikal ve Klinik Bilimler", "secondary_id": 305},
+    {"openalex_field": "Neuroscience", "field_id": "https://openalex.org/fields/28", "primary": "Biyomedikal ve Klinik Bilimler", "primary_id": 305, "secondary": "Psikoloji", "secondary_id": 2085},
+    {"openalex_field": "Nursing", "field_id": "https://openalex.org/fields/29", "primary": "Sağlık Bilimleri", "primary_id": 2169, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Pharmacology, Toxicology and Pharmaceutics", "field_id": "https://openalex.org/fields/30", "primary": "Biyomedikal ve Klinik Bilimler", "primary_id": 305, "secondary": "Sağlık Bilimleri", "secondary_id": 2169},
+    {"openalex_field": "Physics and Astronomy", "field_id": "https://openalex.org/fields/31", "primary": "Fizik", "primary_id": 992, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Psychology", "field_id": "https://openalex.org/fields/32", "primary": "Psikoloji", "primary_id": 2085, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Social Sciences", "field_id": "https://openalex.org/fields/33", "primary": "Sosyal ve Beşeri Bilimler", "primary_id": 1154, "secondary": null, "secondary_id": null},
+    {"openalex_field": "Veterinary", "field_id": "https://openalex.org/fields/34", "primary": "Ziraat, Veterinerlik ve Gıda Bilimleri", "primary_id": 2908, "secondary": null, "secondary_id": null}
+  ],
+  "eslesmeyen_ukod_dallari": [
+    {"id": 549, "tr": "Dil, İletişim ve Kültür", "not": "OpenAlex'te dağınık (Arts and Humanities + Social Sciences arası), tek field'a bağlanamadı"},
+    {"id": 714, "tr": "Eğitim", "not": "OpenAlex field listesinde ayrı 'Education' yok, Social Sciences altında subfield olarak var"},
+    {"id": 929, "tr": "Felsefe", "not": "Arts and Humanities altında subfield, ayrı field değil"},
+    {"id": 1076, "tr": "Hukuk ve Yasal Çalışmalar", "not": "Social Sciences altında subfield olarak var, ayrı field değil"},
+    {"id": 1430, "tr": "Kimya", "not": "eşleşti (Chemistry + Chemical Engineering secondary)"},
+    {"id": 1565, "tr": "Mimari ve Tasarım", "not": "Engineering/Arts arası dağınık, ayrı field yok"},
+    {"id": 2400, "tr": "Tarih, Miras ve Arkeoloji", "not": "Arts and Humanities altında subfield"},
+    {"id": 3091, "tr": "Din Araştırmaları", "not": "Arts and Humanities altında subfield"}
+  ]
+}

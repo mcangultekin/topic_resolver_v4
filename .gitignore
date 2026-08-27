@@ -2,10 +2,22 @@
 __pycache__/
 *.pyc
 .venv/
-venv/
+.pytest_cache/
 .env
-# büyük ara çıktılar / model artefaktları
+
+# Yeniden üretilebilir ara çıktılar — repoya girmez
 artifacts/
+!artifacts/.gitkeep
+!artifacts/vectors/.gitkeep
+
+# Büyük ikili dosyalar
 *.parquet
 *.keras
 *.safetensors
+*.npy
+
+# Ölçüm setleri — büyük, repoya girmez (588 MB)
+data/eval/*.jsonl
+
+# R konsol geçmişi
+.Rhistory
