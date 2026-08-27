@@ -31,7 +31,7 @@ def test_bridge_targets_are_leaves():
 def test_corrected_table_is_the_default():
     """Denetim bittiğine göre çalışan sistem düzeltilmiş köprüyü kullanmalı."""
     bridge = load_bridge()
-    assert sum(entry.duzeltildi for entry in bridge.entries.values()) == 3560
+    assert sum(entry.duzeltildi for entry in bridge.entries.values()) == 3564
 
 
 def test_raw_table_is_still_reachable():

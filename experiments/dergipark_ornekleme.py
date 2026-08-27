@@ -2,8 +2,11 @@
 
 `data/eval/dergipark_all_papers.jsonl` 130.615 gerçek DergiPark makalesi
 içeriyor ve UKOD etiketi YOK. Bu yüzden burada doğruluk ölçülemez; amaç
-sistemin gerçek girdide ne ürettiğini görmek ve ham köprü ile elle
-düzeltilmiş köprüyü yan yana koymaktır.
+sistemin gerçek girdide ne ürettiğini görmek ve devralınan ham köprü ile
+elle düzeltilmiş köprüyü yan yana koymaktır.
+
+`load_bridge()` artık varsayılan olarak düzeltmeleri uyguluyor; ham tablo
+açıkça `duzeltmeleri_uygula=False` ile istenir.
 
 Örneklem dergiye göre çeşitlendirilir (aynı dergiden en fazla bir makale),
 böylece tek bir alanın baskın olması engellenir.
@@ -53,8 +56,8 @@ def main() -> None:
     args = ayristirici.parse_args()
 
     catalog = load_catalog()
-    ham = load_bridge()
-    duzeltilmis = load_bridge(duzeltmeleri_uygula=True)
+    ham = load_bridge(duzeltmeleri_uygula=False)
+    duzeltilmis = load_bridge()
     resolver = OpenAlexModelResolver(catalog=catalog)
 
     makaleler = ornekle(args.n, args.seed)
