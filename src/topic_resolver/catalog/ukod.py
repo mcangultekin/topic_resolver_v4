@@ -9,7 +9,7 @@ from typing import Iterator
 
 from ..paths import UKOD_NODES
 
-EXPECTED_LEVEL_COUNTS = {1: 23, 2: 230, 3: 2856}
+EXPECTED_LEVEL_COUNTS = {1: 23, 2: 230, 3: 2857}
 
 
 class UkodError(ValueError):

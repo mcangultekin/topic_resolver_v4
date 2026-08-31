@@ -1,0 +1,2452 @@
+[
+  {
+    "subfield": "Accounting",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2674,
+    "l2_tr": "Muhasebe, Denetim ve Mali Sorumluluk",
+    "l2_en": "Accounting, Auditing and Accountability",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Acoustics and Ultrasonics",
+    "field": "Physics and Astronomy",
+    "l2_id": 1013,
+    "l2_tr": "Klasik Fizik",
+    "l2_en": "Classical Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Akustiğe özel kategori yok, Klasik Fizik varsayıldı"
+  },
+  {
+    "subfield": "Aerospace Engineering",
+    "field": "Engineering",
+    "l2_id": 2047,
+    "l2_tr": "Uzay Mühendisliği",
+    "l2_en": "Aerospace Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Aging",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Yaşlanma biyolojisine özel kategori yok"
+  },
+  {
+    "subfield": "Agronomy and Crop Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 3032,
+    "l2_tr": "Tarla Bitkileri Yetiştirme ve Islahı",
+    "l2_en": "Field Crops and Pasture Production",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Algebra and Number Theory",
+    "field": "Mathematics",
+    "l2_id": 1540,
+    "l2_tr": "Temel Matematik",
+    "l2_en": "Pure Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Analytical Chemistry",
+    "field": "Chemistry",
+    "l2_id": 1431,
+    "l2_tr": "Analitik Kimya",
+    "l2_en": "Analytical Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Anatomy",
+    "field": "Medicine",
+    "l2_id": 490,
+    "l2_tr": "Tıbbi Fizyoloji",
+    "l2_en": "Medical Physiology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Anatomiye özel kategori yok, Tıbbi Fizyoloji varsayıldı"
+  },
+  {
+    "subfield": "Anesthesiology and Pain Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Animal Science and Zoology",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 275,
+    "l2_tr": "Hayvan Bilimi",
+    "l2_en": "Zoology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Hayvansal Üretim (Zootechny) de makul alternatif"
+  },
+  {
+    "subfield": "Anthropology",
+    "field": "Social Sciences",
+    "l2_id": 1155,
+    "l2_tr": "Antropoloji",
+    "l2_en": "Anthropology",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Applied Mathematics",
+    "field": "Mathematics",
+    "l2_id": 1554,
+    "l2_tr": "Uygulamalı Matematik",
+    "l2_en": "Applied Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Applied Microbiology and Biotechnology",
+    "field": "Immunology and Microbiology",
+    "l2_id": 296,
+    "l2_tr": "Mikrobiyoloji",
+    "l2_en": "Microbiology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Field temel bilim, uygulamalı/tıbbi mikrobiyoloji arasında"
+  },
+  {
+    "subfield": "Applied Psychology",
+    "field": "Psychology",
+    "l2_id": 2159,
+    "l2_tr": "Uygulamalı ve Gelişimsel Psikoloji",
+    "l2_en": "Applied and Developmental Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Aquatic Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 2977,
+    "l2_tr": "Sucul Kültür ve Balıkçılık",
+    "l2_en": "Aquaculture and Fisheries",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Archeology",
+    "field": "Arts and Humanities",
+    "l2_id": 2401,
+    "l2_tr": "Arkeoloji",
+    "l2_en": "Archaeology",
+    "l1_tr": "Tarih, Miras ve Arkeoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Architecture",
+    "field": "Engineering",
+    "l2_id": 1603,
+    "l2_tr": "Mimarlık",
+    "l2_en": "Architecture",
+    "l1_tr": "Mimari ve Tasarım",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Artificial Intelligence",
+    "field": "Computer Science",
+    "l2_id": 146,
+    "l2_tr": "Yapay Zeka",
+    "l2_en": "Artificial Intelligence",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Astronomy and Astrophysics",
+    "field": "Physics and Astronomy",
+    "l2_id": 993,
+    "l2_tr": "Astronomik Bilimler",
+    "l2_en": "Astronomical Sciences",
+    "l1_tr": "Fizik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Atmospheric Science",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2817,
+    "l2_tr": "Atmosfer Bilimleri",
+    "l2_en": "Atmospheric Sciences",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "field": "Physics and Astronomy",
+    "l2_id": 1005,
+    "l2_tr": "Atomik, Moleküler ve Optik Fizik",
+    "l2_en": "Atomic, Molecular and Optical Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Automotive Engineering",
+    "field": "Engineering",
+    "l2_id": 1994,
+    "l2_tr": "Otomotiv Mühendisliği",
+    "l2_en": "Automotive Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Behavioral Neuroscience",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Psikoloji > Bilişsel ve Hesaplamalı Psikoloji de makul alternatif"
+  },
+  {
+    "subfield": "Biochemistry",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Bioengineering",
+    "field": "Chemical Engineering",
+    "l2_id": 1699,
+    "l2_tr": "Biyomühendislik",
+    "l2_en": "Bioengineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biological Psychiatry",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biomaterials",
+    "field": "Materials Science",
+    "l2_id": 1699,
+    "l2_tr": "Biyomühendislik",
+    "l2_en": "Bioengineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Kimya (Tıbbi ve Biyomoleküler Kimya) de makul alternatif"
+  },
+  {
+    "subfield": "Biomedical Engineering",
+    "field": "Engineering",
+    "l2_id": 1682,
+    "l2_tr": "Biyomedikal Mühendisliği",
+    "l2_en": "Biomedical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biophysics",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 1047,
+    "l2_tr": "Tıbbi ve Biyolojik Fizik",
+    "l2_en": "Medical and Biological Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biotechnology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 235,
+    "l2_tr": "Endüstriyel Biyoteknoloji",
+    "l2_en": "Industrial Biotechnology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Biyoteknoloji UKOD'da 4 farklı L1'e (Biyoloji/Çevre/Ziraat/Biyomedikal) dağılmış, genel biyoteknoloji için Biyoloji varsayıldı"
+  },
+  {
+    "subfield": "Building and Construction",
+    "field": "Engineering",
+    "l2_id": 1651,
+    "l2_tr": "Yapı",
+    "l2_en": "Building",
+    "l1_tr": "Mimari ve Tasarım",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Business and International Management",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2718,
+    "l2_tr": "Strateji, Yönetim ve Örgütsel Davranış",
+    "l2_en": "Strategy, Management and Organisational Behaviour",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cancer Research",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 451,
+    "l2_tr": "Onkoloji ve Karsinogenez",
+    "l2_en": "Oncology and Carcinogenesis",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cardiology and Cardiovascular Medicine",
+    "field": "Medicine",
+    "l2_id": 410,
+    "l2_tr": "Kardiyovasküler Tıp ve Hematoloji",
+    "l2_en": "Cardiovascular Medicine and Haematology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Catalysis",
+    "field": "Chemical Engineering",
+    "l2_id": 1852,
+    "l2_tr": "Kimya Mühendisliği",
+    "l2_en": "Chemical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cell Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cellular and Molecular Neuroscience",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ceramics and Composites",
+    "field": "Materials Science",
+    "l2_id": 1466,
+    "l2_tr": "Makromoleküler ve Malzeme Kimyası",
+    "l2_en": "Macromolecular and Materials Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Chemical Health and Safety",
+    "field": "Chemical Engineering",
+    "l2_id": 1852,
+    "l2_tr": "Kimya Mühendisliği",
+    "l2_en": "Chemical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Civil and Structural Engineering",
+    "field": "Engineering",
+    "l2_id": 1804,
+    "l2_tr": "İnşaat Mühendisliği",
+    "l2_en": "Civil Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Classics",
+    "field": "Arts and Humanities",
+    "l2_id": 2443,
+    "l2_tr": "Eskiçağ Tarihi",
+    "l2_en": "Ancient History",
+    "l1_tr": "Tarih, Miras ve Arkeoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Clinical Biochemistry",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 473,
+    "l2_tr": "Tıbbi Biyokimya ve Metabolomik",
+    "l2_en": "Medical Biochemistry and Metabolomics",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Clinical Psychology",
+    "field": "Psychology",
+    "l2_id": 2117,
+    "l2_tr": "Klinik ve Sağlık Psikolojisi",
+    "l2_en": "Clinical and Health Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cognitive Neuroscience",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Psikoloji > Bilişsel ve Hesaplamalı Psikoloji de makul alternatif"
+  },
+  {
+    "subfield": "Communication",
+    "field": "Social Sciences",
+    "l2_id": 642,
+    "l2_tr": "İletişim ve Medya Çalışmaları",
+    "l2_en": "Communication and Media Studies",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Complementary and Manual Therapy",
+    "field": "Health Professions",
+    "l2_id": 2205,
+    "l2_tr": "Geleneksel, Tamamlayıcı ve Bütünleştirici Tıp",
+    "l2_en": "Traditional, Complementary and Integrative Medicine",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Complementary and alternative medicine",
+    "field": "Medicine",
+    "l2_id": 2205,
+    "l2_tr": "Geleneksel, Tamamlayıcı ve Bütünleştirici Tıp",
+    "l2_en": "Traditional, Complementary and Integrative Medicine",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computational Mathematics",
+    "field": "Mathematics",
+    "l2_id": 1532,
+    "l2_tr": "Sayısal ve Hesaplamalı Matematik",
+    "l2_en": "Numerical and Computational Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computational Mechanics",
+    "field": "Engineering",
+    "l2_id": 1667,
+    "l2_tr": "Akışkan Mekaniği ve Termal Mühendislik",
+    "l2_en": "Fluid Mechanics and Thermal Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computational Theory and Mathematics",
+    "field": "Computer Science",
+    "l2_id": 57,
+    "l2_tr": "Hesaplama Teorisi",
+    "l2_en": "Theory of Computation",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Graphics and Computer-Aided Design",
+    "field": "Computer Science",
+    "l2_id": 43,
+    "l2_tr": "Grafikler, Artırılmış Gerçeklik ve Oyunlar",
+    "l2_en": "Graphics, Augmented Reality and Games",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Networks and Communications",
+    "field": "Computer Science",
+    "l2_id": 1794,
+    "l2_tr": "İletişim Mühendisliği",
+    "l2_en": "Communications Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Computer Science Applications",
+    "field": "Computer Science",
+    "l2_id": 123,
+    "l2_tr": "Uygulamalı Bilgi İşleme",
+    "l2_en": "Applied Computing",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Vision and Pattern Recognition",
+    "field": "Computer Science",
+    "l2_id": 17,
+    "l2_tr": "Bilgisayar Görüşü ve Çoklu Ortam Hesaplama",
+    "l2_en": "Computer Vision and Multimedia Computation",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Condensed Matter Physics",
+    "field": "Physics and Astronomy",
+    "l2_id": 1059,
+    "l2_tr": "Yoğun Madde Fiziği",
+    "l2_en": "Condensed Matter Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Conservation",
+    "field": "Arts and Humanities",
+    "l2_id": 2350,
+    "l2_tr": "Sanat Eserleri Restorasyonu ve Korunması",
+    "l2_en": "Restoration and Conservation of Art Works",
+    "l1_tr": "Sanat ve Edebiyat",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Control and Systems Engineering",
+    "field": "Engineering",
+    "l2_id": 1878,
+    "l2_tr": "Kontrol Mühendisliği, Mekatronik ve Robotik",
+    "l2_en": "Control Engineering, Mechatronics and Robotics",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Critical Care and Intensive Care Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Cultural Studies",
+    "field": "Social Sciences",
+    "l2_id": 671,
+    "l2_tr": "Kültürel çalışmalar",
+    "l2_en": "Cultural Studies",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Demography",
+    "field": "Social Sciences",
+    "l2_id": 1199,
+    "l2_tr": "Demografi",
+    "l2_en": "Demography",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Dermatology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Dermatolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Development",
+    "field": "Social Sciences",
+    "l2_id": 1228,
+    "l2_tr": "Gelişme Çalışmaları",
+    "l2_en": "Development Studies",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Developmental Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Gelişimsel biyolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Developmental Neuroscience",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Developmental and Educational Psychology",
+    "field": "Psychology",
+    "l2_id": 2108,
+    "l2_tr": "Gelişim Psikolojisi",
+    "l2_en": "Developmental Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": true,
+    "not": "Eğitim boyutu Psikoloji L1'inde karşılanmıyor"
+  },
+  {
+    "subfield": "Discrete Mathematics and Combinatorics",
+    "field": "Mathematics",
+    "l2_id": 1540,
+    "l2_tr": "Temel Matematik",
+    "l2_en": "Pure Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Drug Discovery",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "l2_id": 373,
+    "l2_tr": "Eczacılık ve İlaç Bilimleri",
+    "l2_en": "Pharmacology and Pharmaceutical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Earth-Surface Processes",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2828,
+    "l2_tr": "Fiziksel Coğrafya ve Çevre Jeolojisi",
+    "l2_en": "Physical Geography and Environmental Geology",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ecological Modeling",
+    "field": "Environmental Science",
+    "l2_id": 529,
+    "l2_tr": "Ekolojik Uygulamalar",
+    "l2_en": "Ecological Applications",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ecology",
+    "field": "Environmental Science",
+    "l2_id": 529,
+    "l2_tr": "Ekolojik Uygulamalar",
+    "l2_en": "Ecological Applications",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": true,
+    "not": "Biyoloji > Ekoloji de makul alternatif (Agricultural and Biological Sciences field'indeki ayrı 'Ecology, Evolution...' subfield'inden farklı)"
+  },
+  {
+    "subfield": "Ecology, Evolution, Behavior and Systematics",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 219,
+    "l2_tr": "Ekoloji",
+    "l2_en": "Ecology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Evrimsel Biyoloji de makul alternatif"
+  },
+  {
+    "subfield": "Economics and Econometrics",
+    "field": "Economics, Econometrics and Finance",
+    "l2_id": 908,
+    "l2_tr": "Uygulamalı Ekonomi",
+    "l2_en": "Applied Economics",
+    "l1_tr": "Ekonomi",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=79), Ekonomi'nin 6 alt dalına (Ekonometri dahil) bölünebilir"
+  },
+  {
+    "subfield": "Education",
+    "field": "Social Sciences",
+    "l2_id": 825,
+    "l2_tr": "Eğitim Üzerine Çalışmalar",
+    "l2_en": "Studies on Education",
+    "l1_tr": "Eğitim",
+    "belirsiz": true,
+    "not": "Çok büyük subfield (n=137), Eğitim L1'inin 14 alt dalına bölünebilir"
+  },
+  {
+    "subfield": "Electrical and Electronic Engineering",
+    "field": "Engineering",
+    "l2_id": 1745,
+    "l2_tr": "Elektrik Mühendisliği",
+    "l2_en": "Electrical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=117), Elektronik/Sensörler ile bölünebilir"
+  },
+  {
+    "subfield": "Electrochemistry",
+    "field": "Chemistry",
+    "l2_id": 1442,
+    "l2_tr": "Fiziksel Kimya",
+    "l2_en": "Physical Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Electronic, Optical and Magnetic Materials",
+    "field": "Materials Science",
+    "l2_id": 1928,
+    "l2_tr": "Malzeme Mühendisliği",
+    "l2_en": "Materials Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Emergency Medical Services",
+    "field": "Health Professions",
+    "l2_id": 2256,
+    "l2_tr": "Sağlık Hizmetleri ve Sistemleri",
+    "l2_en": "Health Services and Systems",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Acil sağlık hizmetlerine özel kategori yok"
+  },
+  {
+    "subfield": "Emergency Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Endocrine and Autonomic Systems",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Tıbbi Fizyoloji de makul alternatif"
+  },
+  {
+    "subfield": "Endocrinology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 490,
+    "l2_tr": "Tıbbi Fizyoloji",
+    "l2_en": "Medical Physiology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Field temel bilim ama endokrinoloji doğası gereği tıbbi/fizyolojik"
+  },
+  {
+    "subfield": "Endocrinology, Diabetes and Metabolism",
+    "field": "Medicine",
+    "l2_id": 473,
+    "l2_tr": "Tıbbi Biyokimya ve Metabolomik",
+    "l2_en": "Medical Biochemistry and Metabolomics",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Energy Engineering and Power Technology",
+    "field": "Energy",
+    "l2_id": 1781,
+    "l2_tr": "Enerji Sistemleri Mühendisliği",
+    "l2_en": "Energy Systems Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Environmental Chemistry",
+    "field": "Environmental Science",
+    "l2_id": 1712,
+    "l2_tr": "Çevre Mühendisliği",
+    "l2_en": "Environmental Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Environmental Engineering",
+    "field": "Environmental Science",
+    "l2_id": 1712,
+    "l2_tr": "Çevre Mühendisliği",
+    "l2_en": "Environmental Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Epidemiology",
+    "field": "Medicine",
+    "l2_id": 2193,
+    "l2_tr": "Epidemiyoloji",
+    "l2_en": "Epidemiology",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Equine",
+    "field": "Veterinary",
+    "l2_id": 3063,
+    "l2_tr": "Veteriner Bilimleri",
+    "l2_en": "Veterinary Sciences",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Experimental and Cognitive Psychology",
+    "field": "Psychology",
+    "l2_id": 2086,
+    "l2_tr": "Bilişsel ve Hesaplamalı Psikoloji",
+    "l2_en": "Cognitive and Computational Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Family Practice",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Filtration and Separation",
+    "field": "Chemical Engineering",
+    "l2_id": 1667,
+    "l2_tr": "Akışkan Mekaniği ve Termal Mühendislik",
+    "l2_en": "Fluid Mechanics and Thermal Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Finance",
+    "field": "Economics, Econometrics and Finance",
+    "l2_id": 2621,
+    "l2_tr": "Finans ve Yatırım",
+    "l2_en": "Finance and Investment",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Fluid Flow and Transfer Processes",
+    "field": "Chemical Engineering",
+    "l2_id": 1667,
+    "l2_tr": "Akışkan Mekaniği ve Termal Mühendislik",
+    "l2_en": "Fluid Mechanics and Thermal Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Food Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 2924,
+    "l2_tr": "Gıda Bilimleri",
+    "l2_en": "Food Sciences",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Forestry",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 2956,
+    "l2_tr": "Ormancılık",
+    "l2_en": "Forestry Sciences",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Fuel Technology",
+    "field": "Energy",
+    "l2_id": 2005,
+    "l2_tr": "Petrol Mühendisliği",
+    "l2_en": "Petroleum Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Gastroenterology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Gastroenterolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Gender Studies",
+    "field": "Social Sciences",
+    "l2_id": 1188,
+    "l2_tr": "Cinsiyet Çalışmaları",
+    "l2_en": "Gender Studies",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Agricultural and Biological Sciences",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 3002,
+    "l2_tr": "Tarım, Arazi ve Çiftlik Yönetimi",
+    "l2_en": "Agriculture, Land and Farm Management",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, Biyoloji ile Ziraat arasında"
+  },
+  {
+    "subfield": "General Arts and Humanities",
+    "field": "Arts and Humanities",
+    "l2_id": 671,
+    "l2_tr": "Kültürel çalışmalar",
+    "l2_en": "Cultural Studies",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, güçlü tek karşılık yok"
+  },
+  {
+    "subfield": "General Decision Sciences",
+    "field": "Decision Sciences",
+    "l2_id": 1502,
+    "l2_tr": "İstatistik",
+    "l2_en": "Statistics",
+    "l1_tr": "Matematik",
+    "belirsiz": true,
+    "not": "Karar bilimlerine özel kategori yok, İstatistik varsayıldı"
+  },
+  {
+    "subfield": "General Dentistry",
+    "field": "Dentistry",
+    "l2_id": 353,
+    "l2_tr": "Diş Hekimliği",
+    "l2_en": "Dentistry",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Economics, Econometrics and Finance",
+    "field": "Economics, Econometrics and Finance",
+    "l2_id": 847,
+    "l2_tr": "Ekonomi Teorisi",
+    "l2_en": "Economic Theory",
+    "l1_tr": "Ekonomi",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "General Energy",
+    "field": "Energy",
+    "l2_id": 1781,
+    "l2_tr": "Enerji Sistemleri Mühendisliği",
+    "l2_en": "Energy Systems Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "General Engineering",
+    "field": "Engineering",
+    "l2_id": 1955,
+    "l2_tr": "Mühendislik Uygulaması ve Eğitim",
+    "l2_en": "Engineering Practice and Education",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "General Health Professions",
+    "field": "Health Professions",
+    "l2_id": 2256,
+    "l2_tr": "Sağlık Hizmetleri ve Sistemleri",
+    "l2_en": "Health Services and Systems",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield (n=50)"
+  },
+  {
+    "subfield": "General Materials Science",
+    "field": "Materials Science",
+    "l2_id": 1466,
+    "l2_tr": "Makromoleküler ve Malzeme Kimyası",
+    "l2_en": "Macromolecular and Materials Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "General Psychology",
+    "field": "Psychology",
+    "l2_id": 2126,
+    "l2_tr": "Sosyal ve Kişilik Psikolojisi",
+    "l2_en": "Social and Personality Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "General Social Sciences",
+    "field": "Social Sciences",
+    "l2_id": 1343,
+    "l2_tr": "Sosyoloji",
+    "l2_en": "Sociology",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "Genetics",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 258,
+    "l2_tr": "Genetik",
+    "l2_en": "Genetics",
+    "l1_tr": "Biyoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geochemistry and Petrology",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2882,
+    "l2_tr": "Jeokimya",
+    "l2_en": "Geochemistry",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geography, Planning and Development",
+    "field": "Social Sciences",
+    "l2_id": 1165,
+    "l2_tr": "Beşeri Coğrafya",
+    "l2_en": "Human Geography",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Mimari ve Tasarım > Kent ve Bölge Planlama de makul alternatif, bileşik subfield"
+  },
+  {
+    "subfield": "Geology",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2888,
+    "l2_tr": "Jeoloji",
+    "l2_en": "Geology",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geometry and Topology",
+    "field": "Mathematics",
+    "l2_id": 1540,
+    "l2_tr": "Temel Matematik",
+    "l2_en": "Pure Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geophysics",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2866,
+    "l2_tr": "Jeofizik",
+    "l2_en": "Geophysics",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geriatrics and Gerontology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Geriatriye özel kategori yok"
+  },
+  {
+    "subfield": "Global and Planetary Change",
+    "field": "Environmental Science",
+    "l2_id": 2861,
+    "l2_tr": "İklim Değişikliği Bilimi",
+    "l2_en": "Climate Change Science",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Hardware and Architecture",
+    "field": "Computer Science",
+    "l2_id": 1758,
+    "l2_tr": "Elektronik, Sensörler ve Dijital Donanım",
+    "l2_en": "Electronics, Sensors and Digital Hardware",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Health",
+    "field": "Social Sciences",
+    "l2_id": 2212,
+    "l2_tr": "Halk Sağlığı",
+    "l2_en": "Public Health",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Health Informatics",
+    "field": "Medicine",
+    "l2_id": 2256,
+    "l2_tr": "Sağlık Hizmetleri ve Sistemleri",
+    "l2_en": "Health Services and Systems",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Sağlık bilişimine özel kategori yok"
+  },
+  {
+    "subfield": "Health Information Management",
+    "field": "Health Professions",
+    "l2_id": 2256,
+    "l2_tr": "Sağlık Hizmetleri ve Sistemleri",
+    "l2_en": "Health Services and Systems",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Bilgi Sistemleri de makul alternatif"
+  },
+  {
+    "subfield": "Health, Toxicology and Mutagenesis",
+    "field": "Environmental Science",
+    "l2_id": 542,
+    "l2_tr": "Kirlilik ve Kontaminasyon",
+    "l2_en": "Pollution and Contamination",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": true,
+    "not": "Toksikolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Hematology",
+    "field": "Medicine",
+    "l2_id": 410,
+    "l2_tr": "Kardiyovasküler Tıp ve Hematoloji",
+    "l2_en": "Cardiovascular Medicine and Haematology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Hepatology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Hepatolojiye özel kategori yok"
+  },
+  {
+    "subfield": "History",
+    "field": "Arts and Humanities",
+    "l2_id": 2508,
+    "l2_tr": "Tarihsel Çalışmalar",
+    "l2_en": "Historical Studies",
+    "l1_tr": "Tarih, Miras ve Arkeoloji",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=44), dönem-spesifik L2'lere (Eskiçağ, Ortaçağ, Yakınçağ, Osmanlı, Siyasi Tarih) bölünebilir"
+  },
+  {
+    "subfield": "History and Philosophy of Science",
+    "field": "Arts and Humanities",
+    "l2_id": 930,
+    "l2_tr": "Sistematik Felsefe",
+    "l2_en": "Systematic Philosophy",
+    "l1_tr": "Felsefe",
+    "belirsiz": true,
+    "not": "Tarih (Tarihsel Çalışmalar) de makul alternatif"
+  },
+  {
+    "subfield": "Horticulture",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 2909,
+    "l2_tr": "Bahçe Bitkileri Yetiştirme ve Islahı",
+    "l2_en": "Horticultural Production",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Human Factors and Ergonomics",
+    "field": "Social Sciences",
+    "l2_id": 2637,
+    "l2_tr": "İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "l2_en": "Human Resources and Industrial Relations",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": true,
+    "not": "Ergonomiye özel kategori yok"
+  },
+  {
+    "subfield": "Human-Computer Interaction",
+    "field": "Computer Science",
+    "l2_id": 67,
+    "l2_tr": "İnsan Merkezli Bilgi İşleme",
+    "l2_en": "Human Centered Computing",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Immunology",
+    "field": "Immunology and Microbiology",
+    "l2_id": 399,
+    "l2_tr": "İmmünoloji",
+    "l2_en": "Immunology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Immunology and Allergy",
+    "field": "Medicine",
+    "l2_id": 399,
+    "l2_tr": "İmmünoloji",
+    "l2_en": "Immunology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Industrial and Manufacturing Engineering",
+    "field": "Engineering",
+    "l2_id": 2025,
+    "l2_tr": "Üretim ve Endüstri Mühendisliği",
+    "l2_en": "Manufacturing and Industrial Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Industrial relations",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2637,
+    "l2_tr": "İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "l2_en": "Human Resources and Industrial Relations",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Infectious Diseases",
+    "field": "Medicine",
+    "l2_id": 496,
+    "l2_tr": "Tıbbi Mikrobiyoloji",
+    "l2_en": "Medical Microbiology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Information Systems",
+    "field": "Computer Science",
+    "l2_id": 1,
+    "l2_tr": "Bilgi Sistemleri",
+    "l2_en": "Information Systems",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Information Systems and Management",
+    "field": "Decision Sciences",
+    "l2_id": 1,
+    "l2_tr": "Bilgi Sistemleri",
+    "l2_en": "Information Systems",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Inorganic Chemistry",
+    "field": "Chemistry",
+    "l2_id": 1453,
+    "l2_tr": "İnorganik Kimya",
+    "l2_en": "Inorganic Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Insect Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 275,
+    "l2_tr": "Hayvan Bilimi",
+    "l2_en": "Zoology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Entomolojiye özel kategori yok, Zooloji ile Bitki Koruma arasında"
+  },
+  {
+    "subfield": "Instrumentation",
+    "field": "Physics and Astronomy",
+    "l2_id": 1758,
+    "l2_tr": "Elektronik, Sensörler ve Dijital Donanım",
+    "l2_en": "Electronics, Sensors and Digital Hardware",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Enstrümantasyona özel kategori yok"
+  },
+  {
+    "subfield": "Internal Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Issues, ethics and legal aspects",
+    "field": "Nursing",
+    "l2_id": 2222,
+    "l2_tr": "Hemşirelik",
+    "l2_en": "Nursing",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Language and Linguistics",
+    "field": "Arts and Humanities",
+    "l2_id": 568,
+    "l2_tr": "Dilbilim",
+    "l2_en": "Linguistics",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Law",
+    "field": "Social Sciences",
+    "l2_id": 1083,
+    "l2_tr": "Hukuk",
+    "l2_en": "Law in Context",
+    "l1_tr": "Hukuk ve Yasal Çalışmalar",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Leadership and Management",
+    "field": "Nursing",
+    "l2_id": 2222,
+    "l2_tr": "Hemşirelik",
+    "l2_en": "Nursing",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Library and Information Sciences",
+    "field": "Social Sciences",
+    "l2_id": 79,
+    "l2_tr": "Kütüphane ve Bilgi Çalışmaları",
+    "l2_en": "Library and Information Studies",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Life-span and Life-course Studies",
+    "field": "Social Sciences",
+    "l2_id": 1199,
+    "l2_tr": "Demografi",
+    "l2_en": "Demography",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Zayıf/genel eşleşme"
+  },
+  {
+    "subfield": "Linguistics and Language",
+    "field": "Social Sciences",
+    "l2_id": 568,
+    "l2_tr": "Dilbilim",
+    "l2_en": "Linguistics",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Literature and Literary Theory",
+    "field": "Arts and Humanities",
+    "l2_id": 621,
+    "l2_tr": "Edebi Çalışmalar",
+    "l2_en": "Literary Studies",
+    "l1_tr": "Dil, İletişim ve Kültür",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Management Information Systems",
+    "field": "Business, Management and Accounting",
+    "l2_id": 1,
+    "l2_tr": "Bilgi Sistemleri",
+    "l2_en": "Information Systems",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Management Science and Operations Research",
+    "field": "Decision Sciences",
+    "l2_id": 2025,
+    "l2_tr": "Üretim ve Endüstri Mühendisliği",
+    "l2_en": "Manufacturing and Industrial Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Management of Technology and Innovation",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2718,
+    "l2_tr": "Strateji, Yönetim ve Örgütsel Davranış",
+    "l2_en": "Strategy, Management and Organisational Behaviour",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": true,
+    "not": "Teknoloji/inovasyon yönetimine özel kategori yok"
+  },
+  {
+    "subfield": "Management, Monitoring, Policy and Law",
+    "field": "Environmental Science",
+    "l2_id": 513,
+    "l2_tr": "Çevre Yönetimi",
+    "l2_en": "Environmental Management",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Marketing",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2691,
+    "l2_tr": "Pazarlama",
+    "l2_en": "Marketing",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Materials Chemistry",
+    "field": "Materials Science",
+    "l2_id": 1466,
+    "l2_tr": "Makromoleküler ve Malzeme Kimyası",
+    "l2_en": "Macromolecular and Materials Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Mathematical Physics",
+    "field": "Mathematics",
+    "l2_id": 1524,
+    "l2_tr": "Matematiksel Fizik",
+    "l2_en": "Mathematical Physics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Mechanical Engineering",
+    "field": "Engineering",
+    "l2_id": 1907,
+    "l2_tr": "Makine Mühendisliği",
+    "l2_en": "Mechanical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Mechanics of Materials",
+    "field": "Engineering",
+    "l2_id": 1928,
+    "l2_tr": "Malzeme Mühendisliği",
+    "l2_en": "Materials Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Media Technology",
+    "field": "Engineering",
+    "l2_id": 1758,
+    "l2_tr": "Elektronik, Sensörler ve Dijital Donanım",
+    "l2_en": "Electronics, Sensors and Digital Hardware",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Medya teknolojisine özel kategori yok"
+  },
+  {
+    "subfield": "Medical Laboratory Technology",
+    "field": "Health Professions",
+    "l2_id": 496,
+    "l2_tr": "Tıbbi Mikrobiyoloji",
+    "l2_en": "Medical Microbiology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Laboratuvar teknolojisine özel kategori yok"
+  },
+  {
+    "subfield": "Medical Terminology",
+    "field": "Health Professions",
+    "l2_id": 2256,
+    "l2_tr": "Sağlık Hizmetleri ve Sistemleri",
+    "l2_en": "Health Services and Systems",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Zayıf/dolaylı eşleşme"
+  },
+  {
+    "subfield": "Metals and Alloys",
+    "field": "Materials Science",
+    "l2_id": 1845,
+    "l2_tr": "Kaynak Mühendisliği ve Ekstraktif Metalurji",
+    "l2_en": "Welding Engineering and Extractive Metallurgy",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Microbiology",
+    "field": "Immunology and Microbiology",
+    "l2_id": 296,
+    "l2_tr": "Mikrobiyoloji",
+    "l2_en": "Microbiology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Modeling and Simulation",
+    "field": "Mathematics",
+    "l2_id": 1554,
+    "l2_tr": "Uygulamalı Matematik",
+    "l2_en": "Applied Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Molecular Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Moleküler biyolojiye özel kategori yok, en yakını Biyokimya ve Hücre Biyolojisi"
+  },
+  {
+    "subfield": "Molecular Medicine",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 473,
+    "l2_tr": "Tıbbi Biyokimya ve Metabolomik",
+    "l2_en": "Medical Biochemistry and Metabolomics",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Genel/bileşik konu"
+  },
+  {
+    "subfield": "Museology",
+    "field": "Arts and Humanities",
+    "l2_id": 2465,
+    "l2_tr": "Kültürel Miras, Arşiv ve Müze Çalışmaları",
+    "l2_en": "Heritage, Archive and Museum Studies",
+    "l1_tr": "Tarih, Miras ve Arkeoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Music",
+    "field": "Arts and Humanities",
+    "l2_id": 2309,
+    "l2_tr": "Müzik",
+    "l2_en": "Music",
+    "l1_tr": "Sanat ve Edebiyat",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nature and Landscape Conservation",
+    "field": "Environmental Science",
+    "l2_id": 1616,
+    "l2_tr": "Peyzaj Mimarlığı",
+    "l2_en": "Landscape Architecture",
+    "l1_tr": "Mimari ve Tasarım",
+    "belirsiz": true,
+    "not": "Ormancılık ve Çevre Yönetimi de makul alternatif"
+  },
+  {
+    "subfield": "Nephrology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Nefrolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Neurology",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Neuropsychology and Physiological Psychology",
+    "field": "Psychology",
+    "l2_id": 2117,
+    "l2_tr": "Klinik ve Sağlık Psikolojisi",
+    "l2_en": "Clinical and Health Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": true,
+    "not": "Biyomedikal > Sinirbilim de makul alternatif"
+  },
+  {
+    "subfield": "Nuclear Energy and Engineering",
+    "field": "Energy",
+    "l2_id": 1975,
+    "l2_tr": "Nükleer Mühendisliği",
+    "l2_en": "Nuclear Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nuclear and High Energy Physics",
+    "field": "Physics and Astronomy",
+    "l2_id": 1037,
+    "l2_tr": "Parçacık ve Yüksek Enerji Fiziği",
+    "l2_en": "Particle and High Energy Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Nükleer ve Plazma Fiziği de makul alternatif (nükleer/parçacık fiziği ayrımı)"
+  },
+  {
+    "subfield": "Numerical Analysis",
+    "field": "Mathematics",
+    "l2_id": 1532,
+    "l2_tr": "Sayısal ve Hesaplamalı Matematik",
+    "l2_en": "Numerical and Computational Mathematics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nutrition and Dietetics",
+    "field": "Nursing",
+    "l2_id": 306,
+    "l2_tr": "Beslenme ve Diyetetik",
+    "l2_en": "Nutrition and Dietetics",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Obstetrics and Gynecology",
+    "field": "Medicine",
+    "l2_id": 506,
+    "l2_tr": "Üreme Tıbbı",
+    "l2_en": "Reproductive Medicine",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Occupational Therapy",
+    "field": "Health Professions",
+    "l2_id": 2242,
+    "l2_tr": "Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "l2_en": "Allied Health and Rehabilitation Science",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ocean Engineering",
+    "field": "Engineering",
+    "l2_id": 1726,
+    "l2_tr": "Deniz Mühendisliği",
+    "l2_en": "Maritime Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oceanography",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2902,
+    "l2_tr": "Oşinografi",
+    "l2_en": "Oceanography",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oncology",
+    "field": "Medicine",
+    "l2_id": 451,
+    "l2_tr": "Onkoloji ve Karsinogenez",
+    "l2_en": "Oncology and Carcinogenesis",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ophthalmology",
+    "field": "Medicine",
+    "l2_id": 393,
+    "l2_tr": "Göz Hastalıkları ve Göz Ölçümleri",
+    "l2_en": "Ophthalmology and Optometry",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oral Surgery",
+    "field": "Dentistry",
+    "l2_id": 353,
+    "l2_tr": "Diş Hekimliği",
+    "l2_en": "Dentistry",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Organic Chemistry",
+    "field": "Chemistry",
+    "l2_id": 1478,
+    "l2_tr": "Organik Kimya",
+    "l2_en": "Organic Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Organizational Behavior and Human Resource Management",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2637,
+    "l2_tr": "İnsan Kaynakları ve Endüstriyel İlişkiler",
+    "l2_en": "Human Resources and Industrial Relations",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Orthodontics",
+    "field": "Dentistry",
+    "l2_id": 353,
+    "l2_tr": "Diş Hekimliği",
+    "l2_en": "Dentistry",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Orthopedics and Sports Medicine",
+    "field": "Medicine",
+    "l2_id": 2175,
+    "l2_tr": "Egzersiz ve Spor Bilimleri",
+    "l2_en": "Sports Science and Exercise",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Otorhinolaryngology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "KBB'ye özel kategori yok"
+  },
+  {
+    "subfield": "Paleontology",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 2888,
+    "l2_tr": "Jeoloji",
+    "l2_en": "Geology",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": true,
+    "not": "Paleontolojiye özel kategori yok, Jeoloji ile ilişkili varsayıldı"
+  },
+  {
+    "subfield": "Parasitology",
+    "field": "Immunology and Microbiology",
+    "l2_id": 296,
+    "l2_tr": "Mikrobiyoloji",
+    "l2_en": "Microbiology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Parazitolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Pathology and Forensic Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Patoloji/adli tıbba özel kategori yok"
+  },
+  {
+    "subfield": "Pediatrics, Perinatology and Child Health",
+    "field": "Medicine",
+    "l2_id": 332,
+    "l2_tr": "Çocuk Sağlığı ve Hastalıkları",
+    "l2_en": "Paediatrics",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Periodontics",
+    "field": "Dentistry",
+    "l2_id": 353,
+    "l2_tr": "Diş Hekimliği",
+    "l2_en": "Dentistry",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pharmaceutical Science",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "l2_id": 373,
+    "l2_tr": "Eczacılık ve İlaç Bilimleri",
+    "l2_en": "Pharmacology and Pharmaceutical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pharmacology",
+    "field": "Medicine",
+    "l2_id": 373,
+    "l2_tr": "Eczacılık ve İlaç Bilimleri",
+    "l2_en": "Pharmacology and Pharmaceutical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pharmacy",
+    "field": "Health Professions",
+    "l2_id": 373,
+    "l2_tr": "Eczacılık ve İlaç Bilimleri",
+    "l2_en": "Pharmacology and Pharmaceutical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Philosophy",
+    "field": "Arts and Humanities",
+    "l2_id": 930,
+    "l2_tr": "Sistematik Felsefe",
+    "l2_en": "Systematic Philosophy",
+    "l1_tr": "Felsefe",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=49), Felsefe'nin 3 alt dalına (Sistematik/Tarih/Uygulamalı) bölünebilir"
+  },
+  {
+    "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+    "field": "Health Professions",
+    "l2_id": 2242,
+    "l2_tr": "Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "l2_en": "Allied Health and Rehabilitation Science",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Physical and Theoretical Chemistry",
+    "field": "Chemistry",
+    "l2_id": 1442,
+    "l2_tr": "Fiziksel Kimya",
+    "l2_en": "Physical Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": true,
+    "not": "Teorik ve Hesaplamalı Kimya de makul alternatif"
+  },
+  {
+    "subfield": "Physiology",
+    "field": "Medicine",
+    "l2_id": 490,
+    "l2_tr": "Tıbbi Fizyoloji",
+    "l2_en": "Medical Physiology",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Plant Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 175,
+    "l2_tr": "Bitki Bilimi",
+    "l2_en": "Botany",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=90), temel botanik ile tarımsal bitki yetiştirme arasında bölünebilir"
+  },
+  {
+    "subfield": "Political Science and International Relations",
+    "field": "Social Sciences",
+    "l2_id": 1280,
+    "l2_tr": "Siyaset Bilimi",
+    "l2_en": "Political Science",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Büyük subfield (n=118), Uluslararası İlişkiler ile bölünebilir (WoS'ta olduğu gibi)"
+  },
+  {
+    "subfield": "Pollution",
+    "field": "Environmental Science",
+    "l2_id": 542,
+    "l2_tr": "Kirlilik ve Kontaminasyon",
+    "l2_en": "Pollution and Contamination",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Polymers and Plastics",
+    "field": "Materials Science",
+    "l2_id": 1466,
+    "l2_tr": "Makromoleküler ve Malzeme Kimyası",
+    "l2_en": "Macromolecular and Materials Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Process Chemistry and Technology",
+    "field": "Chemical Engineering",
+    "l2_id": 1852,
+    "l2_tr": "Kimya Mühendisliği",
+    "l2_en": "Chemical Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Psychiatry and Mental health",
+    "field": "Medicine",
+    "l2_id": 2117,
+    "l2_tr": "Klinik ve Sağlık Psikolojisi",
+    "l2_en": "Clinical and Health Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": true,
+    "not": "Biyomedikal > Sinirbilim de makul alternatif"
+  },
+  {
+    "subfield": "Public Administration",
+    "field": "Social Sciences",
+    "l2_id": 1260,
+    "l2_tr": "Politika ve Yönetim",
+    "l2_en": "Policy and Administration",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Public Health, Environmental and Occupational Health",
+    "field": "Medicine",
+    "l2_id": 2212,
+    "l2_tr": "Halk Sağlığı",
+    "l2_en": "Public Health",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pulmonary and Respiratory Medicine",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Göğüs hastalıklarına özel kategori yok"
+  },
+  {
+    "subfield": "Radiation",
+    "field": "Physics and Astronomy",
+    "l2_id": 1032,
+    "l2_tr": "Nükleer ve Plazma Fiziği",
+    "l2_en": "Nuclear and Plasma Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Radiological and Ultrasound Technology",
+    "field": "Health Professions",
+    "l2_id": 1047,
+    "l2_tr": "Tıbbi ve Biyolojik Fizik",
+    "l2_en": "Medical and Biological Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Görüntüleme teknolojisine özel kategori yok"
+  },
+  {
+    "subfield": "Radiology, Nuclear Medicine and Imaging",
+    "field": "Medicine",
+    "l2_id": 1047,
+    "l2_tr": "Tıbbi ve Biyolojik Fizik",
+    "l2_en": "Medical and Biological Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Klinik Tıp Bilimleri de makul alternatif"
+  },
+  {
+    "subfield": "Rehabilitation",
+    "field": "Medicine",
+    "l2_id": 2242,
+    "l2_tr": "Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "l2_en": "Allied Health and Rehabilitation Science",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Religious studies",
+    "field": "Arts and Humanities",
+    "l2_id": 3092,
+    "l2_tr": "Din, Toplum ve Kültür Araştırmaları",
+    "l2_en": "Religion, Society and Culture Studies",
+    "l1_tr": "Din Araştırmaları",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Renewable Energy, Sustainability and the Environment",
+    "field": "Energy",
+    "l2_id": 1781,
+    "l2_tr": "Enerji Sistemleri Mühendisliği",
+    "l2_en": "Energy Systems Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Çevre Bilimleri de makul alternatif, bileşik konu"
+  },
+  {
+    "subfield": "Reproductive Medicine",
+    "field": "Medicine",
+    "l2_id": 506,
+    "l2_tr": "Üreme Tıbbı",
+    "l2_en": "Reproductive Medicine",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Research and Theory",
+    "field": "Nursing",
+    "l2_id": 2222,
+    "l2_tr": "Hemşirelik",
+    "l2_en": "Nursing",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield"
+  },
+  {
+    "subfield": "Rheumatology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Romatolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Safety Research",
+    "field": "Social Sciences",
+    "l2_id": 1307,
+    "l2_tr": "Sosyal Politika",
+    "l2_en": "Social Policy",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Güvenlik araştırmalarına özel kategori yok"
+  },
+  {
+    "subfield": "Safety, Risk, Reliability and Quality",
+    "field": "Engineering",
+    "l2_id": 2025,
+    "l2_tr": "Üretim ve Endüstri Mühendisliği",
+    "l2_en": "Manufacturing and Industrial Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Güvenlik mühendisliğine özel kategori yok"
+  },
+  {
+    "subfield": "Sensory Systems",
+    "field": "Neuroscience",
+    "l2_id": 464,
+    "l2_tr": "Sinirbilim",
+    "l2_en": "Neurosciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Signal Processing",
+    "field": "Computer Science",
+    "l2_id": 1758,
+    "l2_tr": "Elektronik, Sensörler ve Dijital Donanım",
+    "l2_en": "Electronics, Sensors and Digital Hardware",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Sinyal işlemeye özel kategori yok"
+  },
+  {
+    "subfield": "Small Animals",
+    "field": "Veterinary",
+    "l2_id": 3063,
+    "l2_tr": "Veteriner Bilimleri",
+    "l2_en": "Veterinary Sciences",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Social Psychology",
+    "field": "Psychology",
+    "l2_id": 2126,
+    "l2_tr": "Sosyal ve Kişilik Psikolojisi",
+    "l2_en": "Social and Personality Psychology",
+    "l1_tr": "Psikoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Sociology and Political Science",
+    "field": "Social Sciences",
+    "l2_id": 1343,
+    "l2_tr": "Sosyoloji",
+    "l2_en": "Sociology",
+    "l1_tr": "Sosyal ve Beşeri Bilimler",
+    "belirsiz": true,
+    "not": "Çok büyük subfield (n=224), Siyaset Bilimi ile bölünebilir (WoS'ta olduğu gibi)"
+  },
+  {
+    "subfield": "Software",
+    "field": "Computer Science",
+    "l2_id": 161,
+    "l2_tr": "Yazılım Mühendisliği",
+    "l2_en": "Software Engineering",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Soil Science",
+    "field": "Agricultural and Biological Sciences",
+    "l2_id": 3049,
+    "l2_tr": "Toprak Bilimleri ve Bitki Besleme",
+    "l2_en": "Soil Sciences and Plant Nutrition",
+    "l1_tr": "Ziraat, Veterinerlik ve Gıda Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Space and Planetary Science",
+    "field": "Earth and Planetary Sciences",
+    "l2_id": 1051,
+    "l2_tr": "Uzay Bilimleri",
+    "l2_en": "Space Sciences",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Astronomik Bilimler de makul alternatif"
+  },
+  {
+    "subfield": "Spectroscopy",
+    "field": "Chemistry",
+    "l2_id": 1431,
+    "l2_tr": "Analitik Kimya",
+    "l2_en": "Analytical Chemistry",
+    "l1_tr": "Kimya",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Speech and Hearing",
+    "field": "Health Professions",
+    "l2_id": 2242,
+    "l2_tr": "Yardımcı Sağlık ve Rehabilitasyon Bilimi",
+    "l2_en": "Allied Health and Rehabilitation Science",
+    "l1_tr": "Sağlık Bilimleri",
+    "belirsiz": true,
+    "not": "Konuşma/işitme terapisine özel kategori yok"
+  },
+  {
+    "subfield": "Statistical and Nonlinear Physics",
+    "field": "Physics and Astronomy",
+    "l2_id": 1059,
+    "l2_tr": "Yoğun Madde Fiziği",
+    "l2_en": "Condensed Matter Physics",
+    "l1_tr": "Fizik",
+    "belirsiz": true,
+    "not": "Bu alt dala özel kategori yok"
+  },
+  {
+    "subfield": "Statistics and Probability",
+    "field": "Mathematics",
+    "l2_id": 1502,
+    "l2_tr": "İstatistik",
+    "l2_en": "Statistics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Statistics, Probability and Uncertainty",
+    "field": "Decision Sciences",
+    "l2_id": 1502,
+    "l2_tr": "İstatistik",
+    "l2_en": "Statistics",
+    "l1_tr": "Matematik",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Strategy and Management",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2718,
+    "l2_tr": "Strateji, Yönetim ve Örgütsel Davranış",
+    "l2_en": "Strategy, Management and Organisational Behaviour",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Structural Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "l2_id": 200,
+    "l2_tr": "Biyokimya ve Hücre Biyolojisi",
+    "l2_en": "Biochemistry and Cell Biology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": true,
+    "not": "Yapısal biyolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Surfaces, Coatings and Films",
+    "field": "Materials Science",
+    "l2_id": 1928,
+    "l2_tr": "Malzeme Mühendisliği",
+    "l2_en": "Materials Engineering",
+    "l1_tr": "Mühendislik",
+    "belirsiz": true,
+    "not": "Fizik (Atomik/Moleküler/Optik) de makul alternatif"
+  },
+  {
+    "subfield": "Surgery",
+    "field": "Medicine",
+    "l2_id": 316,
+    "l2_tr": "Cerrahi",
+    "l2_en": "Surgery",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Theoretical Computer Science",
+    "field": "Mathematics",
+    "l2_id": 57,
+    "l2_tr": "Hesaplama Teorisi",
+    "l2_en": "Theory of Computation",
+    "l1_tr": "Bilgi ve Bilgi İşleme Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Tourism, Leisure and Hospitality Management",
+    "field": "Business, Management and Accounting",
+    "l2_id": 2753,
+    "l2_tr": "Turizm",
+    "l2_en": "Tourism",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Toxicology",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "l2_id": 373,
+    "l2_tr": "Eczacılık ve İlaç Bilimleri",
+    "l2_en": "Pharmacology and Pharmaceutical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Toksikolojiye özel kategori yok"
+  },
+  {
+    "subfield": "Transplantation",
+    "field": "Medicine",
+    "l2_id": 316,
+    "l2_tr": "Cerrahi",
+    "l2_en": "Surgery",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Nakil cerrahisine özel kategori yok"
+  },
+  {
+    "subfield": "Transportation",
+    "field": "Social Sciences",
+    "l2_id": 2767,
+    "l2_tr": "Ulaşım, Lojistik ve Tedarik Zincirleri",
+    "l2_en": "Transportation, Logistics and Supply Chains",
+    "l1_tr": "Ticaret, Yönetim, Turizm ve Hizmetler",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Urban Studies",
+    "field": "Social Sciences",
+    "l2_id": 1580,
+    "l2_tr": "Kent ve Bölge Planlama",
+    "l2_en": "Urban and Regional Planning",
+    "l1_tr": "Mimari ve Tasarım",
+    "belirsiz": true,
+    "not": "Sosyoloji/Gelişme Çalışmaları de makul alternatif"
+  },
+  {
+    "subfield": "Urology",
+    "field": "Medicine",
+    "l2_id": 415,
+    "l2_tr": "Klinik Tıp Bilimleri",
+    "l2_en": "Clinical Sciences",
+    "l1_tr": "Biyomedikal ve Klinik Bilimler",
+    "belirsiz": true,
+    "not": "Üroloji'ye özel kategori yok"
+  },
+  {
+    "subfield": "Virology",
+    "field": "Immunology and Microbiology",
+    "l2_id": 296,
+    "l2_tr": "Mikrobiyoloji",
+    "l2_en": "Microbiology",
+    "l1_tr": "Biyoloji",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Visual Arts and Performing Arts",
+    "field": "Arts and Humanities",
+    "l2_id": 2303,
+    "l2_tr": "Görsel Sanatlar",
+    "l2_en": "Visual Arts",
+    "l1_tr": "Sanat ve Edebiyat",
+    "belirsiz": true,
+    "not": "Performans Sanatları de makul alternatif, bileşik subfield"
+  },
+  {
+    "subfield": "Waste Management and Disposal",
+    "field": "Environmental Science",
+    "l2_id": 513,
+    "l2_tr": "Çevre Yönetimi",
+    "l2_en": "Environmental Management",
+    "l1_tr": "Çevre Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Water Science and Technology",
+    "field": "Environmental Science",
+    "l2_id": 2854,
+    "l2_tr": "Hidroloji",
+    "l2_en": "Hydrology",
+    "l1_tr": "Yer Bilimleri",
+    "belirsiz": false,
+    "not": ""
+  }
+]

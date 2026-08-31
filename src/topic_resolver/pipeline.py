@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .bridge.lookup import UkodBridge, load_bridge
 from .bridge.scopus_lookup import ScopusBridge, load_scopus_bridge
+from .bridge.ukod_lookup import UkodBridge, load_ukod_bridge
 from .bridge.wos_lookup import WosBridge, load_wos_bridge
 from .bridge.yok_lookup import YokBridge, load_yok_bridge
 from .catalog.openalex import OpenAlexCatalog, Topic, load_catalog
@@ -90,7 +90,7 @@ class Pipeline:
 
     def __post_init__(self) -> None:
         self._catalog = self.catalog or load_catalog()
-        self._bridge = self.bridge or load_bridge()
+        self._bridge = self.bridge or load_ukod_bridge()
         self._wos_bridge = self.wos_bridge or load_wos_bridge()
         self._scopus_bridge = self.scopus_bridge or load_scopus_bridge()
         self._yok_bridge = self.yok_bridge or load_yok_bridge()
@@ -110,7 +110,7 @@ class Pipeline:
             TopicHit(
                 topic=self._catalog.require(prediction.topic_id),
                 score=prediction.score,
-                leaf=self._bridge.leaf_for(prediction.topic_id),
+                leaf=self._bridge.node_for(prediction.topic_id),
             )
             for prediction in predictions
         )
@@ -133,21 +133,21 @@ class Pipeline:
         best: dict[int, float] = {}
         support: dict[int, int] = {}
         for prediction in predictions:
-            leaf = self._bridge.leaf_for(prediction.topic_id)
-            if leaf is None:
+            node = self._bridge.node_for(prediction.topic_id)
+            if node is None:
                 continue
-            support[leaf.node_id] = support.get(leaf.node_id, 0) + 1
-            if prediction.score > best.get(leaf.node_id, float("-inf")):
-                best[leaf.node_id] = prediction.score
+            support[node.node_id] = support.get(node.node_id, 0) + 1
+            if prediction.score > best.get(node.node_id, float("-inf")):
+                best[node.node_id] = prediction.score
 
         ranked = sorted(best.items(), key=lambda item: -item[1])[:ukod_k]
         return tuple(
             UkodHit(
-                leaf=self._bridge.taxonomy.require(leaf_id),
+                leaf=self._bridge.taxonomy.require(node_id),
                 score=score,
-                support=support[leaf_id],
+                support=support[node_id],
             )
-            for leaf_id, score in ranked
+            for node_id, score in ranked
         )
 
     def _rank_wos(self, predictions: tuple[TopicPrediction, ...], wos_k: int) -> tuple[WosHit, ...]:
