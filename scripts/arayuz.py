@@ -80,6 +80,35 @@ def _tablo_ukod(sonuc: Resolution) -> str:
     return "<table><tr><th>skor</th><th>UKOD yaprağı</th></tr>" + "".join(satirlar) + "</table>"
 
 
+def _tablo_wos(sonuc: Resolution) -> str:
+    if not sonuc.wos:
+        return '<p class="bos">WoS karşılığı bulunamadı.</p>'
+    satirlar = []
+    for hit in sonuc.wos:
+        destek = f" <span class='yol'>({hit.support} tahmin)</span>" if hit.support > 1 else ""
+        isaret = " <span class='yol'>(belirsiz)</span>" if hit.belirsiz else ""
+        satirlar.append(
+            f"<tr><td class='skor'>{hit.score:.3f}</td>"
+            f"<td><strong>{html.escape(hit.category)}</strong>{destek}{isaret}</td></tr>"
+        )
+    return "<table><tr><th>skor</th><th>WoS kategorisi</th></tr>" + "".join(satirlar) + "</table>"
+
+
+def _tablo_scopus(sonuc: Resolution) -> str:
+    if not sonuc.scopus:
+        return '<p class="bos">Scopus karşılığı bulunamadı.</p>'
+    satirlar = []
+    for hit in sonuc.scopus:
+        destek = f" <span class='yol'>({hit.support} tahmin)</span>" if hit.support > 1 else ""
+        isaret = " <span class='yol'>(belirsiz)</span>" if hit.belirsiz else ""
+        satirlar.append(
+            f"<tr><td class='skor'>{hit.score:.3f}</td>"
+            f"<td><strong>{html.escape(hit.category)}</strong>{destek}{isaret}"
+            f"<div class='yol'>ASJC {hit.asjc_code}</div></td></tr>"
+        )
+    return "<table><tr><th>skor</th><th>Scopus ASJC</th></tr>" + "".join(satirlar) + "</table>"
+
+
 def _tablo_topic(sonuc: Resolution) -> str:
     satirlar = []
     for hit in sonuc.topics:
@@ -98,8 +127,10 @@ def sonuc_html(sonuc: Resolution | None) -> str:
     if not sonuc.topics:
         return '<h2>Sonuç</h2><p class="bos">Girdi modele verilebilecek bir metin taşımıyor.</p>'
     return (
-        "<h2>UKOD</h2>" + _tablo_ukod(sonuc)
-        + "<h2>OpenAlex</h2>" + _tablo_topic(sonuc)
+        "<h2>OpenAlex</h2>" + _tablo_topic(sonuc)
+        + "<h2>UKOD (beta)</h2>" + _tablo_ukod(sonuc)
+        + "<h2>WoS (beta)</h2>" + _tablo_wos(sonuc)
+        + "<h2>Scopus (beta)</h2>" + _tablo_scopus(sonuc)
     )
 
 

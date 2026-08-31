@@ -1,0 +1,1237 @@
+[
+  {
+    "topic_id": "T10346",
+    "topic": "Magnetic confinement fusion research",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8307
+      },
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8286
+      },
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8282
+      }
+    ]
+  },
+  {
+    "topic_id": "T10384",
+    "topic": "Laser-Plasma Interactions and Diagnostics",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Fluids & Plasmas",
+        "skor": 0.8355
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8295
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8286
+      }
+    ]
+  },
+  {
+    "topic_id": "T11044",
+    "topic": "Particle Detector Development and Performance",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8417
+      },
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8393
+      },
+      {
+        "wos_category": "Radiology, Nuclear Medicine & Medical Imaging",
+        "skor": 0.8382
+      }
+    ]
+  },
+  {
+    "topic_id": "T10048",
+    "topic": "Particle physics theoretical and experimental studies",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8447
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8409
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8381
+      }
+    ]
+  },
+  {
+    "topic_id": "T11175",
+    "topic": "Gyrotron and Vacuum Electronics Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Ceramics",
+        "skor": 0.834
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8335
+      },
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T11993",
+    "topic": "Atomic and Subatomic Physics Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8494
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8485
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8459
+      }
+    ]
+  },
+  {
+    "topic_id": "T11484",
+    "topic": "Adaptive optics and wavefront sensing",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Optics",
+        "skor": 0.8517
+      },
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8438
+      },
+      {
+        "wos_category": "Remote Sensing",
+        "skor": 0.8396
+      }
+    ]
+  },
+  {
+    "topic_id": "T10025",
+    "topic": "Black Holes and Theoretical Physics",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8393
+      },
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8391
+      }
+    ]
+  },
+  {
+    "topic_id": "T10224",
+    "topic": "Quantum Chromodynamics and Particle Interactions",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8337
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8331
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.829
+      }
+    ]
+  },
+  {
+    "topic_id": "T10093",
+    "topic": "Nuclear physics research studies",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8519
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8518
+      },
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.848
+      }
+    ]
+  },
+  {
+    "topic_id": "T12004",
+    "topic": "Advanced Frequency and Time Standards",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.847
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8378
+      }
+    ]
+  },
+  {
+    "topic_id": "T13749",
+    "topic": "Hungarian Social, Economic and Educational Studies",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8581
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8568
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8516
+      }
+    ]
+  },
+  {
+    "topic_id": "T10002",
+    "topic": "Advanced Chemical Physics Studies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Chemistry, Analytical",
+        "skor": 0.8522
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8487
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8431
+      }
+    ]
+  },
+  {
+    "topic_id": "T11050",
+    "topic": "Photorefractive and Nonlinear Optics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Optics",
+        "skor": 0.8422
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8346
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8287
+      }
+    ]
+  },
+  {
+    "topic_id": "T10527",
+    "topic": "High-Energy Particle Collisions Research",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8385
+      },
+      {
+        "wos_category": "Physics, Fluids & Plasmas",
+        "skor": 0.8364
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8333
+      }
+    ]
+  },
+  {
+    "topic_id": "T10022",
+    "topic": "Semiconductor Quantum Structures and Devices",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8373
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8366
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8322
+      }
+    ]
+  },
+  {
+    "topic_id": "T10523",
+    "topic": "Atomic and Molecular Physics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8625
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8473
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8425
+      }
+    ]
+  },
+  {
+    "topic_id": "T10622",
+    "topic": "Quantum Mechanics and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8483
+      },
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8469
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8426
+      }
+    ]
+  },
+  {
+    "topic_id": "T10425",
+    "topic": "Cold Atom Physics and Bose-Einstein Condensates",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8497
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8389
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8357
+      }
+    ]
+  },
+  {
+    "topic_id": "T10818",
+    "topic": "Astrophysics and Cosmic Phenomena",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8584
+      },
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8425
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8383
+      }
+    ]
+  },
+  {
+    "topic_id": "T10382",
+    "topic": "Quantum and electron transport phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8421
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8418
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8374
+      }
+    ]
+  },
+  {
+    "topic_id": "T11177",
+    "topic": "Spectroscopy and Quantum Chemical Studies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8771
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8633
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8541
+      }
+    ]
+  },
+  {
+    "topic_id": "T10049",
+    "topic": "Magnetic properties of thin films",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8362
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8299
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8285
+      }
+    ]
+  },
+  {
+    "topic_id": "T12473",
+    "topic": "Pacific and Southeast Asian Studies",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8577
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8568
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8543
+      }
+    ]
+  },
+  {
+    "topic_id": "T10757",
+    "topic": "Geographic Information Systems Studies",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8497
+      },
+      {
+        "wos_category": "Remote Sensing",
+        "skor": 0.847
+      },
+      {
+        "wos_category": "Computer Science, Information Systems",
+        "skor": 0.8468
+      }
+    ]
+  },
+  {
+    "topic_id": "T13854",
+    "topic": "Historical Geography and Cartography",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Geography",
+        "skor": 0.8467
+      },
+      {
+        "wos_category": "Geography, Physical",
+        "skor": 0.844
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8371
+      }
+    ]
+  },
+  {
+    "topic_id": "T14311",
+    "topic": "Electrical and Electromagnetic Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8488
+      },
+      {
+        "wos_category": "Electrochemistry",
+        "skor": 0.8475
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8468
+      }
+    ]
+  },
+  {
+    "topic_id": "T10657",
+    "topic": "Topological Materials and Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.836
+      },
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8333
+      },
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8303
+      }
+    ]
+  },
+  {
+    "topic_id": "T10988",
+    "topic": "Advanced Fiber Laser Technologies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Optics",
+        "skor": 0.8323
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8311
+      },
+      {
+        "wos_category": "Materials Science, Composites",
+        "skor": 0.8288
+      }
+    ]
+  },
+  {
+    "topic_id": "T12798",
+    "topic": "Religious Tourism and Spaces",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8418
+      },
+      {
+        "wos_category": "Hospitality, Leisure, Sport & Tourism",
+        "skor": 0.8392
+      },
+      {
+        "wos_category": "Geography",
+        "skor": 0.8341
+      }
+    ]
+  },
+  {
+    "topic_id": "T11965",
+    "topic": "Quantum, superfluid, helium dynamics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8456
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8408
+      },
+      {
+        "wos_category": "Physics, Fluids & Plasmas",
+        "skor": 0.8394
+      }
+    ]
+  },
+  {
+    "topic_id": "T10566",
+    "topic": "Laser-Matter Interactions and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8417
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8394
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8341
+      }
+    ]
+  },
+  {
+    "topic_id": "T10923",
+    "topic": "Force Microscopy Techniques and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Microscopy",
+        "skor": 0.8647
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8483
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8453
+      }
+    ]
+  },
+  {
+    "topic_id": "T10921",
+    "topic": "Neutrino Physics Research",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8442
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.843
+      },
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8398
+      }
+    ]
+  },
+  {
+    "topic_id": "T11090",
+    "topic": "Dark Matter and Cosmic Phenomena",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8398
+      },
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8375
+      },
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8332
+      }
+    ]
+  },
+  {
+    "topic_id": "T11420",
+    "topic": "Geographies of human-animal interactions",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8555
+      },
+      {
+        "wos_category": "Geography",
+        "skor": 0.8473
+      },
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.8437
+      }
+    ]
+  },
+  {
+    "topic_id": "T14052",
+    "topic": "Galician and Iberian cultural studies",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8759
+      },
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8572
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8543
+      }
+    ]
+  },
+  {
+    "topic_id": "T11853",
+    "topic": "Semiconductor materials and interfaces",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8526
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8451
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8374
+      }
+    ]
+  },
+  {
+    "topic_id": "T10666",
+    "topic": "Photonic Crystals and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8424
+      },
+      {
+        "wos_category": "Optics",
+        "skor": 0.8422
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8415
+      }
+    ]
+  },
+  {
+    "topic_id": "T11449",
+    "topic": "Mechanical and Optical Resonators",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8464
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8417
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8409
+      }
+    ]
+  },
+  {
+    "topic_id": "T10739",
+    "topic": "Electromagnetic Scattering and Analysis",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8384
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8373
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8366
+      }
+    ]
+  },
+  {
+    "topic_id": "T11666",
+    "topic": "Color Science and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8529
+      },
+      {
+        "wos_category": "Imaging Science & Photographic Technology",
+        "skor": 0.8456
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.844
+      }
+    ]
+  },
+  {
+    "topic_id": "T11683",
+    "topic": "Quantum and Classical Electrodynamics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8588
+      },
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8564
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8505
+      }
+    ]
+  },
+  {
+    "topic_id": "T10490",
+    "topic": "Orbital Angular Momentum in Optics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Optics",
+        "skor": 0.8482
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8307
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8297
+      }
+    ]
+  },
+  {
+    "topic_id": "T12853",
+    "topic": "Historical Geography and Geographical Thought",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Geography",
+        "skor": 0.8613
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.845
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8412
+      }
+    ]
+  },
+  {
+    "topic_id": "T11262",
+    "topic": "Quantum Mechanics and Non-Hermitian Physics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8551
+      },
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8496
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.848
+      }
+    ]
+  },
+  {
+    "topic_id": "T11804",
+    "topic": "Quantum many-body systems",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8441
+      },
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8412
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8408
+      }
+    ]
+  },
+  {
+    "topic_id": "T11414",
+    "topic": "Quantum optics and atomic interactions",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8471
+      },
+      {
+        "wos_category": "Optics",
+        "skor": 0.841
+      },
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8389
+      }
+    ]
+  },
+  {
+    "topic_id": "T13285",
+    "topic": "Local Governance and Development",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.829
+      },
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8204
+      }
+    ]
+  },
+  {
+    "topic_id": "T13531",
+    "topic": "Surface and Thin Film Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8548
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8475
+      }
+    ]
+  },
+  {
+    "topic_id": "T12603",
+    "topic": "NMR spectroscopy and applications",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Remote Sensing",
+        "skor": 0.8438
+      },
+      {
+        "wos_category": "Radiology, Nuclear Medicine & Medical Imaging",
+        "skor": 0.8412
+      }
+    ]
+  },
+  {
+    "topic_id": "T12220",
+    "topic": "Quantum Electrodynamics and Casimir Effect",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Quantum Science & Technology",
+        "skor": 0.8432
+      },
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.8406
+      },
+      {
+        "wos_category": "Thermodynamics",
+        "skor": 0.8387
+      }
+    ]
+  },
+  {
+    "topic_id": "T12343",
+    "topic": "Geography Education and Pedagogy",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Geography",
+        "skor": 0.8571
+      },
+      {
+        "wos_category": "Geography, Physical",
+        "skor": 0.8488
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8471
+      }
+    ]
+  },
+  {
+    "topic_id": "T13493",
+    "topic": "Optical and Acousto-Optic Technologies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Optics",
+        "skor": 0.856
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8388
+      }
+    ]
+  },
+  {
+    "topic_id": "T11603",
+    "topic": "Dust and Plasma Wave Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Fluids & Plasmas",
+        "skor": 0.8461
+      },
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8338
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8336
+      }
+    ]
+  },
+  {
+    "topic_id": "T12077",
+    "topic": "Vacuum and Plasma Arcs",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Fluids & Plasmas",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Physics, Particles & Fields",
+        "skor": 0.8452
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8391
+      }
+    ]
+  },
+  {
+    "topic_id": "T13865",
+    "topic": "Nationalism and Cultural Identity",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.849
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8348
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8337
+      }
+    ]
+  },
+  {
+    "topic_id": "T11897",
+    "topic": "Digital Holography and Microscopy",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Microscopy",
+        "skor": 0.8609
+      },
+      {
+        "wos_category": "Imaging Science & Photographic Technology",
+        "skor": 0.85
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8463
+      }
+    ]
+  },
+  {
+    "topic_id": "T12612",
+    "topic": "Strong Light-Matter Interactions",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Physics, Condensed Matter",
+        "skor": 0.852
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8376
+      },
+      {
+        "wos_category": "Physics, Atomic, Molecular & Chemical",
+        "skor": 0.8341
+      }
+    ]
+  },
+  {
+    "topic_id": "T13512",
+    "topic": "Spatial and Cultural Studies",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8693
+      },
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.855
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8519
+      }
+    ]
+  },
+  {
+    "topic_id": "T13247",
+    "topic": "Local Governance and Planning",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8592
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8468
+      },
+      {
+        "wos_category": "Geography",
+        "skor": 0.8378
+      }
+    ]
+  },
+  {
+    "topic_id": "T13458",
+    "topic": "Astronomical and nuclear sciences",
+    "subfield": "Nuclear and High Energy Physics",
+    "adaylar": [
+      {
+        "wos_category": "Astronomy & Astrophysics",
+        "skor": 0.8562
+      },
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8473
+      },
+      {
+        "wos_category": "Spectroscopy",
+        "skor": 0.8417
+      }
+    ]
+  },
+  {
+    "topic_id": "T14363",
+    "topic": "Optical properties and cooling technologies in crystalline materials",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "adaylar": [
+      {
+        "wos_category": "Materials Science, Characterization & Testing",
+        "skor": 0.8519
+      },
+      {
+        "wos_category": "Crystallography",
+        "skor": 0.8489
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8483
+      }
+    ]
+  },
+  {
+    "topic_id": "T13977",
+    "topic": "Geography and Environmental Studies in Latin America",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.874
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8682
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8544
+      }
+    ]
+  },
+  {
+    "topic_id": "T13755",
+    "topic": "Global socioeconomic and cultural dynamics",
+    "subfield": "Geography, Planning and Development",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.857
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8503
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8483
+      }
+    ]
+  }
+]

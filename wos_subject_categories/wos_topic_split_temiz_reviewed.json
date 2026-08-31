@@ -1,0 +1,522 @@
+[
+  {
+    "topic_id": "T10346",
+    "topic": "Magnetic confinement fusion research",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Fluids & Plasmas",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10384",
+    "topic": "Laser-Plasma Interactions and Diagnostics",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Fluids & Plasmas",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11044",
+    "topic": "Particle Detector Development and Performance",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Instruments & Instrumentation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10048",
+    "topic": "Particle physics theoretical and experimental studies",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Particles & Fields",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10025",
+    "topic": "Black Holes and Theoretical Physics",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Astronomy & Astrophysics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10224",
+    "topic": "Quantum Chromodynamics and Particle Interactions",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Particles & Fields",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10093",
+    "topic": "Nuclear physics research studies",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Nuclear",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10527",
+    "topic": "High-Energy Particle Collisions Research",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Particles & Fields",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10818",
+    "topic": "Astrophysics and Cosmic Phenomena",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Astronomy & Astrophysics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10921",
+    "topic": "Neutrino Physics Research",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Physics, Nuclear",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11090",
+    "topic": "Dark Matter and Cosmic Phenomena",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Astronomy & Astrophysics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12603",
+    "topic": "NMR spectroscopy and applications",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Spectroscopy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13458",
+    "topic": "Astronomical and nuclear sciences",
+    "subfield": "Nuclear and High Energy Physics",
+    "wos_category": "Astronomy & Astrophysics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13749",
+    "topic": "Hungarian Social, Economic and Educational Studies",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Development Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12473",
+    "topic": "Pacific and Southeast Asian Studies",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Area Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10757",
+    "topic": "Geographic Information Systems Studies",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Geography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13854",
+    "topic": "Historical Geography and Cartography",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Geography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12798",
+    "topic": "Religious Tourism and Spaces",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Hospitality, Leisure, Sport & Tourism",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11420",
+    "topic": "Geographies of human-animal interactions",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Geography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14052",
+    "topic": "Galician and Iberian cultural studies",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Cultural Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12853",
+    "topic": "Historical Geography and Geographical Thought",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Geography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13285",
+    "topic": "Local Governance and Development",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Regional & Urban Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12343",
+    "topic": "Geography Education and Pedagogy",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Education & Educational Research",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13865",
+    "topic": "Nationalism and Cultural Identity",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Cultural Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13512",
+    "topic": "Spatial and Cultural Studies",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Cultural Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13247",
+    "topic": "Local Governance and Planning",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Regional & Urban Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13977",
+    "topic": "Geography and Environmental Studies in Latin America",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Environmental Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13755",
+    "topic": "Global socioeconomic and cultural dynamics",
+    "subfield": "Geography, Planning and Development",
+    "wos_category": "Development Studies",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11175",
+    "topic": "Gyrotron and Vacuum Electronics Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Instruments & Instrumentation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11484",
+    "topic": "Adaptive optics and wavefront sensing",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11050",
+    "topic": "Photorefractive and Nonlinear Optics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10022",
+    "topic": "Semiconductor Quantum Structures and Devices",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Quantum Science & Technology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10382",
+    "topic": "Quantum and electron transport phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Quantum Science & Technology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11177",
+    "topic": "Spectroscopy and Quantum Chemical Studies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Spectroscopy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10049",
+    "topic": "Magnetic properties of thin films",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Materials Science, Coatings & Films",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10657",
+    "topic": "Topological Materials and Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Condensed Matter",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10988",
+    "topic": "Advanced Fiber Laser Technologies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10923",
+    "topic": "Force Microscopy Techniques and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Microscopy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11853",
+    "topic": "Semiconductor materials and interfaces",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Materials Science, Coatings & Films",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10666",
+    "topic": "Photonic Crystals and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11449",
+    "topic": "Mechanical and Optical Resonators",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11666",
+    "topic": "Color Science and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Imaging Science & Photographic Technology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10490",
+    "topic": "Orbital Angular Momentum in Optics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13531",
+    "topic": "Surface and Thin Film Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Materials Science, Coatings & Films",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12220",
+    "topic": "Quantum Electrodynamics and Casimir Effect",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Particles & Fields",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13493",
+    "topic": "Optical and Acousto-Optic Technologies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Optics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11603",
+    "topic": "Dust and Plasma Wave Phenomena",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Fluids & Plasmas",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12077",
+    "topic": "Vacuum and Plasma Arcs",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Fluids & Plasmas",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11897",
+    "topic": "Digital Holography and Microscopy",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Microscopy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14363",
+    "topic": "Optical properties and cooling technologies in crystalline materials",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Crystallography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11993",
+    "topic": "Atomic and Subatomic Physics Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12004",
+    "topic": "Advanced Frequency and Time Standards",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10002",
+    "topic": "Advanced Chemical Physics Studies",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10523",
+    "topic": "Atomic and Molecular Physics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10622",
+    "topic": "Quantum Mechanics and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10425",
+    "topic": "Cold Atom Physics and Bose-Einstein Condensates",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11965",
+    "topic": "Quantum, superfluid, helium dynamics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10566",
+    "topic": "Laser-Matter Interactions and Applications",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10739",
+    "topic": "Electromagnetic Scattering and Analysis",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11683",
+    "topic": "Quantum and Classical Electrodynamics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11262",
+    "topic": "Quantum Mechanics and Non-Hermitian Physics",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11804",
+    "topic": "Quantum many-body systems",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11414",
+    "topic": "Quantum optics and atomic interactions",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12612",
+    "topic": "Strong Light-Matter Interactions",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14311",
+    "topic": "Electrical and Electromagnetic Research",
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "wos_category": "Physics, Atomic, Molecular & Chemical",
+    "belirsiz": false,
+    "not": ""
+  }
+]

@@ -18,3 +18,11 @@ OPENALEX_TOPICS = DATA_RAW / "openalex_topics.json"
 UKOD_NODES = DATA_RAW / "ukod_nodes.json"
 UKOD_BRIDGE_LEVEL3 = DATA_RAW / "ukod_bridge_level3.json"
 UKOD_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "ukod_bridge_duzeltmeleri.json"
+
+WOS_CATEGORIES_CSV = ROOT / "wos_subject_categories" / "WoS_Core_Collection_Subject_Categories_2026.csv"
+WOS_BRIDGE_LEVEL2 = DATA_RAW / "wos_bridge_level2.json"
+WOS_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "wos_bridge_duzeltmeleri.json"
+
+SCOPUS_CATEGORIES_CSV = ROOT / "scopus_subjects" / "Scopus_ASJC_Subject_List.csv"
+SCOPUS_BRIDGE_LEVEL2 = DATA_RAW / "scopus_bridge_level2.json"
+SCOPUS_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "scopus_bridge_duzeltmeleri.json"

@@ -1,0 +1,6500 @@
+[
+  {
+    "topic_id": "T11475",
+    "topic": "French Urban and Social Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8669
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8453
+      }
+    ]
+  },
+  {
+    "topic_id": "T13445",
+    "topic": "American Constitutional Law and Politics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8437
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.839
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8281
+      }
+    ]
+  },
+  {
+    "topic_id": "T12633",
+    "topic": "Legal case studies and regulations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.846
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.843
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8399
+      }
+    ]
+  },
+  {
+    "topic_id": "T10893",
+    "topic": "Chinese history and philosophy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8389
+      },
+      {
+        "wos_category": "Religion",
+        "skor": 0.8373
+      },
+      {
+        "wos_category": "Philosophy",
+        "skor": 0.832
+      }
+    ]
+  },
+  {
+    "topic_id": "T13710",
+    "topic": "European and International Law Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8491
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8416
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8402
+      }
+    ]
+  },
+  {
+    "topic_id": "T13459",
+    "topic": "Public Administration and Political Analysis",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8795
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8585
+      },
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8289
+      }
+    ]
+  },
+  {
+    "topic_id": "T11776",
+    "topic": "Irish and British Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8355
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8348
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8305
+      }
+    ]
+  },
+  {
+    "topic_id": "T12765",
+    "topic": "Race, History, and American Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8524
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8419
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8398
+      }
+    ]
+  },
+  {
+    "topic_id": "T13556",
+    "topic": "Historical Influence and Diplomacy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8598
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8371
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.835
+      }
+    ]
+  },
+  {
+    "topic_id": "T12645",
+    "topic": "European history and politics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8362
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8213
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.819
+      }
+    ]
+  },
+  {
+    "topic_id": "T10259",
+    "topic": "Sociology and Education Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8506
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8482
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8479
+      }
+    ]
+  },
+  {
+    "topic_id": "T13622",
+    "topic": "Historical and Environmental Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8894
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8764
+      },
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8649
+      }
+    ]
+  },
+  {
+    "topic_id": "T10794",
+    "topic": "Islamic Studies and History",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Medieval & Renaissance Studies",
+        "skor": 0.8376
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8349
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8324
+      }
+    ]
+  },
+  {
+    "topic_id": "T12219",
+    "topic": "Canadian Identity and History",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8321
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.832
+      },
+      {
+        "wos_category": "Literature, African, Australian, Canadian",
+        "skor": 0.8271
+      }
+    ]
+  },
+  {
+    "topic_id": "T13379",
+    "topic": "Multiculturalism, Politics, Migration, Gender",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8572
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8438
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8425
+      }
+    ]
+  },
+  {
+    "topic_id": "T10153",
+    "topic": "Education, sociology, and vocational training",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8516
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8509
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8471
+      }
+    ]
+  },
+  {
+    "topic_id": "T12752",
+    "topic": "Global Peace and Security Dynamics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.854
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8282
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8261
+      }
+    ]
+  },
+  {
+    "topic_id": "T12337",
+    "topic": "Italian Fascism and Post-war Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8211
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8139
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.813
+      }
+    ]
+  },
+  {
+    "topic_id": "T12764",
+    "topic": "Polish Historical and Cultural Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8495
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8403
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8235
+      }
+    ]
+  },
+  {
+    "topic_id": "T11203",
+    "topic": "Jewish and Middle Eastern Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8636
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8435
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8383
+      }
+    ]
+  },
+  {
+    "topic_id": "T12525",
+    "topic": "Australian History and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8274
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8196
+      },
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.8168
+      }
+    ]
+  },
+  {
+    "topic_id": "T10055",
+    "topic": "Diverse Aspects of Tourism Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Hospitality, Leisure, Sport & Tourism",
+        "skor": 0.8345
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8266
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8212
+      }
+    ]
+  },
+  {
+    "topic_id": "T13802",
+    "topic": "Vietnamese History and Culture Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8614
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8417
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8339
+      }
+    ]
+  },
+  {
+    "topic_id": "T10749",
+    "topic": "International Law and Human Rights",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8608
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8407
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8302
+      }
+    ]
+  },
+  {
+    "topic_id": "T13456",
+    "topic": "Religion, Society, and Development",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8589
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8458
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8439
+      }
+    ]
+  },
+  {
+    "topic_id": "T11197",
+    "topic": "Digital Games and Media",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Computer Science, Cybernetics",
+        "skor": 0.828
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8244
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8229
+      }
+    ]
+  },
+  {
+    "topic_id": "T13823",
+    "topic": "Religious and Theological Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8491
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.842
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.835
+      }
+    ]
+  },
+  {
+    "topic_id": "T10609",
+    "topic": "Digital Marketing and Social Media",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8165
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.8162
+      },
+      {
+        "wos_category": "Literary Reviews",
+        "skor": 0.8128
+      }
+    ]
+  },
+  {
+    "topic_id": "T10443",
+    "topic": "Social Policy and Reform Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8578
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8575
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8553
+      }
+    ]
+  },
+  {
+    "topic_id": "T11743",
+    "topic": "Political Economy and Marxism",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Economics",
+        "skor": 0.8439
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8418
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8322
+      }
+    ]
+  },
+  {
+    "topic_id": "T13376",
+    "topic": "Criminal Law and Policy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8504
+      },
+      {
+        "wos_category": "Criminology & Penology",
+        "skor": 0.8476
+      },
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.834
+      }
+    ]
+  },
+  {
+    "topic_id": "T12669",
+    "topic": "Comparative International Legal Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8594
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8518
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8476
+      }
+    ]
+  },
+  {
+    "topic_id": "T14210",
+    "topic": "Historical and Linguistic Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Medieval & Renaissance Studies",
+        "skor": 0.8463
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8428
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8415
+      }
+    ]
+  },
+  {
+    "topic_id": "T12573",
+    "topic": "Education and Digital Technologies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Computer Science, Information Systems",
+        "skor": 0.8512
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8477
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8469
+      }
+    ]
+  },
+  {
+    "topic_id": "T14281",
+    "topic": "Islamic Finance and Communication",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Communication",
+        "skor": 0.8331
+      },
+      {
+        "wos_category": "Business, Finance",
+        "skor": 0.8303
+      },
+      {
+        "wos_category": "Religion",
+        "skor": 0.8209
+      }
+    ]
+  },
+  {
+    "topic_id": "T13754",
+    "topic": "Central European and Russian historical studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.839
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8309
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8195
+      }
+    ]
+  },
+  {
+    "topic_id": "T12332",
+    "topic": "Comparative constitutional jurisprudence studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8355
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8348
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8343
+      }
+    ]
+  },
+  {
+    "topic_id": "T10289",
+    "topic": "European Union Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8392
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8376
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8235
+      }
+    ]
+  },
+  {
+    "topic_id": "T14005",
+    "topic": "Eastern European Communism and Reforms",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8163
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8137
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8136
+      }
+    ]
+  },
+  {
+    "topic_id": "T14490",
+    "topic": "Human Rights and Immigration",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.845
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.845
+      },
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8426
+      }
+    ]
+  },
+  {
+    "topic_id": "T11507",
+    "topic": "Religion and Society Interactions",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8277
+      }
+    ]
+  },
+  {
+    "topic_id": "T12961",
+    "topic": "Regional Development and Policy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8381
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8363
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8271
+      }
+    ]
+  },
+  {
+    "topic_id": "T12767",
+    "topic": "Conflict of Laws and Jurisdiction",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8381
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8332
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8114
+      }
+    ]
+  },
+  {
+    "topic_id": "T13504",
+    "topic": "African history and culture analysis",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8368
+      },
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.829
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8282
+      }
+    ]
+  },
+  {
+    "topic_id": "T13158",
+    "topic": "Political and Economic history of UK and US",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8347
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8336
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8307
+      }
+    ]
+  },
+  {
+    "topic_id": "T13763",
+    "topic": "Historical Legal Studies and Society",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8623
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8491
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8432
+      }
+    ]
+  },
+  {
+    "topic_id": "T13212",
+    "topic": "German Social Sciences and History",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8694
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8495
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.847
+      }
+    ]
+  },
+  {
+    "topic_id": "T10349",
+    "topic": "Migration and Labor Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Demography",
+        "skor": 0.8322
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8218
+      }
+    ]
+  },
+  {
+    "topic_id": "T10318",
+    "topic": "Criminal Justice and Corrections Analysis",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Criminology & Penology",
+        "skor": 0.8327
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8317
+      },
+      {
+        "wos_category": "Rehabilitation",
+        "skor": 0.8292
+      }
+    ]
+  },
+  {
+    "topic_id": "T14402",
+    "topic": "Political and Social Issues",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8846
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8324
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8296
+      }
+    ]
+  },
+  {
+    "topic_id": "T13075",
+    "topic": "Legal Systems and Judicial Processes",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8459
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8441
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8309
+      }
+    ]
+  },
+  {
+    "topic_id": "T13360",
+    "topic": "Economic and Social Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8821
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8437
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8433
+      }
+    ]
+  },
+  {
+    "topic_id": "T14441",
+    "topic": "Religion, Theology, History, Judaism, Christianity",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8424
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8356
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8294
+      }
+    ]
+  },
+  {
+    "topic_id": "T14515",
+    "topic": "International Law and Aviation",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8623
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8444
+      },
+      {
+        "wos_category": "Transportation",
+        "skor": 0.8247
+      }
+    ]
+  },
+  {
+    "topic_id": "T10546",
+    "topic": "Higher Education Governance and Development",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8391
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8347
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8285
+      }
+    ]
+  },
+  {
+    "topic_id": "T13888",
+    "topic": "Social Policies and Family",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8651
+      },
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.8482
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8347
+      }
+    ]
+  },
+  {
+    "topic_id": "T10355",
+    "topic": "Impact of Technology on Adolescents",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8252
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.825
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.8231
+      }
+    ]
+  },
+  {
+    "topic_id": "T10747",
+    "topic": "Disaster Management and Resilience",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Management",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Emergency Medicine",
+        "skor": 0.831
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8206
+      }
+    ]
+  },
+  {
+    "topic_id": "T11256",
+    "topic": "Asian Studies and History",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8711
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8452
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8449
+      }
+    ]
+  },
+  {
+    "topic_id": "T11859",
+    "topic": "Educator Training and Historical Pedagogy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8378
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8366
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8305
+      }
+    ]
+  },
+  {
+    "topic_id": "T11474",
+    "topic": "Sport and Mega-Event Impacts",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Hospitality, Leisure, Sport & Tourism",
+        "skor": 0.8427
+      },
+      {
+        "wos_category": "Sport Sciences",
+        "skor": 0.8225
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8204
+      }
+    ]
+  },
+  {
+    "topic_id": "T13537",
+    "topic": "German legal, social, and political studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8384
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.835
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8341
+      }
+    ]
+  },
+  {
+    "topic_id": "T11645",
+    "topic": "Urban, Neighborhood, and Segregation Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8769
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8575
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8542
+      }
+    ]
+  },
+  {
+    "topic_id": "T13739",
+    "topic": "Medieval and Early Modern Justice",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8378
+      },
+      {
+        "wos_category": "Medieval & Renaissance Studies",
+        "skor": 0.835
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8335
+      }
+    ]
+  },
+  {
+    "topic_id": "T12693",
+    "topic": "Migration, Ethnicity, and Economy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8435
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8394
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8351
+      }
+    ]
+  },
+  {
+    "topic_id": "T13993",
+    "topic": "Historical Geopolitical and Social Dynamics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8518
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8335
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T11971",
+    "topic": "World Wars: History, Literature, and Impact",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8534
+      },
+      {
+        "wos_category": "Literature",
+        "skor": 0.8469
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8428
+      }
+    ]
+  },
+  {
+    "topic_id": "T10108",
+    "topic": "Electoral Systems and Political Participation",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8771
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8407
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8402
+      }
+    ]
+  },
+  {
+    "topic_id": "T12550",
+    "topic": "Politics and Conflicts in Afghanistan, Pakistan, and Middle East",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8431
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.836
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8134
+      }
+    ]
+  },
+  {
+    "topic_id": "T10718",
+    "topic": "Political Philosophy and Ethics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8653
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8544
+      },
+      {
+        "wos_category": "Philosophy",
+        "skor": 0.8496
+      }
+    ]
+  },
+  {
+    "topic_id": "T12686",
+    "topic": "Central European national history",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8287
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8111
+      },
+      {
+        "wos_category": "Literature, German, Dutch, Scandinavian",
+        "skor": 0.8108
+      }
+    ]
+  },
+  {
+    "topic_id": "T10994",
+    "topic": "Terrorism, Counterterrorism, and Political Violence",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8487
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8448
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8266
+      }
+    ]
+  },
+  {
+    "topic_id": "T14342",
+    "topic": "Military, Security, and Education Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8532
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8505
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8483
+      }
+    ]
+  },
+  {
+    "topic_id": "T14235",
+    "topic": "Linguistic, Cultural, and Literary Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8769
+      },
+      {
+        "wos_category": "Linguistics",
+        "skor": 0.861
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8565
+      }
+    ]
+  },
+  {
+    "topic_id": "T12375",
+    "topic": "Cuban History and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8337
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8308
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.82
+      }
+    ]
+  },
+  {
+    "topic_id": "T13003",
+    "topic": "Regional Development and Environment",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8534
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.852
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8507
+      }
+    ]
+  },
+  {
+    "topic_id": "T11147",
+    "topic": "Misinformation and Its Impacts",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8245
+      },
+      {
+        "wos_category": "Virology",
+        "skor": 0.8191
+      },
+      {
+        "wos_category": "Toxicology",
+        "skor": 0.8166
+      }
+    ]
+  },
+  {
+    "topic_id": "T14238",
+    "topic": "Historical Gender and Feminism Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Women's Studies",
+        "skor": 0.8626
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8444
+      }
+    ]
+  },
+  {
+    "topic_id": "T11070",
+    "topic": "Soviet and Russian History",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8339
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8155
+      },
+      {
+        "wos_category": "Literature, Slavic",
+        "skor": 0.8079
+      }
+    ]
+  },
+  {
+    "topic_id": "T12921",
+    "topic": "European Criminal Justice and Data Protection",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8221
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.811
+      },
+      {
+        "wos_category": "Criminology & Penology",
+        "skor": 0.8084
+      }
+    ]
+  },
+  {
+    "topic_id": "T13352",
+    "topic": "International Relations in Latin America",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8815
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8243
+      },
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.82
+      }
+    ]
+  },
+  {
+    "topic_id": "T13029",
+    "topic": "South Asian Studies and Conflicts",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8456
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8442
+      }
+    ]
+  },
+  {
+    "topic_id": "T12503",
+    "topic": "Social Acceptance of Renewable Energy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8442
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8217
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8201
+      }
+    ]
+  },
+  {
+    "topic_id": "T13521",
+    "topic": "Psychosocial Factors Impacting Youth",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8507
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8352
+      }
+    ]
+  },
+  {
+    "topic_id": "T12720",
+    "topic": "Multimedia Communication and Technology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8434
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.8396
+      },
+      {
+        "wos_category": "Film, Radio, Television",
+        "skor": 0.8342
+      }
+    ]
+  },
+  {
+    "topic_id": "T12231",
+    "topic": "Contemporary Sociological Theory and Practice",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.856
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8441
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8415
+      }
+    ]
+  },
+  {
+    "topic_id": "T11076",
+    "topic": "Policing Practices and Perceptions",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8344
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8301
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8241
+      }
+    ]
+  },
+  {
+    "topic_id": "T12619",
+    "topic": "Political Systems and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8508
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8423
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8322
+      }
+    ]
+  },
+  {
+    "topic_id": "T13337",
+    "topic": "Korean Peninsula Historical and Political Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8297
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8262
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8256
+      }
+    ]
+  },
+  {
+    "topic_id": "T13186",
+    "topic": "Russia and Soviet political economy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Economics",
+        "skor": 0.8269
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8231
+      },
+      {
+        "wos_category": "Agricultural Economics & Policy",
+        "skor": 0.8218
+      }
+    ]
+  },
+  {
+    "topic_id": "T12432",
+    "topic": "Arctic and Russian Policy Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8399
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8377
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8294
+      }
+    ]
+  },
+  {
+    "topic_id": "T13494",
+    "topic": "Military History and Strategy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8305
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8257
+      },
+      {
+        "wos_category": "History & Philosophy of Science",
+        "skor": 0.8159
+      }
+    ]
+  },
+  {
+    "topic_id": "T11350",
+    "topic": "Sex work and related issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8512
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8404
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8328
+      }
+    ]
+  },
+  {
+    "topic_id": "T10628",
+    "topic": "China's Socioeconomic Reforms and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8436
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8345
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8315
+      }
+    ]
+  },
+  {
+    "topic_id": "T11712",
+    "topic": "Intergenerational Family Dynamics and Caregiving",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Gerontology",
+        "skor": 0.8455
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8371
+      },
+      {
+        "wos_category": "Geriatrics & Gerontology",
+        "skor": 0.833
+      }
+    ]
+  },
+  {
+    "topic_id": "T13135",
+    "topic": "Communism, Protests, Social Movements",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8375
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8188
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8143
+      }
+    ]
+  },
+  {
+    "topic_id": "T10446",
+    "topic": "Income, Poverty, and Inequality",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8411
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8384
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8321
+      }
+    ]
+  },
+  {
+    "topic_id": "T10574",
+    "topic": "Crime Patterns and Interventions",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Criminology & Penology",
+        "skor": 0.8333
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8328
+      },
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8323
+      }
+    ]
+  },
+  {
+    "topic_id": "T13136",
+    "topic": "Community-based Tourism Development and Sustainability",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Hospitality, Leisure, Sport & Tourism",
+        "skor": 0.8389
+      },
+      {
+        "wos_category": "Biodiversity Conservation",
+        "skor": 0.8343
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8244
+      }
+    ]
+  },
+  {
+    "topic_id": "T13035",
+    "topic": "Human Rights and Development",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8525
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8462
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8383
+      }
+    ]
+  },
+  {
+    "topic_id": "T12572",
+    "topic": "Intelligence, Security, War Strategy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8506
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "Computer Science, Artificial Intelligence",
+        "skor": 0.836
+      }
+    ]
+  },
+  {
+    "topic_id": "T14337",
+    "topic": "Religious, Philosophical, and Educational Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8692
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8541
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8519
+      }
+    ]
+  },
+  {
+    "topic_id": "T12501",
+    "topic": "Digital Economy and Work Transformation",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8174
+      },
+      {
+        "wos_category": "Ergonomics",
+        "skor": 0.8126
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8111
+      }
+    ]
+  },
+  {
+    "topic_id": "T13634",
+    "topic": "Middle East and Rwanda Conflicts",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8287
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8067
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8024
+      }
+    ]
+  },
+  {
+    "topic_id": "T11838",
+    "topic": "Crime, Illicit Activities, and Governance",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8317
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.831
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8293
+      }
+    ]
+  },
+  {
+    "topic_id": "T13002",
+    "topic": "Southeast Asian Sociopolitical Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8566
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8556
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8502
+      }
+    ]
+  },
+  {
+    "topic_id": "T13614",
+    "topic": "Social and Economic Solidarity",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8455
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8411
+      },
+      {
+        "wos_category": "Agricultural Economics & Policy",
+        "skor": 0.8389
+      }
+    ]
+  },
+  {
+    "topic_id": "T13564",
+    "topic": "Education and Public Policy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.847
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8467
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8447
+      }
+    ]
+  },
+  {
+    "topic_id": "T10053",
+    "topic": "International Relations and Foreign Policy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8868
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8325
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8296
+      }
+    ]
+  },
+  {
+    "topic_id": "T13747",
+    "topic": "Sociopolitical Dynamics in Russia",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8374
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8224
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8176
+      }
+    ]
+  },
+  {
+    "topic_id": "T12956",
+    "topic": "Asian Geopolitics and Ethnography",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8363
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8304
+      },
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.8302
+      }
+    ]
+  },
+  {
+    "topic_id": "T13491",
+    "topic": "Social and Political Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8858
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8414
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8301
+      }
+    ]
+  },
+  {
+    "topic_id": "T10722",
+    "topic": "Work-Family Balance Challenges",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8412
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8331
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8286
+      }
+    ]
+  },
+  {
+    "topic_id": "T12156",
+    "topic": "World Trade Organization Law",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.842
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8225
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8151
+      }
+    ]
+  },
+  {
+    "topic_id": "T13120",
+    "topic": "Nuclear Issues and Defense",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8402
+      },
+      {
+        "wos_category": "Physics, Nuclear",
+        "skor": 0.8402
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8385
+      }
+    ]
+  },
+  {
+    "topic_id": "T11783",
+    "topic": "Turkey's Politics and Society",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8324
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.832
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8145
+      }
+    ]
+  },
+  {
+    "topic_id": "T13051",
+    "topic": "Qualitative Comparative Analysis Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8341
+      },
+      {
+        "wos_category": "Computer Science, Theory & Methods",
+        "skor": 0.8279
+      },
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8252
+      }
+    ]
+  },
+  {
+    "topic_id": "T14348",
+    "topic": "Marriage and Family Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8474
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8424
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8262
+      }
+    ]
+  },
+  {
+    "topic_id": "T14176",
+    "topic": "Interdisciplinary Cultural and Social Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8782
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8699
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8535
+      }
+    ]
+  },
+  {
+    "topic_id": "T11488",
+    "topic": "Climate Change Communication and Perception",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Communication",
+        "skor": 0.8401
+      },
+      {
+        "wos_category": "Remote Sensing",
+        "skor": 0.8324
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8302
+      }
+    ]
+  },
+  {
+    "topic_id": "T14487",
+    "topic": "Science and Science Education",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8538
+      },
+      {
+        "wos_category": "Food Science & Technology",
+        "skor": 0.8391
+      },
+      {
+        "wos_category": "Green & Sustainable Science & Technology",
+        "skor": 0.837
+      }
+    ]
+  },
+  {
+    "topic_id": "T10314",
+    "topic": "Social and Intergroup Psychology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8354
+      }
+    ]
+  },
+  {
+    "topic_id": "T11045",
+    "topic": "Privacy, Security, and Data Protection",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8389
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8339
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8243
+      }
+    ]
+  },
+  {
+    "topic_id": "T12248",
+    "topic": "Water Governance and Infrastructure",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Water Resources",
+        "skor": 0.8615
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8382
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8343
+      }
+    ]
+  },
+  {
+    "topic_id": "T14086",
+    "topic": "Military and Defense Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8436
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8374
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8372
+      }
+    ]
+  },
+  {
+    "topic_id": "T14080",
+    "topic": "Philosophy, Sociology, Political Theory",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8576
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8569
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8547
+      }
+    ]
+  },
+  {
+    "topic_id": "T12986",
+    "topic": "Administrative Law and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8692
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8485
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8352
+      }
+    ]
+  },
+  {
+    "topic_id": "T14110",
+    "topic": "Islamic Studies and Radicalism",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8474
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8396
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8386
+      }
+    ]
+  },
+  {
+    "topic_id": "T12714",
+    "topic": "Youth Education and Societal Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8432
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8412
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8368
+      }
+    ]
+  },
+  {
+    "topic_id": "T13653",
+    "topic": "Commonwealth, Australian Politics and Federalism",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8364
+      },
+      {
+        "wos_category": "Literature, African, Australian, Canadian",
+        "skor": 0.8197
+      }
+    ]
+  },
+  {
+    "topic_id": "T13560",
+    "topic": "Socioeconomic Development in MENA",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8277
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8258
+      },
+      {
+        "wos_category": "Management",
+        "skor": 0.8151
+      }
+    ]
+  },
+  {
+    "topic_id": "T11042",
+    "topic": "Corruption and Economic Development",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Economics",
+        "skor": 0.8399
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8381
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8346
+      }
+    ]
+  },
+  {
+    "topic_id": "T14389",
+    "topic": "Innovation, Technology, and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8631
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8486
+      },
+      {
+        "wos_category": "Green & Sustainable Science & Technology",
+        "skor": 0.8467
+      }
+    ]
+  },
+  {
+    "topic_id": "T13073",
+    "topic": "China's Ethnic Minorities and Relations",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8485
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8301
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8231
+      }
+    ]
+  },
+  {
+    "topic_id": "T13534",
+    "topic": "Migration, Identity, and Health",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8592
+      },
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.8336
+      },
+      {
+        "wos_category": "Demography",
+        "skor": 0.8323
+      }
+    ]
+  },
+  {
+    "topic_id": "T12987",
+    "topic": "Religion and Society in Latin America",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8432
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8204
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8175
+      }
+    ]
+  },
+  {
+    "topic_id": "T10216",
+    "topic": "Migration, Refugees, and Integration",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8611
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8558
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8353
+      }
+    ]
+  },
+  {
+    "topic_id": "T14167",
+    "topic": "Consumer behavior in food and health",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8496
+      },
+      {
+        "wos_category": "Food Science & Technology",
+        "skor": 0.8354
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.831
+      }
+    ]
+  },
+  {
+    "topic_id": "T11252",
+    "topic": "Evolutionary Game Theory and Cooperation",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Evolutionary Biology",
+        "skor": 0.8549
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8323
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8269
+      }
+    ]
+  },
+  {
+    "topic_id": "T13914",
+    "topic": "European Cultural and National Identity",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8331
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8328
+      },
+      {
+        "wos_category": "Literature, German, Dutch, Scandinavian",
+        "skor": 0.8278
+      }
+    ]
+  },
+  {
+    "topic_id": "T13554",
+    "topic": "Brazilian cultural history and politics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8386
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8283
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8242
+      }
+    ]
+  },
+  {
+    "topic_id": "T13915",
+    "topic": "Public Health in Brazil",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8334
+      },
+      {
+        "wos_category": "Medical Ethics",
+        "skor": 0.83
+      },
+      {
+        "wos_category": "Primary Health Care",
+        "skor": 0.8293
+      }
+    ]
+  },
+  {
+    "topic_id": "T13613",
+    "topic": "Health, Education, and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8744
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.857
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8535
+      }
+    ]
+  },
+  {
+    "topic_id": "T11981",
+    "topic": "Qualitative Research Methods and Ethics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8557
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8507
+      },
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8358
+      }
+    ]
+  },
+  {
+    "topic_id": "T13296",
+    "topic": "Physical Education and Sports Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sport Sciences",
+        "skor": 0.8583
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8432
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.842
+      }
+    ]
+  },
+  {
+    "topic_id": "T13103",
+    "topic": "Middle East Politics and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8369
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8357
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8296
+      }
+    ]
+  },
+  {
+    "topic_id": "T12397",
+    "topic": "Critical Theory and Philosophy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Literary Theory & Criticism",
+        "skor": 0.8504
+      },
+      {
+        "wos_category": "Philosophy",
+        "skor": 0.8341
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8283
+      }
+    ]
+  },
+  {
+    "topic_id": "T13692",
+    "topic": "Italian Social Issues and Migration",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8717
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8214
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.821
+      }
+    ]
+  },
+  {
+    "topic_id": "T13086",
+    "topic": "Post-Soviet Geopolitical Dynamics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.838
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8216
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8212
+      }
+    ]
+  },
+  {
+    "topic_id": "T14003",
+    "topic": "Labor Law and Work Dynamics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8464
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8372
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T11397",
+    "topic": "Populism, Right-Wing Movements",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8317
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8267
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.8231
+      }
+    ]
+  },
+  {
+    "topic_id": "T13162",
+    "topic": "African Studies and Ethnography",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8693
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8409
+      }
+    ]
+  },
+  {
+    "topic_id": "T10777",
+    "topic": "Politics and Society in Latin America",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.834
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8291
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8278
+      }
+    ]
+  },
+  {
+    "topic_id": "T11120",
+    "topic": "Nonprofit Sector and Volunteering",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8372
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8257
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8223
+      }
+    ]
+  },
+  {
+    "topic_id": "T13574",
+    "topic": "Family Support in Illness",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8356
+      },
+      {
+        "wos_category": "Psychiatry",
+        "skor": 0.827
+      },
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8261
+      }
+    ]
+  },
+  {
+    "topic_id": "T11461",
+    "topic": "Local Government Finance and Decentralization",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8394
+      },
+      {
+        "wos_category": "Business, Finance",
+        "skor": 0.8352
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8237
+      }
+    ]
+  },
+  {
+    "topic_id": "T11695",
+    "topic": "South African History and Culture",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8395
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8292
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8223
+      }
+    ]
+  },
+  {
+    "topic_id": "T13655",
+    "topic": "Canadian Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8308
+      },
+      {
+        "wos_category": "Agricultural Economics & Policy",
+        "skor": 0.8208
+      },
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.82
+      }
+    ]
+  },
+  {
+    "topic_id": "T11755",
+    "topic": "Transboundary Water Resource Management",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Water Resources",
+        "skor": 0.8659
+      },
+      {
+        "wos_category": "Biodiversity Conservation",
+        "skor": 0.8222
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8219
+      }
+    ]
+  },
+  {
+    "topic_id": "T13726",
+    "topic": "International Science and Diplomacy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8695
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8515
+      },
+      {
+        "wos_category": "Nuclear Science & Technology",
+        "skor": 0.8439
+      }
+    ]
+  },
+  {
+    "topic_id": "T10953",
+    "topic": "E-Government and Public Services",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8516
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8313
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8275
+      }
+    ]
+  },
+  {
+    "topic_id": "T14288",
+    "topic": "Law, Rights, and Freedoms",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8485
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8412
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8341
+      }
+    ]
+  },
+  {
+    "topic_id": "T11300",
+    "topic": "Global Educational Policies and Reforms",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8405
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.837
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8344
+      }
+    ]
+  },
+  {
+    "topic_id": "T13196",
+    "topic": "Political Theory and Influence",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8405
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8232
+      },
+      {
+        "wos_category": "Literary Theory & Criticism",
+        "skor": 0.8124
+      }
+    ]
+  },
+  {
+    "topic_id": "T14291",
+    "topic": "Indonesian Legal and Regulatory Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8381
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.836
+      }
+    ]
+  },
+  {
+    "topic_id": "T12785",
+    "topic": "Hong Kong and Taiwan Politics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8295
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8187
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8174
+      }
+    ]
+  },
+  {
+    "topic_id": "T10070",
+    "topic": "Political Conflict and Governance",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.849
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8459
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8366
+      }
+    ]
+  },
+  {
+    "topic_id": "T14181",
+    "topic": "Academic Freedom and Politics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8625
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8376
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8374
+      }
+    ]
+  },
+  {
+    "topic_id": "T12221",
+    "topic": "Cybersecurity and Cyber Warfare Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Computer Science, Cybernetics",
+        "skor": 0.8602
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8492
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8462
+      }
+    ]
+  },
+  {
+    "topic_id": "T13787",
+    "topic": "Globalization, Historical Perspectives, and International Relations",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.877
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8487
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8449
+      }
+    ]
+  },
+  {
+    "topic_id": "T13369",
+    "topic": "European and Russian Geopolitical Military Strategies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.838
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8121
+      },
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8048
+      }
+    ]
+  },
+  {
+    "topic_id": "T13589",
+    "topic": "Literary and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8829
+      },
+      {
+        "wos_category": "Literary Reviews",
+        "skor": 0.858
+      },
+      {
+        "wos_category": "Literary Theory & Criticism",
+        "skor": 0.8518
+      }
+    ]
+  },
+  {
+    "topic_id": "T13059",
+    "topic": "Religion, Ecology, and Ethics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8643
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8642
+      },
+      {
+        "wos_category": "Religion",
+        "skor": 0.8558
+      }
+    ]
+  },
+  {
+    "topic_id": "T13900",
+    "topic": "Contemporary and Historical Greek Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8267
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8266
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.826
+      }
+    ]
+  },
+  {
+    "topic_id": "T14302",
+    "topic": "European Politics and Security",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8495
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8374
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8141
+      }
+    ]
+  },
+  {
+    "topic_id": "T11539",
+    "topic": "Survey Methodology and Nonresponse",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8362
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8336
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8292
+      }
+    ]
+  },
+  {
+    "topic_id": "T12109",
+    "topic": "Race, Identity, and Education in Brazil",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8468
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8445
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8424
+      }
+    ]
+  },
+  {
+    "topic_id": "T13228",
+    "topic": "Socioeconomic Development in Asia",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8375
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8343
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8315
+      }
+    ]
+  },
+  {
+    "topic_id": "T13721",
+    "topic": "Political Science Research and Education",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8946
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8634
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8535
+      }
+    ]
+  },
+  {
+    "topic_id": "T13605",
+    "topic": "Homicide, Infanticide, and Child Abuse",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8454
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8341
+      },
+      {
+        "wos_category": "Psychiatry",
+        "skor": 0.834
+      }
+    ]
+  },
+  {
+    "topic_id": "T12969",
+    "topic": "Economic and Social Development",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8557
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8526
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8426
+      }
+    ]
+  },
+  {
+    "topic_id": "T12690",
+    "topic": "Cross-Border Cooperation and Integration",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8431
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8261
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.822
+      }
+    ]
+  },
+  {
+    "topic_id": "T12936",
+    "topic": "Conflict, Peace, and Violence in Colombia",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8196
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8139
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8119
+      }
+    ]
+  },
+  {
+    "topic_id": "T13078",
+    "topic": "Political and Social Dynamics in Chile and Latin America",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8259
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8253
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.823
+      }
+    ]
+  },
+  {
+    "topic_id": "T14300",
+    "topic": "Legal and Social Philosophy",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History & Philosophy of Science",
+        "skor": 0.8352
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8352
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8348
+      }
+    ]
+  },
+  {
+    "topic_id": "T12443",
+    "topic": "Delphi Technique in Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8304
+      },
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8268
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8202
+      }
+    ]
+  },
+  {
+    "topic_id": "T12953",
+    "topic": "Critical Realism in Sociology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8405
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8191
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8189
+      }
+    ]
+  },
+  {
+    "topic_id": "T12656",
+    "topic": "Climate Change, Adaptation, Migration",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8539
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8392
+      },
+      {
+        "wos_category": "Geography",
+        "skor": 0.8389
+      }
+    ]
+  },
+  {
+    "topic_id": "T11647",
+    "topic": "Workplace Violence and Bullying",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Nursing",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8365
+      },
+      {
+        "wos_category": "Toxicology",
+        "skor": 0.8317
+      }
+    ]
+  },
+  {
+    "topic_id": "T11573",
+    "topic": "Risk Perception and Management",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Management",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.8327
+      },
+      {
+        "wos_category": "Radiology, Nuclear Medicine & Medical Imaging",
+        "skor": 0.8284
+      }
+    ]
+  },
+  {
+    "topic_id": "T12902",
+    "topic": "Public Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8606
+      },
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.8569
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8491
+      }
+    ]
+  },
+  {
+    "topic_id": "T14237",
+    "topic": "Historical and Political Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8658
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8639
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.848
+      }
+    ]
+  },
+  {
+    "topic_id": "T13773",
+    "topic": "International Labor and Employment Law",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8599
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8415
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8308
+      }
+    ]
+  },
+  {
+    "topic_id": "T13897",
+    "topic": "Historical Economic and Legal Thought",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Economics",
+        "skor": 0.8498
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8471
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8364
+      }
+    ]
+  },
+  {
+    "topic_id": "T14473",
+    "topic": "Social and Economic Development in India",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8389
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8361
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8162
+      }
+    ]
+  },
+  {
+    "topic_id": "T12687",
+    "topic": "Public Administration in Developing Nations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8785
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8442
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8364
+      }
+    ]
+  },
+  {
+    "topic_id": "T13076",
+    "topic": "Torture, Ethics, and Law",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Medical Ethics",
+        "skor": 0.87
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8667
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8322
+      }
+    ]
+  },
+  {
+    "topic_id": "T13098",
+    "topic": "Conferences and Exhibitions Management",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Management",
+        "skor": 0.8355
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8129
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8098
+      }
+    ]
+  },
+  {
+    "topic_id": "T11696",
+    "topic": "Conflict Management and Negotiation",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Management",
+        "skor": 0.8409
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8295
+      },
+      {
+        "wos_category": "Communication",
+        "skor": 0.825
+      }
+    ]
+  },
+  {
+    "topic_id": "T13684",
+    "topic": "Political Dynamics in Latin America",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8487
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8354
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8223
+      }
+    ]
+  },
+  {
+    "topic_id": "T12635",
+    "topic": "African studies and sociopolitical issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8511
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8505
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8476
+      }
+    ]
+  },
+  {
+    "topic_id": "T10927",
+    "topic": "Access Control and Trust",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8291
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.822
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8192
+      }
+    ]
+  },
+  {
+    "topic_id": "T13210",
+    "topic": "Historical Turkish Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8501
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8419
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8386
+      }
+    ]
+  },
+  {
+    "topic_id": "T12609",
+    "topic": "Latin American socio-political dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8399
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8253
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8236
+      }
+    ]
+  },
+  {
+    "topic_id": "T14282",
+    "topic": "Security, Politics, and Digital Transformation",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8478
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8456
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8354
+      }
+    ]
+  },
+  {
+    "topic_id": "T11239",
+    "topic": "Social Capital and Networks",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8587
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8285
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8277
+      }
+    ]
+  },
+  {
+    "topic_id": "T12939",
+    "topic": "Polish Law and Legal System",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8426
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8392
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8134
+      }
+    ]
+  },
+  {
+    "topic_id": "T13632",
+    "topic": "Marriage and Sexual Relationships",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8362
+      },
+      {
+        "wos_category": "Reproductive Biology",
+        "skor": 0.8276
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8274
+      }
+    ]
+  },
+  {
+    "topic_id": "T12903",
+    "topic": "Globalization and Cultural Identity",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8479
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8419
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8392
+      }
+    ]
+  },
+  {
+    "topic_id": "T14349",
+    "topic": "Global Political and Economic Relations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8655
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8423
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8354
+      }
+    ]
+  },
+  {
+    "topic_id": "T11024",
+    "topic": "Information Systems Theories and Implementation",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Computer Science, Information Systems",
+        "skor": 0.8598
+      },
+      {
+        "wos_category": "Computer Science, Theory & Methods",
+        "skor": 0.8502
+      },
+      {
+        "wos_category": "Computer Science, Interdisciplinary Applications",
+        "skor": 0.8446
+      }
+    ]
+  },
+  {
+    "topic_id": "T13291",
+    "topic": "Political Theory and Democracy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8737
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8338
+      }
+    ]
+  },
+  {
+    "topic_id": "T12651",
+    "topic": "Halal products and consumer behavior",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8331
+      },
+      {
+        "wos_category": "Hospitality, Leisure, Sport & Tourism",
+        "skor": 0.8246
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8173
+      }
+    ]
+  },
+  {
+    "topic_id": "T12263",
+    "topic": "Peacebuilding and International Security",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8489
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8242
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8232
+      }
+    ]
+  },
+  {
+    "topic_id": "T13057",
+    "topic": "Asian Industrial and Economic Development",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8486
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.834
+      }
+    ]
+  },
+  {
+    "topic_id": "T13948",
+    "topic": "Gender and Women's Rights",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Women's Studies",
+        "skor": 0.8215
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.821
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8208
+      }
+    ]
+  },
+  {
+    "topic_id": "T14201",
+    "topic": "Data Analysis and Archiving",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8367
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8332
+      },
+      {
+        "wos_category": "Computer Science, Theory & Methods",
+        "skor": 0.8322
+      }
+    ]
+  },
+  {
+    "topic_id": "T13572",
+    "topic": "German Security and Defense Policies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Health Policy & Services",
+        "skor": 0.8216
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8203
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.82
+      }
+    ]
+  },
+  {
+    "topic_id": "T14062",
+    "topic": "Migration and Exile Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8605
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8579
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8515
+      }
+    ]
+  },
+  {
+    "topic_id": "T12988",
+    "topic": "Sociology and Education in Brazil",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8552
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8541
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8415
+      }
+    ]
+  },
+  {
+    "topic_id": "T13032",
+    "topic": "COVID-19 Prevention and Impact",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8178
+      },
+      {
+        "wos_category": "Virology",
+        "skor": 0.8141
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8068
+      }
+    ]
+  },
+  {
+    "topic_id": "T13501",
+    "topic": "Legal Issues in Turkey",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8595
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8275
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8215
+      }
+    ]
+  },
+  {
+    "topic_id": "T12970",
+    "topic": "Names, Identity, and Discrimination Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.853
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8351
+      },
+      {
+        "wos_category": "Psychology, Experimental",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T11895",
+    "topic": "Social and Cultural Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8491
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8425
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8268
+      }
+    ]
+  },
+  {
+    "topic_id": "T11944",
+    "topic": "Participatory Visual Research Methods",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.8427
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8314
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8309
+      }
+    ]
+  },
+  {
+    "topic_id": "T13306",
+    "topic": "Geography and Education Methods",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Geography",
+        "skor": 0.8644
+      },
+      {
+        "wos_category": "Geography, Physical",
+        "skor": 0.8462
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8396
+      }
+    ]
+  },
+  {
+    "topic_id": "T14142",
+    "topic": "Multicultural Socio-Legal Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8738
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8662
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8618
+      }
+    ]
+  },
+  {
+    "topic_id": "T12194",
+    "topic": "Cultural Competency in Health Care",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8364
+      },
+      {
+        "wos_category": "Medical Ethics",
+        "skor": 0.8319
+      },
+      {
+        "wos_category": "Primary Health Care",
+        "skor": 0.8314
+      }
+    ]
+  },
+  {
+    "topic_id": "T13947",
+    "topic": "Media Discourse and Social  Analysis",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.847
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8305
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.827
+      }
+    ]
+  },
+  {
+    "topic_id": "T12700",
+    "topic": "Doping in Sports",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8454
+      },
+      {
+        "wos_category": "Sport Sciences",
+        "skor": 0.841
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8394
+      }
+    ]
+  },
+  {
+    "topic_id": "T10652",
+    "topic": "Racial and Ethnic Identity Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8693
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.842
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8406
+      }
+    ]
+  },
+  {
+    "topic_id": "T11506",
+    "topic": "Children's Rights and Participation",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8435
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8322
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8288
+      }
+    ]
+  },
+  {
+    "topic_id": "T13109",
+    "topic": "Theological Perspectives and Practices",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Religion",
+        "skor": 0.8372
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8329
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8254
+      }
+    ]
+  },
+  {
+    "topic_id": "T13824",
+    "topic": "National Identity and Symbolism",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8204
+      },
+      {
+        "wos_category": "Art",
+        "skor": 0.8203
+      },
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.8191
+      }
+    ]
+  },
+  {
+    "topic_id": "T13525",
+    "topic": "Cambodian History and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History",
+        "skor": 0.8318
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8258
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8228
+      }
+    ]
+  },
+  {
+    "topic_id": "T13055",
+    "topic": "Global Security and Public Health",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8526
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8512
+      },
+      {
+        "wos_category": "Virology",
+        "skor": 0.8446
+      }
+    ]
+  },
+  {
+    "topic_id": "T11384",
+    "topic": "Critical Race Theory in Education",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8306
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8287
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8225
+      }
+    ]
+  },
+  {
+    "topic_id": "T12259",
+    "topic": "Environmental Justice and Health Disparities",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8556
+      },
+      {
+        "wos_category": "Public, Environmental & Occupational Health",
+        "skor": 0.8519
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.848
+      }
+    ]
+  },
+  {
+    "topic_id": "T13643",
+    "topic": "Artificial Intelligence in Law",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Computer Science, Artificial Intelligence",
+        "skor": 0.8549
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8526
+      },
+      {
+        "wos_category": "Computer Science, Cybernetics",
+        "skor": 0.8254
+      }
+    ]
+  },
+  {
+    "topic_id": "T13659",
+    "topic": "Ombudsman and Human Rights",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8417
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8382
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.824
+      }
+    ]
+  },
+  {
+    "topic_id": "T14200",
+    "topic": "Medical, Sociocultural, and Biopolitical Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Biomedical",
+        "skor": 0.8661
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8552
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8531
+      }
+    ]
+  },
+  {
+    "topic_id": "T14433",
+    "topic": "Post-Communist Economic and Political Transition",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Economics",
+        "skor": 0.8452
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8415
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8375
+      }
+    ]
+  },
+  {
+    "topic_id": "T14053",
+    "topic": "Dengue and Mosquito Control Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8599
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8528
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.848
+      }
+    ]
+  },
+  {
+    "topic_id": "T13988",
+    "topic": "Public Administration and Governance",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8869
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8386
+      },
+      {
+        "wos_category": "Management",
+        "skor": 0.8262
+      }
+    ]
+  },
+  {
+    "topic_id": "T12948",
+    "topic": "Inclusion and Disability in Education and Sport",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Education, Special",
+        "skor": 0.8392
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8353
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8336
+      }
+    ]
+  },
+  {
+    "topic_id": "T13271",
+    "topic": "Ukrainian Legal and Forensic Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8363
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8345
+      }
+    ]
+  },
+  {
+    "topic_id": "T13000",
+    "topic": "World Systems and Global Transformations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8443
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8439
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8338
+      }
+    ]
+  },
+  {
+    "topic_id": "T13476",
+    "topic": "Indonesian Election Politics and Participation",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8378
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8133
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8132
+      }
+    ]
+  },
+  {
+    "topic_id": "T13875",
+    "topic": "Legal Studies and Reforms",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8737
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8655
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8556
+      }
+    ]
+  },
+  {
+    "topic_id": "T12311",
+    "topic": "Political Theology and Sovereignty",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8414
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8267
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8216
+      }
+    ]
+  },
+  {
+    "topic_id": "T12295",
+    "topic": "Foucault, Power, and Ethics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8583
+      },
+      {
+        "wos_category": "Medical Ethics",
+        "skor": 0.8306
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8272
+      }
+    ]
+  },
+  {
+    "topic_id": "T14036",
+    "topic": "Literary and Philosophical Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Literary Reviews",
+        "skor": 0.8552
+      },
+      {
+        "wos_category": "Literature",
+        "skor": 0.8503
+      },
+      {
+        "wos_category": "Computer Science, Artificial Intelligence",
+        "skor": 0.8472
+      }
+    ]
+  },
+  {
+    "topic_id": "T12284",
+    "topic": "Emotional Labor in Professions",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Work",
+        "skor": 0.8424
+      },
+      {
+        "wos_category": "Nursing",
+        "skor": 0.8366
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8304
+      }
+    ]
+  },
+  {
+    "topic_id": "T13843",
+    "topic": "African Sexualities and LGBTQ+ Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8576
+      },
+      {
+        "wos_category": "Literature, African, Australian, Canadian",
+        "skor": 0.8329
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8256
+      }
+    ]
+  },
+  {
+    "topic_id": "T13620",
+    "topic": "Education for Peace and Conflict Resolution",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8456
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8449
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8415
+      }
+    ]
+  },
+  {
+    "topic_id": "T14417",
+    "topic": "Central Asia Education and Culture",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8332
+      },
+      {
+        "wos_category": "Asian Studies",
+        "skor": 0.8207
+      }
+    ]
+  },
+  {
+    "topic_id": "T13119",
+    "topic": "Philosophy and Social Theory",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Philosophy",
+        "skor": 0.8463
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8443
+      },
+      {
+        "wos_category": "History & Philosophy of Science",
+        "skor": 0.8421
+      }
+    ]
+  },
+  {
+    "topic_id": "T14171",
+    "topic": "Education, Law, and Society",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Law",
+        "skor": 0.8522
+      },
+      {
+        "wos_category": "Computer Science, Artificial Intelligence",
+        "skor": 0.8497
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8433
+      }
+    ]
+  },
+  {
+    "topic_id": "T12730",
+    "topic": "Weber, Simmel, Sociological Theory",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8272
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8269
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8181
+      }
+    ]
+  },
+  {
+    "topic_id": "T13718",
+    "topic": "Media Influence and Politics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8438
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8278
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8263
+      }
+    ]
+  },
+  {
+    "topic_id": "T12143",
+    "topic": "Place Attachment and Urban Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8649
+      },
+      {
+        "wos_category": "Area Studies",
+        "skor": 0.8525
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8504
+      }
+    ]
+  },
+  {
+    "topic_id": "T12088",
+    "topic": "Intergenerational and Educational Inequality Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8726
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8605
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8583
+      }
+    ]
+  },
+  {
+    "topic_id": "T13841",
+    "topic": "Psychology of Social Influence",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.843
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.8405
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8396
+      }
+    ]
+  },
+  {
+    "topic_id": "T13428",
+    "topic": "Anarchism and Radical Politics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8337
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8323
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8279
+      }
+    ]
+  },
+  {
+    "topic_id": "T13576",
+    "topic": "Cyprus History, Politics, Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8342
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8274
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8268
+      }
+    ]
+  },
+  {
+    "topic_id": "T12210",
+    "topic": "Policy Transfer and Learning",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8492
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8408
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8262
+      }
+    ]
+  },
+  {
+    "topic_id": "T13416",
+    "topic": "Educational Theory and Curriculum Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.856
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8545
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8416
+      }
+    ]
+  },
+  {
+    "topic_id": "T13132",
+    "topic": "Hydropower, Displacement, Environmental Impact",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Water Resources",
+        "skor": 0.8463
+      },
+      {
+        "wos_category": "Engineering, Environmental",
+        "skor": 0.8372
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8348
+      }
+    ]
+  },
+  {
+    "topic_id": "T14429",
+    "topic": "Global Political and Social Dynamics",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8694
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8513
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8465
+      }
+    ]
+  },
+  {
+    "topic_id": "T13764",
+    "topic": "Political theory and Gramsci",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8544
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.841
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8293
+      }
+    ]
+  },
+  {
+    "topic_id": "T13441",
+    "topic": "Ottoman Empire History and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.83
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8247
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8215
+      }
+    ]
+  },
+  {
+    "topic_id": "T12723",
+    "topic": "Hannah Arendt's Political Philosophy",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.828
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8227
+      },
+      {
+        "wos_category": "Philosophy",
+        "skor": 0.8142
+      }
+    ]
+  },
+  {
+    "topic_id": "T14350",
+    "topic": "Innovation, Sustainability, Human-Machine Systems",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Green & Sustainable Science & Technology",
+        "skor": 0.8471
+      },
+      {
+        "wos_category": "Engineering, Environmental",
+        "skor": 0.8402
+      },
+      {
+        "wos_category": "Biodiversity Conservation",
+        "skor": 0.8369
+      }
+    ]
+  },
+  {
+    "topic_id": "T13014",
+    "topic": "Peace and Human Rights Education",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8454
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8406
+      },
+      {
+        "wos_category": "Psychology, Educational",
+        "skor": 0.8382
+      }
+    ]
+  },
+  {
+    "topic_id": "T13728",
+    "topic": "Crime, Deviance, and Social Control",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8523
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.838
+      },
+      {
+        "wos_category": "Substance Abuse",
+        "skor": 0.8292
+      }
+    ]
+  },
+  {
+    "topic_id": "T12839",
+    "topic": "Emile Durkheim and Sociology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8335
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8165
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8146
+      }
+    ]
+  },
+  {
+    "topic_id": "T14038",
+    "topic": "Youth, Politics, and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8631
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8598
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.84
+      }
+    ]
+  },
+  {
+    "topic_id": "T14043",
+    "topic": "Historical and modern epidemiology studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8435
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8356
+      }
+    ]
+  },
+  {
+    "topic_id": "T14457",
+    "topic": "Intellectual Property Rights and Media",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8258
+      },
+      {
+        "wos_category": "Materials Science, Coatings & Films",
+        "skor": 0.8241
+      },
+      {
+        "wos_category": "Film, Radio, Television",
+        "skor": 0.8202
+      }
+    ]
+  },
+  {
+    "topic_id": "T14188",
+    "topic": "Latin American Legal and Economic Studies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8591
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.85
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8466
+      }
+    ]
+  },
+  {
+    "topic_id": "T13707",
+    "topic": "Literature, Language, and Rhetoric Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8647
+      },
+      {
+        "wos_category": "Linguistics",
+        "skor": 0.8581
+      },
+      {
+        "wos_category": "Literature",
+        "skor": 0.8559
+      }
+    ]
+  },
+  {
+    "topic_id": "T13455",
+    "topic": "Decadence, Literature, and Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Anthropology",
+        "skor": 0.842
+      },
+      {
+        "wos_category": "Literature",
+        "skor": 0.8368
+      },
+      {
+        "wos_category": "Literary Reviews",
+        "skor": 0.8321
+      }
+    ]
+  },
+  {
+    "topic_id": "T14492",
+    "topic": "War, Law, and Justice",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8535
+      },
+      {
+        "wos_category": "Law",
+        "skor": 0.8516
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8275
+      }
+    ]
+  },
+  {
+    "topic_id": "T13826",
+    "topic": "Bangladesh Politics, Society, and Development",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8369
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8309
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8305
+      }
+    ]
+  },
+  {
+    "topic_id": "T14140",
+    "topic": "Elite Sociology and Global Capitalism",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.838
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.832
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8283
+      }
+    ]
+  },
+  {
+    "topic_id": "T13320",
+    "topic": "Ukrainian Cultural and Linguistic Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8598
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8421
+      }
+    ]
+  },
+  {
+    "topic_id": "T13549",
+    "topic": "Minority Rights and Languages",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.845
+      },
+      {
+        "wos_category": "Linguistics",
+        "skor": 0.8378
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8375
+      }
+    ]
+  },
+  {
+    "topic_id": "T14141",
+    "topic": "Colonial History and Postcolonial Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8424
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.841
+      }
+    ]
+  },
+  {
+    "topic_id": "T12892",
+    "topic": "Social Power and Status Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.84
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8352
+      }
+    ]
+  },
+  {
+    "topic_id": "T14338",
+    "topic": "Leadership, Human Resources, Global Affairs",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.861
+      },
+      {
+        "wos_category": "Management",
+        "skor": 0.8404
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8353
+      }
+    ]
+  },
+  {
+    "topic_id": "T14336",
+    "topic": "Land Use and Management",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Management",
+        "skor": 0.8218
+      },
+      {
+        "wos_category": "Soil Science",
+        "skor": 0.8175
+      },
+      {
+        "wos_category": "Horticulture",
+        "skor": 0.8117
+      }
+    ]
+  },
+  {
+    "topic_id": "T13581",
+    "topic": "New Caledonia Indigenous Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8549
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8433
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8402
+      }
+    ]
+  },
+  {
+    "topic_id": "T13881",
+    "topic": "Sociology and Norbert Elias",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8321
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.823
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8141
+      }
+    ]
+  },
+  {
+    "topic_id": "T13942",
+    "topic": "International Human Rights and Reproductive Law",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Reproductive Biology",
+        "skor": 0.85
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.846
+      },
+      {
+        "wos_category": "Education, Scientific Disciplines",
+        "skor": 0.8366
+      }
+    ]
+  },
+  {
+    "topic_id": "T13660",
+    "topic": "Philosophical and Historical Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8547
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8497
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8426
+      }
+    ]
+  },
+  {
+    "topic_id": "T14209",
+    "topic": "Public health and occupational medicine",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Public, Environmental & Occupational Health",
+        "skor": 0.8717
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8429
+      },
+      {
+        "wos_category": "Public Administration",
+        "skor": 0.8422
+      }
+    ]
+  },
+  {
+    "topic_id": "T13043",
+    "topic": "Youth Culture and Social Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.843
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8412
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8323
+      }
+    ]
+  },
+  {
+    "topic_id": "T14219",
+    "topic": "Local Economic Development and Planning",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.856
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8401
+      },
+      {
+        "wos_category": "Agricultural Economics & Policy",
+        "skor": 0.8289
+      }
+    ]
+  },
+  {
+    "topic_id": "T13469",
+    "topic": "Environmental, Ecological, and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8818
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8685
+      },
+      {
+        "wos_category": "Ecology",
+        "skor": 0.8682
+      }
+    ]
+  },
+  {
+    "topic_id": "T14440",
+    "topic": "Quality of Life Measurement",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.813
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8101
+      },
+      {
+        "wos_category": "Social Sciences, Biomedical",
+        "skor": 0.8099
+      }
+    ]
+  },
+  {
+    "topic_id": "T13401",
+    "topic": "Social and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8828
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8612
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8609
+      }
+    ]
+  },
+  {
+    "topic_id": "T13687",
+    "topic": "Extractivism and Socioeconomic Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8658
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8276
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8263
+      }
+    ]
+  },
+  {
+    "topic_id": "T14032",
+    "topic": "History and International Relations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8718
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8449
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8266
+      }
+    ]
+  },
+  {
+    "topic_id": "T14504",
+    "topic": "Diverse Academic Research Analysis",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Multidisciplinary Sciences",
+        "skor": 0.8431
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8421
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8404
+      }
+    ]
+  },
+  {
+    "topic_id": "T12679",
+    "topic": "Focus Groups and Qualitative Methods",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8326
+      },
+      {
+        "wos_category": "Biochemical Research Methods",
+        "skor": 0.827
+      },
+      {
+        "wos_category": "Computer Science, Theory & Methods",
+        "skor": 0.8242
+      }
+    ]
+  },
+  {
+    "topic_id": "T12807",
+    "topic": "Consumer Behavior and Market Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8583
+      },
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8444
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8372
+      }
+    ]
+  },
+  {
+    "topic_id": "T14476",
+    "topic": "Mental Health and Well-being",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8378
+      },
+      {
+        "wos_category": "Psychology, Social",
+        "skor": 0.8361
+      },
+      {
+        "wos_category": "Psychiatry",
+        "skor": 0.835
+      }
+    ]
+  },
+  {
+    "topic_id": "T13998",
+    "topic": "History, Medicine, and Leadership",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Psychiatry",
+        "skor": 0.838
+      },
+      {
+        "wos_category": "Psychology",
+        "skor": 0.831
+      },
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8303
+      }
+    ]
+  },
+  {
+    "topic_id": "T13582",
+    "topic": "Stalking, Cyberstalking, and Harassment",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Psychology, Psychoanalysis",
+        "skor": 0.8382
+      },
+      {
+        "wos_category": "Computer Science, Cybernetics",
+        "skor": 0.8313
+      },
+      {
+        "wos_category": "Behavioral Sciences",
+        "skor": 0.8302
+      }
+    ]
+  },
+  {
+    "topic_id": "T14133",
+    "topic": "Border Security and International Relations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8709
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.828
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.828
+      }
+    ]
+  },
+  {
+    "topic_id": "T13762",
+    "topic": "Education and Labor Relations",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Industrial Relations & Labor",
+        "skor": 0.8549
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8369
+      },
+      {
+        "wos_category": "Education & Educational Research",
+        "skor": 0.8358
+      }
+    ]
+  },
+  {
+    "topic_id": "T13617",
+    "topic": "Gender, Violence, Rights in Latin America",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8428
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8337
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8164
+      }
+    ]
+  },
+  {
+    "topic_id": "T13550",
+    "topic": "Diverse Applied Research Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8574
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8445
+      },
+      {
+        "wos_category": "Multidisciplinary Sciences",
+        "skor": 0.8437
+      }
+    ]
+  },
+  {
+    "topic_id": "T12320",
+    "topic": "Feminist Epistemology and Gender Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8467
+      },
+      {
+        "wos_category": "Women's Studies",
+        "skor": 0.844
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8394
+      }
+    ]
+  },
+  {
+    "topic_id": "T13995",
+    "topic": "Globalization and political ideologies",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8448
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8425
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T13503",
+    "topic": "Gender, Health, and Social Inequality",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8651
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8387
+      },
+      {
+        "wos_category": "Demography",
+        "skor": 0.838
+      }
+    ]
+  },
+  {
+    "topic_id": "T13724",
+    "topic": "Humanities and Social Sciences",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8525
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8484
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.844
+      }
+    ]
+  },
+  {
+    "topic_id": "T14073",
+    "topic": "Diverse Global Research Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8685
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8643
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8515
+      }
+    ]
+  },
+  {
+    "topic_id": "T13783",
+    "topic": "Feminism, Gender, and Intersectionality",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8326
+      },
+      {
+        "wos_category": "Obstetrics & Gynecology",
+        "skor": 0.8309
+      },
+      {
+        "wos_category": "Medical Ethics",
+        "skor": 0.8289
+      }
+    ]
+  },
+  {
+    "topic_id": "T13598",
+    "topic": "Political Developments and Conflicts",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8635
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8496
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.849
+      }
+    ]
+  },
+  {
+    "topic_id": "T14023",
+    "topic": "Interdisciplinary Studies and Sociocultural Dynamics",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8783
+      },
+      {
+        "wos_category": "Multidisciplinary Sciences",
+        "skor": 0.8517
+      },
+      {
+        "wos_category": "Computer Science, Interdisciplinary Applications",
+        "skor": 0.8497
+      }
+    ]
+  },
+  {
+    "topic_id": "T14284",
+    "topic": "Social Sciences and Humanities",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8659
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8647
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8638
+      }
+    ]
+  },
+  {
+    "topic_id": "T14111",
+    "topic": "Diverse Research Studies Overview",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8588
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8437
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.843
+      }
+    ]
+  },
+  {
+    "topic_id": "T13698",
+    "topic": "Education, Politics, and Culture Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8803
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8649
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8558
+      }
+    ]
+  },
+  {
+    "topic_id": "T14383",
+    "topic": "Global Development and Urbanization",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8505
+      },
+      {
+        "wos_category": "Urban Studies",
+        "skor": 0.8437
+      },
+      {
+        "wos_category": "Regional & Urban Planning",
+        "skor": 0.8434
+      }
+    ]
+  },
+  {
+    "topic_id": "T14443",
+    "topic": "COVID-19, Geopolitics, Technology, Migration",
+    "subfield": "Political Science and International Relations",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8472
+      },
+      {
+        "wos_category": "Infectious Diseases",
+        "skor": 0.8324
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8318
+      }
+    ]
+  },
+  {
+    "topic_id": "T14084",
+    "topic": "Methodology and Impact of Social Science Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Sciences, Mathematical Methods",
+        "skor": 0.8533
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8432
+      },
+      {
+        "wos_category": "History of Social Sciences",
+        "skor": 0.8416
+      }
+    ]
+  },
+  {
+    "topic_id": "T13969",
+    "topic": "Flooding and Environmental Impact",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8551
+      },
+      {
+        "wos_category": "Environmental Sciences",
+        "skor": 0.8536
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8482
+      }
+    ]
+  },
+  {
+    "topic_id": "T14422",
+    "topic": "Sociology, Governance, and Technology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8528
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8477
+      },
+      {
+        "wos_category": "Social Sciences, Interdisciplinary",
+        "skor": 0.8432
+      }
+    ]
+  },
+  {
+    "topic_id": "T14077",
+    "topic": "Socio-political and Technological Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.9007
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8414
+      },
+      {
+        "wos_category": "Telecommunications",
+        "skor": 0.8413
+      }
+    ]
+  },
+  {
+    "topic_id": "T14202",
+    "topic": "Sustainability, Governance, and Employment Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8609
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8595
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8441
+      }
+    ]
+  },
+  {
+    "topic_id": "T13300",
+    "topic": "Contemporary Social and Educational Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8912
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8529
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8462
+      }
+    ]
+  },
+  {
+    "topic_id": "T13631",
+    "topic": "Global History, Politics, and Ideology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8752
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8607
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8527
+      }
+    ]
+  },
+  {
+    "topic_id": "T14000",
+    "topic": "Cultural, Social, and Media Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8839
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8471
+      },
+      {
+        "wos_category": "Family Studies",
+        "skor": 0.8465
+      }
+    ]
+  },
+  {
+    "topic_id": "T13610",
+    "topic": "Society, Economy, and Ethics Research",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Ethics",
+        "skor": 0.861
+      },
+      {
+        "wos_category": "Environmental Studies",
+        "skor": 0.8609
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8592
+      }
+    ]
+  },
+  {
+    "topic_id": "T13017",
+    "topic": "Zygmunt Bauman's Sociology",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8401
+      },
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8285
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.824
+      }
+    ]
+  },
+  {
+    "topic_id": "T13982",
+    "topic": "Social Movements and Cultural Identity",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8656
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8346
+      },
+      {
+        "wos_category": "History",
+        "skor": 0.8315
+      }
+    ]
+  },
+  {
+    "topic_id": "T13311",
+    "topic": "Sociology and Cultural Identity Studies",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8734
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8536
+      },
+      {
+        "wos_category": "Ethnic Studies",
+        "skor": 0.8442
+      }
+    ]
+  },
+  {
+    "topic_id": "T13835",
+    "topic": "Educational, Social, and Political Issues",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.8879
+      },
+      {
+        "wos_category": "Ethics",
+        "skor": 0.8559
+      },
+      {
+        "wos_category": "Political Science",
+        "skor": 0.854
+      }
+    ]
+  },
+  {
+    "topic_id": "T13994",
+    "topic": "The Impact of Diversity and Innovation on Society",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Social Issues",
+        "skor": 0.835
+      },
+      {
+        "wos_category": "Development Studies",
+        "skor": 0.8325
+      },
+      {
+        "wos_category": "Multidisciplinary Sciences",
+        "skor": 0.8303
+      }
+    ]
+  },
+  {
+    "topic_id": "T14253",
+    "topic": "Latin American social science",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Political Science",
+        "skor": 0.8615
+      },
+      {
+        "wos_category": "Sociology",
+        "skor": 0.8467
+      },
+      {
+        "wos_category": "Cultural Studies",
+        "skor": 0.8463
+      }
+    ]
+  },
+  {
+    "topic_id": "T14352",
+    "topic": "Globalization and Economic Impact",
+    "subfield": "Sociology and Political Science",
+    "adaylar": [
+      {
+        "wos_category": "Nanoscience & Nanotechnology",
+        "skor": 0.8505
+      },
+      {
+        "wos_category": "International Relations",
+        "skor": 0.8457
+      },
+      {
+        "wos_category": "Economics",
+        "skor": 0.8418
+      }
+    ]
+  }
+]
