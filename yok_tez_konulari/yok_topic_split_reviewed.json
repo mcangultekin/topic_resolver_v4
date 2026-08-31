@@ -1,0 +1,3422 @@
+[
+  {
+    "topic_id": "T11475",
+    "topic": "French Urban and Social Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13445",
+    "topic": "American Constitutional Law and Politics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12633",
+    "topic": "Legal case studies and regulations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10893",
+    "topic": "Chinese history and philosophy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13710",
+    "topic": "European and International Law Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13459",
+    "topic": "Public Administration and Political Analysis",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11776",
+    "topic": "Irish and British Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "İrlanda/İngiltere çalışmaları, genel"
+  },
+  {
+    "topic_id": "T12765",
+    "topic": "Race, History, and American Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarih vurgusu"
+  },
+  {
+    "topic_id": "T13556",
+    "topic": "Historical Influence and Diplomacy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12645",
+    "topic": "European history and politics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10259",
+    "topic": "Sociology and Education Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13622",
+    "topic": "Historical and Environmental Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T10794",
+    "topic": "Islamic Studies and History",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12219",
+    "topic": "Canadian Identity and History",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13379",
+    "topic": "Multiculturalism, Politics, Migration, Gender",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T10153",
+    "topic": "Education, sociology, and vocational training",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12752",
+    "topic": "Global Peace and Security Dynamics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12337",
+    "topic": "Italian Fascism and Post-war Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12764",
+    "topic": "Polish Historical and Cultural Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarihsel vurgu önde"
+  },
+  {
+    "topic_id": "T11203",
+    "topic": "Jewish and Middle Eastern Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": true,
+    "not": "Yahudi çalışmaları din-ağırlıklı"
+  },
+  {
+    "topic_id": "T12525",
+    "topic": "Australian History and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10055",
+    "topic": "Diverse Aspects of Tourism Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 168,
+    "yok_tr": "Turizm",
+    "yok_en": "Tourism",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13802",
+    "topic": "Vietnamese History and Culture Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarihsel vurgu önde"
+  },
+  {
+    "topic_id": "T10749",
+    "topic": "International Law and Human Rights",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13456",
+    "topic": "Religion, Society, and Development",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11197",
+    "topic": "Digital Games and Media",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13823",
+    "topic": "Religious and Theological Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10609",
+    "topic": "Digital Marketing and Social Media",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10443",
+    "topic": "Social Policy and Reform Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": true,
+    "not": "sosyal politika/reform"
+  },
+  {
+    "topic_id": "T11743",
+    "topic": "Political Economy and Marxism",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13376",
+    "topic": "Criminal Law and Policy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12669",
+    "topic": "Comparative International Legal Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14210",
+    "topic": "Historical and Linguistic Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12573",
+    "topic": "Education and Digital Technologies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14281",
+    "topic": "Islamic Finance and Communication",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13754",
+    "topic": "Central European and Russian historical studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12332",
+    "topic": "Comparative constitutional jurisprudence studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10289",
+    "topic": "European Union Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14005",
+    "topic": "Eastern European Communism and Reforms",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14490",
+    "topic": "Human Rights and Immigration",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "göç/sınır ötesi"
+  },
+  {
+    "topic_id": "T11507",
+    "topic": "Religion and Society Interactions",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12961",
+    "topic": "Regional Development and Policy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12767",
+    "topic": "Conflict of Laws and Jurisdiction",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13504",
+    "topic": "African history and culture analysis",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13158",
+    "topic": "Political and Economic history of UK and US",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13763",
+    "topic": "Historical Legal Studies and Society",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13212",
+    "topic": "German Social Sciences and History",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarihsel vurgu"
+  },
+  {
+    "topic_id": "T10349",
+    "topic": "Migration and Labor Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10318",
+    "topic": "Criminal Justice and Corrections Analysis",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "ceza adaleti"
+  },
+  {
+    "topic_id": "T14402",
+    "topic": "Political and Social Issues",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13075",
+    "topic": "Legal Systems and Judicial Processes",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13360",
+    "topic": "Economic and Social Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14441",
+    "topic": "Religion, Theology, History, Judaism, Christianity",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14515",
+    "topic": "International Law and Aviation",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10546",
+    "topic": "Higher Education Governance and Development",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13888",
+    "topic": "Social Policies and Family",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T10355",
+    "topic": "Impact of Technology on Adolescents",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10747",
+    "topic": "Disaster Management and Resilience",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11256",
+    "topic": "Asian Studies and History",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "Asya çalışmaları ve tarih"
+  },
+  {
+    "topic_id": "T11859",
+    "topic": "Educator Training and Historical Pedagogy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11474",
+    "topic": "Sport and Mega-Event Impacts",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 168,
+    "yok_tr": "Turizm",
+    "yok_en": "Tourism",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13537",
+    "topic": "German legal, social, and political studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11645",
+    "topic": "Urban, Neighborhood, and Segregation Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13739",
+    "topic": "Medieval and Early Modern Justice",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12693",
+    "topic": "Migration, Ethnicity, and Economy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "göç/etnisite"
+  },
+  {
+    "topic_id": "T13993",
+    "topic": "Historical Geopolitical and Social Dynamics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11971",
+    "topic": "World Wars: History, Literature, and Impact",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10108",
+    "topic": "Electoral Systems and Political Participation",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12550",
+    "topic": "Politics and Conflicts in Afghanistan, Pakistan, and Middle East",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10718",
+    "topic": "Political Philosophy and Ethics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12686",
+    "topic": "Central European national history",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10994",
+    "topic": "Terrorism, Counterterrorism, and Political Violence",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14342",
+    "topic": "Military, Security, and Education Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14235",
+    "topic": "Linguistic, Cultural, and Literary Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": true,
+    "not": "dilbilimsel vurgu önde"
+  },
+  {
+    "topic_id": "T12375",
+    "topic": "Cuban History and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13003",
+    "topic": "Regional Development and Environment",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11147",
+    "topic": "Misinformation and Its Impacts",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14238",
+    "topic": "Historical Gender and Feminism Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Women's Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T11070",
+    "topic": "Soviet and Russian History",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12921",
+    "topic": "European Criminal Justice and Data Protection",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13352",
+    "topic": "International Relations in Latin America",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13029",
+    "topic": "South Asian Studies and Conflicts",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "çatışma/uluslararası boyut"
+  },
+  {
+    "topic_id": "T12503",
+    "topic": "Social Acceptance of Renewable Energy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13521",
+    "topic": "Psychosocial Factors Impacting Youth",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12720",
+    "topic": "Multimedia Communication and Technology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12231",
+    "topic": "Contemporary Sociological Theory and Practice",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11076",
+    "topic": "Policing Practices and Perceptions",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "polislik/hukuk"
+  },
+  {
+    "topic_id": "T12619",
+    "topic": "Political Systems and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13337",
+    "topic": "Korean Peninsula Historical and Political Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13186",
+    "topic": "Russia and Soviet political economy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12432",
+    "topic": "Arctic and Russian Policy Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "Arctic/Rusya politikası, bölgesel YÖK kategorisi yok"
+  },
+  {
+    "topic_id": "T13494",
+    "topic": "Military History and Strategy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11350",
+    "topic": "Sex work and related issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T10628",
+    "topic": "China's Socioeconomic Reforms and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": true,
+    "not": "yönetişim vurgusu"
+  },
+  {
+    "topic_id": "T11712",
+    "topic": "Intergenerational Family Dynamics and Caregiving",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "aile içi bakım, klinik geriatri değil"
+  },
+  {
+    "topic_id": "T13135",
+    "topic": "Communism, Protests, Social Movements",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "siyasi hareketler"
+  },
+  {
+    "topic_id": "T10446",
+    "topic": "Income, Poverty, and Inequality",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T10574",
+    "topic": "Crime Patterns and Interventions",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "suç örüntüleri"
+  },
+  {
+    "topic_id": "T13136",
+    "topic": "Community-based Tourism Development and Sustainability",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 168,
+    "yok_tr": "Turizm",
+    "yok_en": "Tourism",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13035",
+    "topic": "Human Rights and Development",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "insan hakları/kalkınma"
+  },
+  {
+    "topic_id": "T12572",
+    "topic": "Intelligence, Security, War Strategy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14337",
+    "topic": "Religious, Philosophical, and Educational Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12501",
+    "topic": "Digital Economy and Work Transformation",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13634",
+    "topic": "Middle East and Rwanda Conflicts",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11838",
+    "topic": "Crime, Illicit Activities, and Governance",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "suç ve yönetişim"
+  },
+  {
+    "topic_id": "T13002",
+    "topic": "Southeast Asian Sociopolitical Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "sosyopolitik vurgu"
+  },
+  {
+    "topic_id": "T13614",
+    "topic": "Social and Economic Solidarity",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13564",
+    "topic": "Education and Public Policy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10053",
+    "topic": "International Relations and Foreign Policy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13747",
+    "topic": "Sociopolitical Dynamics in Russia",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "sosyopolitik dinamikler"
+  },
+  {
+    "topic_id": "T12956",
+    "topic": "Asian Geopolitics and Ethnography",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13491",
+    "topic": "Social and Political Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T10722",
+    "topic": "Work-Family Balance Challenges",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Family Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12156",
+    "topic": "World Trade Organization Law",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13120",
+    "topic": "Nuclear Issues and Defense",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11783",
+    "topic": "Turkey's Politics and Society",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13051",
+    "topic": "Qualitative Comparative Analysis Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14348",
+    "topic": "Marriage and Family Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Family Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14176",
+    "topic": "Interdisciplinary Cultural and Social Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T11488",
+    "topic": "Climate Change Communication and Perception",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14487",
+    "topic": "Science and Science Education",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10314",
+    "topic": "Social and Intergroup Psychology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11045",
+    "topic": "Privacy, Security, and Data Protection",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 23,
+    "yok_tr": "Bilgi ve Belge Yönetimi",
+    "yok_en": "Information and Records Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12248",
+    "topic": "Water Governance and Infrastructure",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": true,
+    "not": "yönetişim vurgusu"
+  },
+  {
+    "topic_id": "T14086",
+    "topic": "Military and Defense Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14080",
+    "topic": "Philosophy, Sociology, Political Theory",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12986",
+    "topic": "Administrative Law and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14110",
+    "topic": "Islamic Studies and Radicalism",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12714",
+    "topic": "Youth Education and Societal Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13653",
+    "topic": "Commonwealth, Australian Politics and Federalism",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13560",
+    "topic": "Socioeconomic Development in MENA",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T11042",
+    "topic": "Corruption and Economic Development",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14389",
+    "topic": "Innovation, Technology, and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13073",
+    "topic": "China's Ethnic Minorities and Relations",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 11,
+    "yok_tr": "Antropoloji",
+    "yok_en": "Anthropology",
+    "belirsiz": true,
+    "not": "etnik azınlıklar, antropoloji"
+  },
+  {
+    "topic_id": "T13534",
+    "topic": "Migration, Identity, and Health",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12987",
+    "topic": "Religion and Society in Latin America",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10216",
+    "topic": "Migration, Refugees, and Integration",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14167",
+    "topic": "Consumer behavior in food and health",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11252",
+    "topic": "Evolutionary Game Theory and Cooperation",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13914",
+    "topic": "European Cultural and National Identity",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "kültürel/ulusal kimlik"
+  },
+  {
+    "topic_id": "T13554",
+    "topic": "Brazilian cultural history and politics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarih vurgusu var"
+  },
+  {
+    "topic_id": "T13915",
+    "topic": "Public Health in Brazil",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13613",
+    "topic": "Health, Education, and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitim vurgusu"
+  },
+  {
+    "topic_id": "T11981",
+    "topic": "Qualitative Research Methods and Ethics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13296",
+    "topic": "Physical Education and Sports Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 159,
+    "yok_tr": "Spor",
+    "yok_en": "Sports",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13103",
+    "topic": "Middle East Politics and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "bölgesel siyaset"
+  },
+  {
+    "topic_id": "T12397",
+    "topic": "Critical Theory and Philosophy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13692",
+    "topic": "Italian Social Issues and Migration",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13086",
+    "topic": "Post-Soviet Geopolitical Dynamics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14003",
+    "topic": "Labor Law and Work Dynamics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11397",
+    "topic": "Populism, Right-Wing Movements",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13162",
+    "topic": "African Studies and Ethnography",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 11,
+    "yok_tr": "Antropoloji",
+    "yok_en": "Anthropology",
+    "belirsiz": true,
+    "not": "etnografi açık"
+  },
+  {
+    "topic_id": "T10777",
+    "topic": "Politics and Society in Latin America",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11120",
+    "topic": "Nonprofit Sector and Volunteering",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 157,
+    "yok_tr": "Sosyal Hizmet",
+    "yok_en": "Social Work",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13574",
+    "topic": "Family Support in Illness",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Family Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T11461",
+    "topic": "Local Government Finance and Decentralization",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11695",
+    "topic": "South African History and Culture",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13655",
+    "topic": "Canadian Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11755",
+    "topic": "Transboundary Water Resource Management",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T13726",
+    "topic": "International Science and Diplomacy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10953",
+    "topic": "E-Government and Public Services",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14288",
+    "topic": "Law, Rights, and Freedoms",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11300",
+    "topic": "Global Educational Policies and Reforms",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13196",
+    "topic": "Political Theory and Influence",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14291",
+    "topic": "Indonesian Legal and Regulatory Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12785",
+    "topic": "Hong Kong and Taiwan Politics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10070",
+    "topic": "Political Conflict and Governance",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14181",
+    "topic": "Academic Freedom and Politics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12221",
+    "topic": "Cybersecurity and Cyber Warfare Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 152,
+    "yok_tr": "Savunma ve Savunma Teknolojileri",
+    "yok_en": "Defense and Defense Technologies",
+    "belirsiz": true,
+    "not": "siber savaş vurgusu"
+  },
+  {
+    "topic_id": "T13787",
+    "topic": "Globalization, Historical Perspectives, and International Relations",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13369",
+    "topic": "European and Russian Geopolitical Military Strategies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13589",
+    "topic": "Literary and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 107,
+    "yok_tr": "Karşılaştırmalı Edebiyat",
+    "yok_en": "Comparative Literature",
+    "belirsiz": true,
+    "not": "edebiyat vurgusu"
+  },
+  {
+    "topic_id": "T13059",
+    "topic": "Religion, Ecology, and Ethics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T13900",
+    "topic": "Contemporary and Historical Greek Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14302",
+    "topic": "European Politics and Security",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11539",
+    "topic": "Survey Methodology and Nonresponse",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12109",
+    "topic": "Race, Identity, and Education in Brazil",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitim vurgusu"
+  },
+  {
+    "topic_id": "T13228",
+    "topic": "Socioeconomic Development in Asia",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13721",
+    "topic": "Political Science Research and Education",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13605",
+    "topic": "Homicide, Infanticide, and Child Abuse",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "şiddet suçları"
+  },
+  {
+    "topic_id": "T12969",
+    "topic": "Economic and Social Development",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12690",
+    "topic": "Cross-Border Cooperation and Integration",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12936",
+    "topic": "Conflict, Peace, and Violence in Colombia",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13078",
+    "topic": "Political and Social Dynamics in Chile and Latin America",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14300",
+    "topic": "Legal and Social Philosophy",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12443",
+    "topic": "Delphi Technique in Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12953",
+    "topic": "Critical Realism in Sociology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12656",
+    "topic": "Climate Change, Adaptation, Migration",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T11647",
+    "topic": "Workplace Violence and Bullying",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11573",
+    "topic": "Risk Perception and Management",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12902",
+    "topic": "Public Policy and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14237",
+    "topic": "Historical and Political Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13773",
+    "topic": "International Labor and Employment Law",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13897",
+    "topic": "Historical Economic and Legal Thought",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "tarihsel iktisadi/hukuki düşünce"
+  },
+  {
+    "topic_id": "T14473",
+    "topic": "Social and Economic Development in India",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12687",
+    "topic": "Public Administration in Developing Nations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13076",
+    "topic": "Torture, Ethics, and Law",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13098",
+    "topic": "Conferences and Exhibitions Management",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11696",
+    "topic": "Conflict Management and Negotiation",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13684",
+    "topic": "Political Dynamics in Latin America",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12635",
+    "topic": "African studies and sociopolitical issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "Afrika sosyopolitik konular, özel kategori yok"
+  },
+  {
+    "topic_id": "T10927",
+    "topic": "Access Control and Trust",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 23,
+    "yok_tr": "Bilgi ve Belge Yönetimi",
+    "yok_en": "Information and Records Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13210",
+    "topic": "Historical Turkish Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "Tarihsel Türk çalışmaları"
+  },
+  {
+    "topic_id": "T12609",
+    "topic": "Latin American socio-political dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14282",
+    "topic": "Security, Politics, and Digital Transformation",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11239",
+    "topic": "Social Capital and Networks",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12939",
+    "topic": "Polish Law and Legal System",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13632",
+    "topic": "Marriage and Sexual Relationships",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Family Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12903",
+    "topic": "Globalization and Cultural Identity",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "küreselleşme/kültürel kimlik"
+  },
+  {
+    "topic_id": "T14349",
+    "topic": "Global Political and Economic Relations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11024",
+    "topic": "Information Systems Theories and Implementation",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 202,
+    "yok_tr": "Yönetim Bilişim Sistemleri",
+    "yok_en": "Management Information Systems",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13291",
+    "topic": "Political Theory and Democracy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12651",
+    "topic": "Halal products and consumer behavior",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12263",
+    "topic": "Peacebuilding and International Security",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13057",
+    "topic": "Asian Industrial and Economic Development",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Development Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13948",
+    "topic": "Gender and Women's Rights",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Women's Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14201",
+    "topic": "Data Analysis and Archiving",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 23,
+    "yok_tr": "Bilgi ve Belge Yönetimi",
+    "yok_en": "Information and Records Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13572",
+    "topic": "German Security and Defense Policies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14062",
+    "topic": "Migration and Exile Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "göç ve sürgün"
+  },
+  {
+    "topic_id": "T12988",
+    "topic": "Sociology and Education in Brazil",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13032",
+    "topic": "COVID-19 Prevention and Impact",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13501",
+    "topic": "Legal Issues in Turkey",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12970",
+    "topic": "Names, Identity, and Discrimination Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "kimlik/ayrımcılık"
+  },
+  {
+    "topic_id": "T11895",
+    "topic": "Social and Cultural Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T11944",
+    "topic": "Participatory Visual Research Methods",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13306",
+    "topic": "Geography and Education Methods",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitim yöntemleri vurgusu"
+  },
+  {
+    "topic_id": "T14142",
+    "topic": "Multicultural Socio-Legal Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "sosyo-hukuki çalışmalar"
+  },
+  {
+    "topic_id": "T12194",
+    "topic": "Cultural Competency in Health Care",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13947",
+    "topic": "Media Discourse and Social  Analysis",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12700",
+    "topic": "Doping in Sports",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 159,
+    "yok_tr": "Spor",
+    "yok_en": "Sports",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T10652",
+    "topic": "Racial and Ethnic Identity Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "ırksal/etnik kimlik"
+  },
+  {
+    "topic_id": "T11506",
+    "topic": "Children's Rights and Participation",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13109",
+    "topic": "Theological Perspectives and Practices",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13824",
+    "topic": "National Identity and Symbolism",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 11,
+    "yok_tr": "Antropoloji",
+    "yok_en": "Anthropology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13525",
+    "topic": "Cambodian History and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13055",
+    "topic": "Global Security and Public Health",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T11384",
+    "topic": "Critical Race Theory in Education",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitimde ırk teorisi"
+  },
+  {
+    "topic_id": "T12259",
+    "topic": "Environmental Justice and Health Disparities",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13643",
+    "topic": "Artificial Intelligence in Law",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13659",
+    "topic": "Ombudsman and Human Rights",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14200",
+    "topic": "Medical, Sociocultural, and Biopolitical Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "biyopolitik/sosyokültürel çerçeve"
+  },
+  {
+    "topic_id": "T14433",
+    "topic": "Post-Communist Economic and Political Transition",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14053",
+    "topic": "Dengue and Mosquito Control Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": true,
+    "not": "halk sağlığı kontrolü"
+  },
+  {
+    "topic_id": "T13988",
+    "topic": "Public Administration and Governance",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12948",
+    "topic": "Inclusion and Disability in Education and Sport",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13271",
+    "topic": "Ukrainian Legal and Forensic Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13000",
+    "topic": "World Systems and Global Transformations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13476",
+    "topic": "Indonesian Election Politics and Participation",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13875",
+    "topic": "Legal Studies and Reforms",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12311",
+    "topic": "Political Theology and Sovereignty",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12295",
+    "topic": "Foucault, Power, and Ethics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14036",
+    "topic": "Literary and Philosophical Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 107,
+    "yok_tr": "Karşılaştırmalı Edebiyat",
+    "yok_en": "Comparative Literature",
+    "belirsiz": true,
+    "not": "edebiyat ve felsefe"
+  },
+  {
+    "topic_id": "T12284",
+    "topic": "Emotional Labor in Professions",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13843",
+    "topic": "African Sexualities and LGBTQ+ Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13620",
+    "topic": "Education for Peace and Conflict Resolution",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14417",
+    "topic": "Central Asia Education and Culture",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "Orta Asya eğitim ve kültür, eğitim vurgusu"
+  },
+  {
+    "topic_id": "T13119",
+    "topic": "Philosophy and Social Theory",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14171",
+    "topic": "Education, Law, and Society",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12730",
+    "topic": "Weber, Simmel, Sociological Theory",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13718",
+    "topic": "Media Influence and Politics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12143",
+    "topic": "Place Attachment and Urban Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12088",
+    "topic": "Intergenerational and Educational Inequality Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitimsel eşitsizlik"
+  },
+  {
+    "topic_id": "T13841",
+    "topic": "Psychology of Social Influence",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13428",
+    "topic": "Anarchism and Radical Politics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13576",
+    "topic": "Cyprus History, Politics, Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12210",
+    "topic": "Policy Transfer and Learning",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13416",
+    "topic": "Educational Theory and Curriculum Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13132",
+    "topic": "Hydropower, Displacement, Environmental Impact",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": true,
+    "not": "çevresel etki"
+  },
+  {
+    "topic_id": "T14429",
+    "topic": "Global Political and Social Dynamics",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13764",
+    "topic": "Political theory and Gramsci",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13441",
+    "topic": "Ottoman Empire History and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T12723",
+    "topic": "Hannah Arendt's Political Philosophy",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14350",
+    "topic": "Innovation, Sustainability, Human-Machine Systems",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 25,
+    "yok_tr": "Bilim ve Teknoloji",
+    "yok_en": "Science and Technology",
+    "belirsiz": true,
+    "not": "inovasyon/insan-makine sistemleri"
+  },
+  {
+    "topic_id": "T13014",
+    "topic": "Peace and Human Rights Education",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13728",
+    "topic": "Crime, Deviance, and Social Control",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "sapma ve sosyal kontrol, sosyoloji terminolojisi"
+  },
+  {
+    "topic_id": "T12839",
+    "topic": "Emile Durkheim and Sociology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14038",
+    "topic": "Youth, Politics, and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "politika vurgusu"
+  },
+  {
+    "topic_id": "T14043",
+    "topic": "Historical and modern epidemiology studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": true,
+    "not": "epidemiyoloji"
+  },
+  {
+    "topic_id": "T14457",
+    "topic": "Intellectual Property Rights and Media",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14188",
+    "topic": "Latin American Legal and Economic Studies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13707",
+    "topic": "Literature, Language, and Rhetoric Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13455",
+    "topic": "Decadence, Literature, and Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 107,
+    "yok_tr": "Karşılaştırmalı Edebiyat",
+    "yok_en": "Comparative Literature",
+    "belirsiz": true,
+    "not": "edebiyat vurgusu"
+  },
+  {
+    "topic_id": "T14492",
+    "topic": "War, Law, and Justice",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13826",
+    "topic": "Bangladesh Politics, Society, and Development",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "politika vurgusu önde"
+  },
+  {
+    "topic_id": "T14140",
+    "topic": "Elite Sociology and Global Capitalism",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13320",
+    "topic": "Ukrainian Cultural and Linguistic Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": true,
+    "not": "dilbilimsel vurgu"
+  },
+  {
+    "topic_id": "T13549",
+    "topic": "Minority Rights and Languages",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T14141",
+    "topic": "Colonial History and Postcolonial Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": true,
+    "not": "kolonyal tarih vurgusu"
+  },
+  {
+    "topic_id": "T12892",
+    "topic": "Social Power and Status Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14338",
+    "topic": "Leadership, Human Resources, Global Affairs",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14336",
+    "topic": "Land Use and Management",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13581",
+    "topic": "New Caledonia Indigenous Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 11,
+    "yok_tr": "Antropoloji",
+    "yok_en": "Anthropology",
+    "belirsiz": true,
+    "not": "yerli halklar çalışması"
+  },
+  {
+    "topic_id": "T13881",
+    "topic": "Sociology and Norbert Elias",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13942",
+    "topic": "International Human Rights and Reproductive Law",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13660",
+    "topic": "Philosophical and Historical Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14209",
+    "topic": "Public health and occupational medicine",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13043",
+    "topic": "Youth Culture and Social Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14219",
+    "topic": "Local Economic Development and Planning",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13469",
+    "topic": "Environmental, Ecological, and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "topic_id": "T14440",
+    "topic": "Quality of Life Measurement",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13401",
+    "topic": "Social and Cultural Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "genel sosyal/kültürel"
+  },
+  {
+    "topic_id": "T13687",
+    "topic": "Extractivism and Socioeconomic Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14032",
+    "topic": "History and International Relations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14504",
+    "topic": "Diverse Academic Research Analysis",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12679",
+    "topic": "Focus Groups and Qualitative Methods",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12807",
+    "topic": "Consumer Behavior and Market Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14476",
+    "topic": "Mental Health and Well-being",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 142,
+    "yok_tr": "Psikiyatri",
+    "yok_en": "Psychiatry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13998",
+    "topic": "History, Medicine, and Leadership",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 142,
+    "yok_tr": "Psikiyatri",
+    "yok_en": "Psychiatry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13582",
+    "topic": "Stalking, Cyberstalking, and Harassment",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": true,
+    "not": "taciz/hukuk"
+  },
+  {
+    "topic_id": "T14133",
+    "topic": "Border Security and International Relations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13762",
+    "topic": "Education and Labor Relations",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13617",
+    "topic": "Gender, Violence, Rights in Latin America",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13550",
+    "topic": "Diverse Applied Research Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T12320",
+    "topic": "Feminist Epistemology and Gender Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Women's Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13995",
+    "topic": "Globalization and political ideologies",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13503",
+    "topic": "Gender, Health, and Social Inequality",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13724",
+    "topic": "Humanities and Social Sciences",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14073",
+    "topic": "Diverse Global Research Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13783",
+    "topic": "Feminism, Gender, and Intersectionality",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Women's Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13598",
+    "topic": "Political Developments and Conflicts",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14023",
+    "topic": "Interdisciplinary Studies and Sociocultural Dynamics",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14284",
+    "topic": "Social Sciences and Humanities",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14111",
+    "topic": "Diverse Research Studies Overview",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13698",
+    "topic": "Education, Politics, and Culture Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitim vurgusu önde"
+  },
+  {
+    "topic_id": "T14383",
+    "topic": "Global Development and Urbanization",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": true,
+    "not": "kentleşme vurgusu"
+  },
+  {
+    "topic_id": "T14443",
+    "topic": "COVID-19, Geopolitics, Technology, Migration",
+    "subfield": "Political Science and International Relations",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14084",
+    "topic": "Methodology and Impact of Social Science Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Sciences, Interdisciplinary' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13969",
+    "topic": "Flooding and Environmental Impact",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Environmental Studies' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14422",
+    "topic": "Sociology, Governance, and Technology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14077",
+    "topic": "Socio-political and Technological Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14202",
+    "topic": "Sustainability, Governance, and Employment Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": true,
+    "not": "yönetişim vurgusu"
+  },
+  {
+    "topic_id": "T13300",
+    "topic": "Contemporary Social and Educational Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitimsel konular"
+  },
+  {
+    "topic_id": "T13631",
+    "topic": "Global History, Politics, and Ideology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T14000",
+    "topic": "Cultural, Social, and Media Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": true,
+    "not": "medya vurgusu"
+  },
+  {
+    "topic_id": "T13610",
+    "topic": "Society, Economy, and Ethics Research",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13017",
+    "topic": "Zygmunt Bauman's Sociology",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13982",
+    "topic": "Social Movements and Cultural Identity",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T13311",
+    "topic": "Sociology and Cultural Identity Studies",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "topic_id": "T13835",
+    "topic": "Educational, Social, and Political Issues",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": true,
+    "not": "eğitimsel konular önde"
+  },
+  {
+    "topic_id": "T13994",
+    "topic": "The Impact of Diversity and Innovation on Society",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "WoS kategorisi 'Social Issues' üzerinden taban atama"
+  },
+  {
+    "topic_id": "T14253",
+    "topic": "Latin American social science",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "çok genel başlık"
+  },
+  {
+    "topic_id": "T14352",
+    "topic": "Globalization and Economic Impact",
+    "subfield": "Sociology and Political Science",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  }
+]

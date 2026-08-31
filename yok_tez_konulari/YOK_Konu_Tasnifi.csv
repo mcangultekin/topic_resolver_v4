@@ -1,0 +1,195 @@
+kod,tr,en
+1,Adli Tıp,Forensic Medicine
+2,Ağaç İşleri,Wood Products
+3,Aile Hekimliği,Family Medicine
+4,Aile Planlaması,Family Planning
+5,Aktüerya Bilimleri,Actuarial Sciences
+6,Allerji ve İmmünoloji,Allergy and Immunology
+7,Alman Dili ve Edebiyatı,German Linguistics and Literature
+8,Amerikan Kültürü ve Edebiyatı,American Culture and Literature
+9,Anatomi,Anatomy
+10,Anestezi ve Reanimasyon,Anesthesiology and Reanimation
+11,Antropoloji,Anthropology
+12,Arkeoloji,Archeology
+13,Arkeometri,Archaeometry
+14,Arşiv,Archive
+15,Astronomi ve Uzay Bilimleri,Astronomy and Space Sciences
+16,Bale ve Dans,Ballet and Dance
+17,Balıkçılık Teknolojisi,Fisheries Technology
+18,Bankacılık,Banking
+19,Batı Dilleri ve Edebiyatı,Western Linguistics and Literature
+20,Besin Hijyeni ve Teknolojisi,Food Hygiene and Technology
+21,Beslenme ve Diyetetik,Nutrition and Dietetics
+22,Bibliyografya,Bibliography
+23,Bilgi ve Belge Yönetimi,Information and Records Management
+24,Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol,Computer Engineering and Computer Science and Control
+25,Bilim ve Teknoloji,Science and Technology
+26,Biyofizik,Biophysics
+27,Biyografi,Biography
+28,Biyoistatistik,Biostatistics
+29,Biyokimya,Biochemistry
+30,Biyoloji,Biology
+31,Biyomühendislik,Bioengineering
+32,Biyoteknoloji,Biotechnology
+33,Botanik,Botany
+34,Coğrafya,Geography
+35,Çalışma Ekonomisi ve Endüstri İlişkileri,Labour Economics and Industrial Relations
+36,Çevre Mühendisliği,Environmental Engineering
+37,Çocuk Cerrahisi,Pediatric Surgery
+38,Çocuk Sağlığı ve Hastalıkları,Child Health and Diseases
+39,Demografi,Demography
+40,Deniz Bilimleri,Marine Science
+41,Deniz ve Sualtı Hekimliği,Marine and Underwater Medicine
+42,Denizcilik,Marine
+43,Deontoloji ve Tıp Tarihi,Medical History and Ethics
+44,Deprem Mühendisliği,Earthquake Engineering
+45,Deri Mühendisliği,Leather Engineering
+46,Deri ve Kürk Teknolojisi,Leather and Fur Technology
+47,Dermatoloji,Dermatology
+48,Dilbilim,Linguistics
+49,Din,Religion
+50,Diş Hekimliği,Dentistry
+51,Doğu Dilleri ve Edebiyatı,Eastern Linguistics and Literature
+52,Dokümantasyon ve Enformasyon,Documentation and Information
+53,Eczacılık ve Farmakoloji,Pharmacy and Pharmacology
+54,Eğitim ve Öğretim,Education and Training
+55,Ekonometri,Econometrics
+56,Ekonomi,Economics
+57,El Sanatları,Crafts
+58,Elektrik ve Elektronik Mühendisliği,Electrical and Electronics Engineering
+59,Endokrinoloji ve Metabolizma Hastalıkları,Endocrinology and Metabolic Diseases
+60,Endüstri Ürünleri Tasarımı,Industrial Design
+61,Endüstri ve Endüstri Mühendisliği,Industrial and Industrial Engineering
+62,Enerji,Energy
+63,Eski Çağ Dilleri ve Kültürleri,Ancient Linguistics and Cultures
+64,Ev Ekonomisi,Home Economics
+65,Felsefe,Philosophy
+66,Fizik ve Fizik Mühendisliği,Physics and Physics Engineering
+67,Fiziksel Tıp ve Rehabilitasyon,Physical Medicine and Rehabilitation
+68,Fizyoloji,Physiology
+69,Fizyopatoloji,Physiopathology
+70,Fizyoterapi ve Rehabilitasyon,Physiotherapy and Rehabilitation
+71,Fransız Dili ve Edebiyatı,French Linguistics and Literature
+72,Gastroenteroloji,Gastroenterology
+73,Gazetecilik,Journalism
+74,Gemi Mühendisliği,Marine Engineering
+75,Genel Cerrahi,General Surgery
+76,Genetik,Genetics
+77,Geriatri,Geriatrics
+78,Gıda Mühendisliği,Food Engineering
+79,Giyim Endüstrisi,Clothing Industry
+80,Göğüs Hastalıkları,Chest Diseases
+81,Göğüs Kalp ve Damar Cerrahisi,Thoracic and Cardiovascular Surgery
+82,Göz Hastalıkları,Eye Diseases
+83,Güzel Sanatlar,Fine Arts
+84,Halk Bilimi (Folklor),Folklore
+85,Halk Sağlığı,Public Health
+86,Halkla İlişkiler,Public Relations
+87,Hastaneler,Hospitals
+88,Hava ve Uzay Hekimliği,Air and Space Medicine
+89,Havacılık ve Uzay Mühendisliği,Aeronautical Engineering
+90,Hematoloji,Hematology
+91,Hemşirelik,Nursing
+92,Histoloji ve Embriyoloji,Histology and Embryology
+93,Hukuk,Law
+94,İç Mimari ve Dekorasyon,Interior Design and Decoration
+95,İletişim Bilimleri,Communication Sciences
+96,İlk ve Acil Yardım,Emergency and First Aid
+97,İngiliz Dili ve Edebiyatı,English Language and Literature
+98,İnşaat Mühendisliği,Civil Engineering
+99,İstatistik,Statistics
+100,İşletme,Business Administration
+101,Jeodezi ve Fotogrametri,Geodesy and Photogrammetry
+102,Jeofizik Mühendisliği,Geophysics Engineering
+103,Jeoloji Mühendisliği,Geological Engineering
+104,Kadın Hastalıkları ve Doğum,Obstetrics and Gynecology
+105,Kamu Yönetimi,Public Administration
+106,Kardiyoloji,Cardiology
+107,Karşılaştırmalı Edebiyat,Comparative Literature
+108,Kazalar,Accidents
+109,Kimya,Chemistry
+110,Kimya Mühendisliği,Chemical Engineering
+111,Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji,Infectious Diseases and Clinical Microbiology
+112,Kulak Burun ve Boğaz,Otorhinolaryngology (Ear-Nose-Throat)
+113,Maden Mühendisliği ve Madencilik,Mining Engineering and Mining
+114,Makine Mühendisliği,Mechanical Engineering
+115,Maliye,Finance
+116,Matbaacılık,Typography
+117,Matematik,Mathematics
+118,Mekatronik Mühendisliği,Mechatronics Engineering
+119,Metalurji Mühendisliği,Metallurgical Engineering
+120,Meteoroloji,Meteorology
+121,Mikrobiyoloji,Microbiology
+122,Mimarlık,Architecture
+123,Moleküler Tıp,Molecular Medicine
+124,Morfoloji,Morphology
+125,Mühendislik Bilimleri,Engineering Sciences
+126,Mütercim-Tercümanlık,Translation and Interpretation
+127,Müzecilik,Museology
+128,Müzik,Music
+129,Nefroloji,Nephrology
+130,Nöroloji,Neurology
+131,Nöroşirürji,Neurosurgery
+132,Nükleer Mühendislik,Nuclear Engineering
+133,Onkoloji,Oncology
+134,Ormancılık ve Orman Mühendisliği,Forestry and Forest Engineering
+135,Ortopedi ve Travmatoloji,Orthopedics and Traumatology
+136,Parazitoloji,Parasitology
+137,Patoloji,Pathology
+138,Petrol ve Doğal Gaz Mühendisliği,Petroleum and Natural Gas Engineering
+139,Peyzaj Mimarlığı,Landscape Architecture
+140,Plastik ve Rekonstrüktif Cerrahi,Plastic and Reconstructive Surgery
+141,Polimer Bilim ve Teknolojisi,Polymer Science and Technology
+142,Psikiyatri,Psychiatry
+143,Psikoloji,Psychology
+144,Radyo-Televizyon,Radio and Television
+145,Radyoloji ve Nükleer Tıp,Radiology and Nuclear Medicine
+146,Reklamcılık,Advertising
+147,Romatoloji,Rheumatology
+148,Sağlık Eğitimi,Health Education
+149,Sağlık Kurumları Yönetimi,Health Care Management
+150,Sahne ve Görüntü Sanatları,Performing and Visual Arts
+151,Sanat Tarihi,Art History
+152,Savunma ve Savunma Teknolojileri,Defense and Defense Technologies
+153,Seramik Mühendisliği,Ceramic Engineering
+154,Sigortacılık,Insurance
+155,Sivil Havacılık,Civil Aviation
+156,Siyasal Bilimler,Political Science
+157,Sosyal Hizmet,Social Work
+158,Sosyoloji,Sociology
+159,Spor,Sports
+160,Su Ürünleri,Aquatic Products
+161,Şehircilik ve Bölge Planlama,Urban and Regional Planning
+162,Tarih,History
+163,Teknik Eğitim,Technical Education
+164,Tekstil ve Tekstil Mühendisliği,Textile and Textile Engineering
+165,Tıbbi Biyoloji,Medical Biology
+166,Tıbbi Ekoloji ve Klimatoloji,Medical Ecology and Climatology
+167,Trafik,Traffic
+168,Turizm,Tourism
+169,Türk Dili ve Edebiyatı,Turkish Language and Literature
+170,Türk İnkılap Tarihi,History of Turkish Revolution
+171,Uçak Mühendisliği,Aeronautical Engineering
+172,Ulaşım,Transportation
+173,Uluslararası İlişkiler,International Relations
+174,Uyuşturucu Alışkanlığı ve Alkolizm,Drug Addiction and Alcoholism
+175,Üroloji,Urology
+176,Veteriner Hekimliği,Veterinary Medicine
+177,Ziraat,Agriculture
+178,Zooloji,Zoology
+179,İç Hastalıkları,Internal diseases
+181,Ergoterapi,Occupational Therapy
+182,Sağlık Yönetimi,Healthcare Management
+183,Radyasyon Onkolojisi,Radiation Oncology
+184,Ebelik,Midwifery
+189,Gastronomi ve Mutfak Sanatları,Gastronomy and Culinary Arts
+190,Otomotiv Mühendisliği,Automotive Engineering
+191,Farmasötik Toksikoloji,Pharmaceutical Toxicology
+192,Acil Tıp,Emergency Medicine
+193,Askeri Sağlık Hizmetleri,Military Health Services
+201,Göğüs Cerrahisi,Thoracic Surgery
+202,Yönetim Bilişim Sistemleri,Management Information Systems
+206,Uluslararası Ticaret,International Trade
+207,Dil ve Konuşma Terapisi,Language and Speech Therapy
+208,Odyoloji,Audiology
+209,Kafkas Dilleri ve Edebiyatı,Caucasian Linguistics and Literature

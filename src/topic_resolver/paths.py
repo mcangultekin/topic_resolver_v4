@@ -26,3 +26,7 @@ WOS_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "wos_bridge_duzeltmeleri.json"
 SCOPUS_CATEGORIES_CSV = ROOT / "scopus_subjects" / "Scopus_ASJC_Subject_List.csv"
 SCOPUS_BRIDGE_LEVEL2 = DATA_RAW / "scopus_bridge_level2.json"
 SCOPUS_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "scopus_bridge_duzeltmeleri.json"
+
+YOK_CATEGORIES_CSV = ROOT / "yok_tez_konulari" / "YOK_Konu_Tasnifi.csv"
+YOK_BRIDGE_LEVEL2 = DATA_RAW / "yok_bridge_level2.json"
+YOK_BRIDGE_DUZELTMELERI = DATA_PROCESSED / "yok_bridge_duzeltmeleri.json"

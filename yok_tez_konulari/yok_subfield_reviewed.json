@@ -1,0 +1,2207 @@
+[
+  {
+    "subfield": "Accounting",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Acoustics and Ultrasonics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Akustiğe özel kategori yok, genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Aerospace Engineering",
+    "field": "Engineering",
+    "yok_kod": 89,
+    "yok_tr": "Havacılık ve Uzay Mühendisliği",
+    "yok_en": "Aeronautical Engineering",
+    "belirsiz": true,
+    "not": "YÖK'te aynı İngilizce ada (Aeronautical Engineering) sahip iki kod var: 89 ve 171"
+  },
+  {
+    "subfield": "Aging",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 77,
+    "yok_tr": "Geriatri",
+    "yok_en": "Geriatrics",
+    "belirsiz": true,
+    "not": "Temel yaşlanma biyolojisine özel kategori yok, klinik geriatri en yakını"
+  },
+  {
+    "subfield": "Agronomy and Crop Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 177,
+    "yok_tr": "Ziraat",
+    "yok_en": "Agriculture",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Algebra and Number Theory",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Analytical Chemistry",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Anatomy",
+    "field": "Medicine",
+    "yok_kod": 9,
+    "yok_tr": "Anatomi",
+    "yok_en": "Anatomy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Anesthesiology and Pain Medicine",
+    "field": "Medicine",
+    "yok_kod": 10,
+    "yok_tr": "Anestezi ve Reanimasyon",
+    "yok_en": "Anesthesiology and Reanimation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Animal Science and Zoology",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 178,
+    "yok_tr": "Zooloji",
+    "yok_en": "Zoology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Anthropology",
+    "field": "Social Sciences",
+    "yok_kod": 11,
+    "yok_tr": "Antropoloji",
+    "yok_en": "Anthropology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Applied Mathematics",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Applied Microbiology and Biotechnology",
+    "field": "Immunology and Microbiology",
+    "yok_kod": 121,
+    "yok_tr": "Mikrobiyoloji",
+    "yok_en": "Microbiology",
+    "belirsiz": true,
+    "not": "Biyoteknoloji (32) de makul alternatif"
+  },
+  {
+    "subfield": "Applied Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Aquatic Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 40,
+    "yok_tr": "Deniz Bilimleri",
+    "yok_en": "Marine Science",
+    "belirsiz": true,
+    "not": "Su Ürünleri (160) veya Balıkçılık Teknolojisi (17) de makul alternatif"
+  },
+  {
+    "subfield": "Archeology",
+    "field": "Arts and Humanities",
+    "yok_kod": 12,
+    "yok_tr": "Arkeoloji",
+    "yok_en": "Archeology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Architecture",
+    "field": "Engineering",
+    "yok_kod": 122,
+    "yok_tr": "Mimarlık",
+    "yok_en": "Architecture",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Artificial Intelligence",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Astronomy and Astrophysics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 15,
+    "yok_tr": "Astronomi ve Uzay Bilimleri",
+    "yok_en": "Astronomy and Space Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Atmospheric Science",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 120,
+    "yok_tr": "Meteoroloji",
+    "yok_en": "Meteorology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Atomic and Molecular Physics, and Optics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Atomik/moleküler fiziğe özel kategori yok, genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Automotive Engineering",
+    "field": "Engineering",
+    "yok_kod": 190,
+    "yok_tr": "Otomotiv Mühendisliği",
+    "yok_en": "Automotive Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Behavioral Neuroscience",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": true,
+    "not": "Davranışsal nörobilime özel kategori yok, Nöroloji en yakını"
+  },
+  {
+    "subfield": "Biochemistry",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 29,
+    "yok_tr": "Biyokimya",
+    "yok_en": "Biochemistry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Bioengineering",
+    "field": "Chemical Engineering",
+    "yok_kod": 31,
+    "yok_tr": "Biyomühendislik",
+    "yok_en": "Bioengineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biological Psychiatry",
+    "field": "Neuroscience",
+    "yok_kod": 142,
+    "yok_tr": "Psikiyatri",
+    "yok_en": "Psychiatry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biomaterials",
+    "field": "Materials Science",
+    "yok_kod": 31,
+    "yok_tr": "Biyomühendislik",
+    "yok_en": "Bioengineering",
+    "belirsiz": true,
+    "not": "Biyomühendislik (31) veya Polimer Bilim ve Teknolojisi (141) arasında tercih"
+  },
+  {
+    "subfield": "Biomedical Engineering",
+    "field": "Engineering",
+    "yok_kod": 31,
+    "yok_tr": "Biyomühendislik",
+    "yok_en": "Bioengineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biophysics",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 26,
+    "yok_tr": "Biyofizik",
+    "yok_en": "Biophysics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Biotechnology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 32,
+    "yok_tr": "Biyoteknoloji",
+    "yok_en": "Biotechnology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Building and Construction",
+    "field": "Engineering",
+    "yok_kod": 98,
+    "yok_tr": "İnşaat Mühendisliği",
+    "yok_en": "Civil Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Business and International Management",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cancer Research",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 133,
+    "yok_tr": "Onkoloji",
+    "yok_en": "Oncology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cardiology and Cardiovascular Medicine",
+    "field": "Medicine",
+    "yok_kod": 106,
+    "yok_tr": "Kardiyoloji",
+    "yok_en": "Cardiology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Catalysis",
+    "field": "Chemical Engineering",
+    "yok_kod": 110,
+    "yok_tr": "Kimya Mühendisliği",
+    "yok_en": "Chemical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cell Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 30,
+    "yok_tr": "Biyoloji",
+    "yok_en": "Biology",
+    "belirsiz": true,
+    "not": "Tıbbi Biyoloji (165) de makul alternatif"
+  },
+  {
+    "subfield": "Cellular and Molecular Neuroscience",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": true,
+    "not": "Temel/hücresel nörobilime özel kategori yok, Nöroloji en yakını"
+  },
+  {
+    "subfield": "Ceramics and Composites",
+    "field": "Materials Science",
+    "yok_kod": 153,
+    "yok_tr": "Seramik Mühendisliği",
+    "yok_en": "Ceramic Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Chemical Health and Safety",
+    "field": "Chemical Engineering",
+    "yok_kod": 110,
+    "yok_tr": "Kimya Mühendisliği",
+    "yok_en": "Chemical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Civil and Structural Engineering",
+    "field": "Engineering",
+    "yok_kod": 98,
+    "yok_tr": "İnşaat Mühendisliği",
+    "yok_en": "Civil Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Classics",
+    "field": "Arts and Humanities",
+    "yok_kod": 63,
+    "yok_tr": "Eski Çağ Dilleri ve Kültürleri",
+    "yok_en": "Ancient Linguistics and Cultures",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Clinical Biochemistry",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 29,
+    "yok_tr": "Biyokimya",
+    "yok_en": "Biochemistry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Clinical Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Cognitive Neuroscience",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": true,
+    "not": "Bilişsel nörobilime özel kategori yok, Nöroloji en yakını"
+  },
+  {
+    "subfield": "Communication",
+    "field": "Social Sciences",
+    "yok_kod": 95,
+    "yok_tr": "İletişim Bilimleri",
+    "yok_en": "Communication Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Complementary and Manual Therapy",
+    "field": "Health Professions",
+    "yok_kod": 70,
+    "yok_tr": "Fizyoterapi ve Rehabilitasyon",
+    "yok_en": "Physiotherapy and Rehabilitation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Complementary and alternative medicine",
+    "field": "Medicine",
+    "yok_kod": 67,
+    "yok_tr": "Fiziksel Tıp ve Rehabilitasyon",
+    "yok_en": "Physical Medicine and Rehabilitation",
+    "belirsiz": true,
+    "not": "Tamamlayıcı/alternatif tıbba özel kategori yok, Fiziksel Tıp ve Rehabilitasyon en yakını"
+  },
+  {
+    "subfield": "Computational Mathematics",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computational Mechanics",
+    "field": "Engineering",
+    "yok_kod": 114,
+    "yok_tr": "Makine Mühendisliği",
+    "yok_en": "Mechanical Engineering",
+    "belirsiz": true,
+    "not": "İnşaat Mühendisliği (98) de makul alternatif"
+  },
+  {
+    "subfield": "Computational Theory and Mathematics",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Graphics and Computer-Aided Design",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Networks and Communications",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Science Applications",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Computer Vision and Pattern Recognition",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Condensed Matter Physics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Conservation",
+    "field": "Arts and Humanities",
+    "yok_kod": 127,
+    "yok_tr": "Müzecilik",
+    "yok_en": "Museology",
+    "belirsiz": true,
+    "not": "Sanat Tarihi (151) veya Mimarlık (122, restorasyon) de makul alternatif"
+  },
+  {
+    "subfield": "Control and Systems Engineering",
+    "field": "Engineering",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Critical Care and Intensive Care Medicine",
+    "field": "Medicine",
+    "yok_kod": 10,
+    "yok_tr": "Anestezi ve Reanimasyon",
+    "yok_en": "Anesthesiology and Reanimation",
+    "belirsiz": true,
+    "not": "Türkiye'de yoğun bakım Anestezi ve Reanimasyon uzmanlık alanına giriyor"
+  },
+  {
+    "subfield": "Cultural Studies",
+    "field": "Social Sciences",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Demography",
+    "field": "Social Sciences",
+    "yok_kod": 39,
+    "yok_tr": "Demografi",
+    "yok_en": "Demography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Dermatology",
+    "field": "Medicine",
+    "yok_kod": 47,
+    "yok_tr": "Dermatoloji",
+    "yok_en": "Dermatology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Development",
+    "field": "Social Sciences",
+    "yok_kod": 173,
+    "yok_tr": "Uluslararası İlişkiler",
+    "yok_en": "International Relations",
+    "belirsiz": true,
+    "not": "Kalkınma çalışmalarına özel kategori yok, Uluslararası İlişkiler en yakını; Ekonomi (56) de alternatif"
+  },
+  {
+    "subfield": "Developmental Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 92,
+    "yok_tr": "Histoloji ve Embriyoloji",
+    "yok_en": "Histology and Embryology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Developmental Neuroscience",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": true,
+    "not": "Gelişimsel nörobilime özel kategori yok, Nöroloji en yakını"
+  },
+  {
+    "subfield": "Developmental and Educational Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": true,
+    "not": "Eğitim ve Öğretim (54) de makul alternatif"
+  },
+  {
+    "subfield": "Discrete Mathematics and Combinatorics",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Drug Discovery",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "yok_kod": 53,
+    "yok_tr": "Eczacılık ve Farmakoloji",
+    "yok_en": "Pharmacy and Pharmacology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Earth-Surface Processes",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 103,
+    "yok_tr": "Jeoloji Mühendisliği",
+    "yok_en": "Geological Engineering",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Ecological Modeling",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Ecology",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Ecology, Evolution, Behavior and Systematics",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 30,
+    "yok_tr": "Biyoloji",
+    "yok_en": "Biology",
+    "belirsiz": true,
+    "not": "Evrim/ekolojiye özel kategori yok, genel Biyoloji varsayıldı"
+  },
+  {
+    "subfield": "Economics and Econometrics",
+    "field": "Economics, Econometrics and Finance",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Education",
+    "field": "Social Sciences",
+    "yok_kod": 54,
+    "yok_tr": "Eğitim ve Öğretim",
+    "yok_en": "Education and Training",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Electrical and Electronic Engineering",
+    "field": "Engineering",
+    "yok_kod": 58,
+    "yok_tr": "Elektrik ve Elektronik Mühendisliği",
+    "yok_en": "Electrical and Electronics Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Electrochemistry",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": true,
+    "not": "Elektrik Mühendisliği (58) de makul alternatif"
+  },
+  {
+    "subfield": "Electronic, Optical and Magnetic Materials",
+    "field": "Materials Science",
+    "yok_kod": 119,
+    "yok_tr": "Metalurji Mühendisliği",
+    "yok_en": "Metallurgical Engineering",
+    "belirsiz": true,
+    "not": "Malzeme türüne özel kategori yok, Metalurji Mühendisliği varsayıldı"
+  },
+  {
+    "subfield": "Emergency Medical Services",
+    "field": "Health Professions",
+    "yok_kod": 96,
+    "yok_tr": "İlk ve Acil Yardım",
+    "yok_en": "Emergency and First Aid",
+    "belirsiz": true,
+    "not": "Acil Tıp (192) tıbbi uzmanlık, bu daha çok ilk yardım/EMS"
+  },
+  {
+    "subfield": "Emergency Medicine",
+    "field": "Medicine",
+    "yok_kod": 192,
+    "yok_tr": "Acil Tıp",
+    "yok_en": "Emergency Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Endocrine and Autonomic Systems",
+    "field": "Neuroscience",
+    "yok_kod": 59,
+    "yok_tr": "Endokrinoloji ve Metabolizma Hastalıkları",
+    "yok_en": "Endocrinology and Metabolic Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Endocrinology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 59,
+    "yok_tr": "Endokrinoloji ve Metabolizma Hastalıkları",
+    "yok_en": "Endocrinology and Metabolic Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Endocrinology, Diabetes and Metabolism",
+    "field": "Medicine",
+    "yok_kod": 59,
+    "yok_tr": "Endokrinoloji ve Metabolizma Hastalıkları",
+    "yok_en": "Endocrinology and Metabolic Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Energy Engineering and Power Technology",
+    "field": "Energy",
+    "yok_kod": 62,
+    "yok_tr": "Enerji",
+    "yok_en": "Energy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Environmental Chemistry",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Environmental Engineering",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Epidemiology",
+    "field": "Medicine",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": true,
+    "not": "Halk Sağlığı genel varsayım; Enfeksiyon Hastalıkları (111) de alternatif"
+  },
+  {
+    "subfield": "Equine",
+    "field": "Veterinary",
+    "yok_kod": 176,
+    "yok_tr": "Veteriner Hekimliği",
+    "yok_en": "Veterinary Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Experimental and Cognitive Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Family Practice",
+    "field": "Medicine",
+    "yok_kod": 3,
+    "yok_tr": "Aile Hekimliği",
+    "yok_en": "Family Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Filtration and Separation",
+    "field": "Chemical Engineering",
+    "yok_kod": 110,
+    "yok_tr": "Kimya Mühendisliği",
+    "yok_en": "Chemical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Finance",
+    "field": "Economics, Econometrics and Finance",
+    "yok_kod": 115,
+    "yok_tr": "Maliye",
+    "yok_en": "Finance",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Fluid Flow and Transfer Processes",
+    "field": "Chemical Engineering",
+    "yok_kod": 110,
+    "yok_tr": "Kimya Mühendisliği",
+    "yok_en": "Chemical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Food Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 78,
+    "yok_tr": "Gıda Mühendisliği",
+    "yok_en": "Food Engineering",
+    "belirsiz": true,
+    "not": "Besin Hijyeni ve Teknolojisi (20) de makul alternatif"
+  },
+  {
+    "subfield": "Forestry",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 134,
+    "yok_tr": "Ormancılık ve Orman Mühendisliği",
+    "yok_en": "Forestry and Forest Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Fuel Technology",
+    "field": "Energy",
+    "yok_kod": 138,
+    "yok_tr": "Petrol ve Doğal Gaz Mühendisliği",
+    "yok_en": "Petroleum and Natural Gas Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Gastroenterology",
+    "field": "Medicine",
+    "yok_kod": 72,
+    "yok_tr": "Gastroenteroloji",
+    "yok_en": "Gastroenterology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Gender Studies",
+    "field": "Social Sciences",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "YÖK listesinde kadın/toplumsal cinsiyet çalışmalarına özel kategori yok"
+  },
+  {
+    "subfield": "General Agricultural and Biological Sciences",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 30,
+    "yok_tr": "Biyoloji",
+    "yok_en": "Biology",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, Biyoloji varsayıldı"
+  },
+  {
+    "subfield": "General Arts and Humanities",
+    "field": "Arts and Humanities",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, güçlü tek karşılık yok"
+  },
+  {
+    "subfield": "General Decision Sciences",
+    "field": "Decision Sciences",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": true,
+    "not": "Karar bilimlerine özel kategori yok, İstatistik en yakını"
+  },
+  {
+    "subfield": "General Dentistry",
+    "field": "Dentistry",
+    "yok_kod": 50,
+    "yok_tr": "Diş Hekimliği",
+    "yok_en": "Dentistry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Economics, Econometrics and Finance",
+    "field": "Economics, Econometrics and Finance",
+    "yok_kod": 56,
+    "yok_tr": "Ekonomi",
+    "yok_en": "Economics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Energy",
+    "field": "Energy",
+    "yok_kod": 62,
+    "yok_tr": "Enerji",
+    "yok_en": "Energy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Engineering",
+    "field": "Engineering",
+    "yok_kod": 125,
+    "yok_tr": "Mühendislik Bilimleri",
+    "yok_en": "Engineering Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Health Professions",
+    "field": "Health Professions",
+    "yok_kod": 148,
+    "yok_tr": "Sağlık Eğitimi",
+    "yok_en": "Health Education",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, Sağlık Eğitimi varsayıldı"
+  },
+  {
+    "subfield": "General Materials Science",
+    "field": "Materials Science",
+    "yok_kod": 119,
+    "yok_tr": "Metalurji Mühendisliği",
+    "yok_en": "Metallurgical Engineering",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, Metalurji Mühendisliği varsayıldı"
+  },
+  {
+    "subfield": "General Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "General Social Sciences",
+    "field": "Social Sciences",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, Sosyoloji varsayıldı; Siyasal Bilimler de alternatif"
+  },
+  {
+    "subfield": "Genetics",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 76,
+    "yok_tr": "Genetik",
+    "yok_en": "Genetics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geochemistry and Petrology",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 103,
+    "yok_tr": "Jeoloji Mühendisliği",
+    "yok_en": "Geological Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geography, Planning and Development",
+    "field": "Social Sciences",
+    "yok_kod": 34,
+    "yok_tr": "Coğrafya",
+    "yok_en": "Geography",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geology",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 103,
+    "yok_tr": "Jeoloji Mühendisliği",
+    "yok_en": "Geological Engineering",
+    "belirsiz": true,
+    "not": "Salt jeolojiye özel kategori yok, Jeoloji Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Geometry and Topology",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geophysics",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 102,
+    "yok_tr": "Jeofizik Mühendisliği",
+    "yok_en": "Geophysics Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Geriatrics and Gerontology",
+    "field": "Medicine",
+    "yok_kod": 77,
+    "yok_tr": "Geriatri",
+    "yok_en": "Geriatrics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Global and Planetary Change",
+    "field": "Environmental Science",
+    "yok_kod": 120,
+    "yok_tr": "Meteoroloji",
+    "yok_en": "Meteorology",
+    "belirsiz": true,
+    "not": "İklim değişikliğine özel kategori yok, Meteoroloji en yakını"
+  },
+  {
+    "subfield": "Hardware and Architecture",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Health",
+    "field": "Social Sciences",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": true,
+    "not": "Sosyal bilim bağlamındaki genel sağlık konuları, Halk Sağlığı varsayıldı"
+  },
+  {
+    "subfield": "Health Informatics",
+    "field": "Medicine",
+    "yok_kod": 182,
+    "yok_tr": "Sağlık Yönetimi",
+    "yok_en": "Healthcare Management",
+    "belirsiz": true,
+    "not": "Sağlık bilişimine özel kategori yok, Sağlık Yönetimi en yakını"
+  },
+  {
+    "subfield": "Health Information Management",
+    "field": "Health Professions",
+    "yok_kod": 149,
+    "yok_tr": "Sağlık Kurumları Yönetimi",
+    "yok_en": "Health Care Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Health, Toxicology and Mutagenesis",
+    "field": "Environmental Science",
+    "yok_kod": 191,
+    "yok_tr": "Farmasötik Toksikoloji",
+    "yok_en": "Pharmaceutical Toxicology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Hematology",
+    "field": "Medicine",
+    "yok_kod": 90,
+    "yok_tr": "Hematoloji",
+    "yok_en": "Hematology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Hepatology",
+    "field": "Medicine",
+    "yok_kod": 72,
+    "yok_tr": "Gastroenteroloji",
+    "yok_en": "Gastroenterology",
+    "belirsiz": true,
+    "not": "Hepatolojiye özel kategori yok, Gastroenteroloji en yakını"
+  },
+  {
+    "subfield": "History",
+    "field": "Arts and Humanities",
+    "yok_kod": 162,
+    "yok_tr": "Tarih",
+    "yok_en": "History",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "History and Philosophy of Science",
+    "field": "Arts and Humanities",
+    "yok_kod": 25,
+    "yok_tr": "Bilim ve Teknoloji",
+    "yok_en": "Science and Technology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Horticulture",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 177,
+    "yok_tr": "Ziraat",
+    "yok_en": "Agriculture",
+    "belirsiz": true,
+    "not": "Bahçe bitkilerine özel kategori yok, genel Ziraat varsayıldı"
+  },
+  {
+    "subfield": "Human Factors and Ergonomics",
+    "field": "Social Sciences",
+    "yok_kod": 61,
+    "yok_tr": "Endüstri ve Endüstri Mühendisliği",
+    "yok_en": "Industrial and Industrial Engineering",
+    "belirsiz": true,
+    "not": "Ergonomiye özel kategori yok, Endüstri Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Human-Computer Interaction",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Immunology",
+    "field": "Immunology and Microbiology",
+    "yok_kod": 6,
+    "yok_tr": "Allerji ve İmmünoloji",
+    "yok_en": "Allergy and Immunology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Immunology and Allergy",
+    "field": "Medicine",
+    "yok_kod": 6,
+    "yok_tr": "Allerji ve İmmünoloji",
+    "yok_en": "Allergy and Immunology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Industrial and Manufacturing Engineering",
+    "field": "Engineering",
+    "yok_kod": 61,
+    "yok_tr": "Endüstri ve Endüstri Mühendisliği",
+    "yok_en": "Industrial and Industrial Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Industrial relations",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Infectious Diseases",
+    "field": "Medicine",
+    "yok_kod": 111,
+    "yok_tr": "Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji",
+    "yok_en": "Infectious Diseases and Clinical Microbiology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Information Systems",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": true,
+    "not": "Yönetim Bilişim Sistemleri (202) de makul alternatif"
+  },
+  {
+    "subfield": "Information Systems and Management",
+    "field": "Decision Sciences",
+    "yok_kod": 202,
+    "yok_tr": "Yönetim Bilişim Sistemleri",
+    "yok_en": "Management Information Systems",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Inorganic Chemistry",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Insect Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 178,
+    "yok_tr": "Zooloji",
+    "yok_en": "Zoology",
+    "belirsiz": true,
+    "not": "Entomolojiye özel kategori yok, genel Zooloji varsayıldı"
+  },
+  {
+    "subfield": "Instrumentation",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Enstrümantasyona özel kategori yok, genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Internal Medicine",
+    "field": "Medicine",
+    "yok_kod": 179,
+    "yok_tr": "İç Hastalıkları",
+    "yok_en": "Internal diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Issues, ethics and legal aspects",
+    "field": "Nursing",
+    "yok_kod": 43,
+    "yok_tr": "Deontoloji ve Tıp Tarihi",
+    "yok_en": "Medical History and Ethics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Language and Linguistics",
+    "field": "Arts and Humanities",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": true,
+    "not": "Belirli dil/edebiyat kategorileri var ama genel dilbilim için Dilbilim varsayıldı"
+  },
+  {
+    "subfield": "Law",
+    "field": "Social Sciences",
+    "yok_kod": 93,
+    "yok_tr": "Hukuk",
+    "yok_en": "Law",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Leadership and Management",
+    "field": "Nursing",
+    "yok_kod": 149,
+    "yok_tr": "Sağlık Kurumları Yönetimi",
+    "yok_en": "Health Care Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Library and Information Sciences",
+    "field": "Social Sciences",
+    "yok_kod": 23,
+    "yok_tr": "Bilgi ve Belge Yönetimi",
+    "yok_en": "Information and Records Management",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Life-span and Life-course Studies",
+    "field": "Social Sciences",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "Belirsiz/genel başlık, Sosyoloji varsayıldı"
+  },
+  {
+    "subfield": "Linguistics and Language",
+    "field": "Social Sciences",
+    "yok_kod": 48,
+    "yok_tr": "Dilbilim",
+    "yok_en": "Linguistics",
+    "belirsiz": true,
+    "not": "Belirli dil/edebiyat kategorileri var ama genel dilbilim için Dilbilim varsayıldı"
+  },
+  {
+    "subfield": "Literature and Literary Theory",
+    "field": "Arts and Humanities",
+    "yok_kod": 107,
+    "yok_tr": "Karşılaştırmalı Edebiyat",
+    "yok_en": "Comparative Literature",
+    "belirsiz": true,
+    "not": "Belirli dil edebiyatları ayrı kategorilerken genel edebiyat kuramı için Karşılaştırmalı Edebiyat varsayıldı"
+  },
+  {
+    "subfield": "Management Information Systems",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 202,
+    "yok_tr": "Yönetim Bilişim Sistemleri",
+    "yok_en": "Management Information Systems",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Management Science and Operations Research",
+    "field": "Decision Sciences",
+    "yok_kod": 61,
+    "yok_tr": "Endüstri ve Endüstri Mühendisliği",
+    "yok_en": "Industrial and Industrial Engineering",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Management of Technology and Innovation",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": true,
+    "not": "Teknoloji yönetimine özel kategori yok, İşletme en yakını"
+  },
+  {
+    "subfield": "Management, Monitoring, Policy and Law",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": true,
+    "not": "Geniş politika/hukuk boyutu Çevre Mühendisliği'nde tam karşılanmıyor"
+  },
+  {
+    "subfield": "Marketing",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": true,
+    "not": "Pazarlamaya özel kategori yok, İşletme en yakını; Reklamcılık (146) kısmen ilgili"
+  },
+  {
+    "subfield": "Materials Chemistry",
+    "field": "Materials Science",
+    "yok_kod": 119,
+    "yok_tr": "Metalurji Mühendisliği",
+    "yok_en": "Metallurgical Engineering",
+    "belirsiz": true,
+    "not": "Malzeme kimyasına özel kategori yok, Metalurji Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Mathematical Physics",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Mechanical Engineering",
+    "field": "Engineering",
+    "yok_kod": 114,
+    "yok_tr": "Makine Mühendisliği",
+    "yok_en": "Mechanical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Mechanics of Materials",
+    "field": "Engineering",
+    "yok_kod": 114,
+    "yok_tr": "Makine Mühendisliği",
+    "yok_en": "Mechanical Engineering",
+    "belirsiz": true,
+    "not": "Malzeme mekaniğine özel kategori yok, Makine Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Media Technology",
+    "field": "Engineering",
+    "yok_kod": 58,
+    "yok_tr": "Elektrik ve Elektronik Mühendisliği",
+    "yok_en": "Electrical and Electronics Engineering",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Medical Laboratory Technology",
+    "field": "Health Professions",
+    "yok_kod": 165,
+    "yok_tr": "Tıbbi Biyoloji",
+    "yok_en": "Medical Biology",
+    "belirsiz": true,
+    "not": "Tıbbi laboratuvar teknolojisine özel kategori yok, Tıbbi Biyoloji en yakını"
+  },
+  {
+    "subfield": "Medical Terminology",
+    "field": "Health Professions",
+    "yok_kod": 148,
+    "yok_tr": "Sağlık Eğitimi",
+    "yok_en": "Health Education",
+    "belirsiz": true,
+    "not": "Zayıf/dolaylı eşleşme, Sağlık Eğitimi varsayıldı"
+  },
+  {
+    "subfield": "Metals and Alloys",
+    "field": "Materials Science",
+    "yok_kod": 119,
+    "yok_tr": "Metalurji Mühendisliği",
+    "yok_en": "Metallurgical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Microbiology",
+    "field": "Immunology and Microbiology",
+    "yok_kod": 121,
+    "yok_tr": "Mikrobiyoloji",
+    "yok_en": "Microbiology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Modeling and Simulation",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": true,
+    "not": "Genel modelleme/simülasyona özel kategori yok, Matematik en yakını"
+  },
+  {
+    "subfield": "Molecular Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 29,
+    "yok_tr": "Biyokimya",
+    "yok_en": "Biochemistry",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Molecular Medicine",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 123,
+    "yok_tr": "Moleküler Tıp",
+    "yok_en": "Molecular Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Museology",
+    "field": "Arts and Humanities",
+    "yok_kod": 127,
+    "yok_tr": "Müzecilik",
+    "yok_en": "Museology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Music",
+    "field": "Arts and Humanities",
+    "yok_kod": 128,
+    "yok_tr": "Müzik",
+    "yok_en": "Music",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nature and Landscape Conservation",
+    "field": "Environmental Science",
+    "yok_kod": 139,
+    "yok_tr": "Peyzaj Mimarlığı",
+    "yok_en": "Landscape Architecture",
+    "belirsiz": true,
+    "not": "Peyzaj Mimarlığı en yakını; Ormancılık (134) de alternatif"
+  },
+  {
+    "subfield": "Nephrology",
+    "field": "Medicine",
+    "yok_kod": 129,
+    "yok_tr": "Nefroloji",
+    "yok_en": "Nephrology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Neurology",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Neuropsychology and Physiological Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": true,
+    "not": "Nöropsikolojiye özel kategori yok, Psikoloji varsayıldı"
+  },
+  {
+    "subfield": "Nuclear Energy and Engineering",
+    "field": "Energy",
+    "yok_kod": 132,
+    "yok_tr": "Nükleer Mühendislik",
+    "yok_en": "Nuclear Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nuclear and High Energy Physics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Nükleer/parçacık fiziğine özel kategori yok (Nükleer Mühendislik uygulamalı alan), genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Numerical Analysis",
+    "field": "Mathematics",
+    "yok_kod": 117,
+    "yok_tr": "Matematik",
+    "yok_en": "Mathematics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Nutrition and Dietetics",
+    "field": "Nursing",
+    "yok_kod": 21,
+    "yok_tr": "Beslenme ve Diyetetik",
+    "yok_en": "Nutrition and Dietetics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Obstetrics and Gynecology",
+    "field": "Medicine",
+    "yok_kod": 104,
+    "yok_tr": "Kadın Hastalıkları ve Doğum",
+    "yok_en": "Obstetrics and Gynecology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Occupational Therapy",
+    "field": "Health Professions",
+    "yok_kod": 181,
+    "yok_tr": "Ergoterapi",
+    "yok_en": "Occupational Therapy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ocean Engineering",
+    "field": "Engineering",
+    "yok_kod": 74,
+    "yok_tr": "Gemi Mühendisliği",
+    "yok_en": "Marine Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oceanography",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 40,
+    "yok_tr": "Deniz Bilimleri",
+    "yok_en": "Marine Science",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oncology",
+    "field": "Medicine",
+    "yok_kod": 133,
+    "yok_tr": "Onkoloji",
+    "yok_en": "Oncology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Ophthalmology",
+    "field": "Medicine",
+    "yok_kod": 82,
+    "yok_tr": "Göz Hastalıkları",
+    "yok_en": "Eye Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Oral Surgery",
+    "field": "Dentistry",
+    "yok_kod": 50,
+    "yok_tr": "Diş Hekimliği",
+    "yok_en": "Dentistry",
+    "belirsiz": true,
+    "not": "Ağız cerrahisine özel kategori yok, genel Diş Hekimliği varsayıldı"
+  },
+  {
+    "subfield": "Organic Chemistry",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": true,
+    "not": "Organik kimyaya özel kategori yok, genel Kimya varsayıldı"
+  },
+  {
+    "subfield": "Organizational Behavior and Human Resource Management",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 35,
+    "yok_tr": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+    "yok_en": "Labour Economics and Industrial Relations",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Orthodontics",
+    "field": "Dentistry",
+    "yok_kod": 50,
+    "yok_tr": "Diş Hekimliği",
+    "yok_en": "Dentistry",
+    "belirsiz": true,
+    "not": "Ortodontiye özel kategori yok, genel Diş Hekimliği varsayıldı"
+  },
+  {
+    "subfield": "Orthopedics and Sports Medicine",
+    "field": "Medicine",
+    "yok_kod": 135,
+    "yok_tr": "Ortopedi ve Travmatoloji",
+    "yok_en": "Orthopedics and Traumatology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Otorhinolaryngology",
+    "field": "Medicine",
+    "yok_kod": 112,
+    "yok_tr": "Kulak Burun ve Boğaz",
+    "yok_en": "Otorhinolaryngology (Ear-Nose-Throat)",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Paleontology",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 103,
+    "yok_tr": "Jeoloji Mühendisliği",
+    "yok_en": "Geological Engineering",
+    "belirsiz": true,
+    "not": "Paleontolojiye özel kategori yok, Jeoloji Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Parasitology",
+    "field": "Immunology and Microbiology",
+    "yok_kod": 136,
+    "yok_tr": "Parazitoloji",
+    "yok_en": "Parasitology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pathology and Forensic Medicine",
+    "field": "Medicine",
+    "yok_kod": 137,
+    "yok_tr": "Patoloji",
+    "yok_en": "Pathology",
+    "belirsiz": true,
+    "not": "Adli Tıp (1) de makul alternatif"
+  },
+  {
+    "subfield": "Pediatrics, Perinatology and Child Health",
+    "field": "Medicine",
+    "yok_kod": 38,
+    "yok_tr": "Çocuk Sağlığı ve Hastalıkları",
+    "yok_en": "Child Health and Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Periodontics",
+    "field": "Dentistry",
+    "yok_kod": 50,
+    "yok_tr": "Diş Hekimliği",
+    "yok_en": "Dentistry",
+    "belirsiz": true,
+    "not": "Periodontolojiye özel kategori yok, genel Diş Hekimliği varsayıldı"
+  },
+  {
+    "subfield": "Pharmaceutical Science",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "yok_kod": 53,
+    "yok_tr": "Eczacılık ve Farmakoloji",
+    "yok_en": "Pharmacy and Pharmacology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pharmacology",
+    "field": "Medicine",
+    "yok_kod": 53,
+    "yok_tr": "Eczacılık ve Farmakoloji",
+    "yok_en": "Pharmacy and Pharmacology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pharmacy",
+    "field": "Health Professions",
+    "yok_kod": 53,
+    "yok_tr": "Eczacılık ve Farmakoloji",
+    "yok_en": "Pharmacy and Pharmacology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Philosophy",
+    "field": "Arts and Humanities",
+    "yok_kod": 65,
+    "yok_tr": "Felsefe",
+    "yok_en": "Philosophy",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+    "field": "Health Professions",
+    "yok_kod": 70,
+    "yok_tr": "Fizyoterapi ve Rehabilitasyon",
+    "yok_en": "Physiotherapy and Rehabilitation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Physical and Theoretical Chemistry",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": true,
+    "not": "Fizikokimyaya özel kategori yok, genel Kimya varsayıldı"
+  },
+  {
+    "subfield": "Physiology",
+    "field": "Medicine",
+    "yok_kod": 68,
+    "yok_tr": "Fizyoloji",
+    "yok_en": "Physiology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Plant Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 33,
+    "yok_tr": "Botanik",
+    "yok_en": "Botany",
+    "belirsiz": true,
+    "not": "Ormancılık (134) de makul alternatif"
+  },
+  {
+    "subfield": "Political Science and International Relations",
+    "field": "Social Sciences",
+    "yok_kod": 156,
+    "yok_tr": "Siyasal Bilimler",
+    "yok_en": "Political Science",
+    "belirsiz": true,
+    "not": "Uluslararası İlişkiler (173) de güçlü alternatif; topic seviyesinde bölünmesi gerekebilir"
+  },
+  {
+    "subfield": "Pollution",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Polymers and Plastics",
+    "field": "Materials Science",
+    "yok_kod": 141,
+    "yok_tr": "Polimer Bilim ve Teknolojisi",
+    "yok_en": "Polymer Science and Technology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Process Chemistry and Technology",
+    "field": "Chemical Engineering",
+    "yok_kod": 110,
+    "yok_tr": "Kimya Mühendisliği",
+    "yok_en": "Chemical Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Psychiatry and Mental health",
+    "field": "Medicine",
+    "yok_kod": 142,
+    "yok_tr": "Psikiyatri",
+    "yok_en": "Psychiatry",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Public Administration",
+    "field": "Social Sciences",
+    "yok_kod": 105,
+    "yok_tr": "Kamu Yönetimi",
+    "yok_en": "Public Administration",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Public Health, Environmental and Occupational Health",
+    "field": "Medicine",
+    "yok_kod": 85,
+    "yok_tr": "Halk Sağlığı",
+    "yok_en": "Public Health",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Pulmonary and Respiratory Medicine",
+    "field": "Medicine",
+    "yok_kod": 80,
+    "yok_tr": "Göğüs Hastalıkları",
+    "yok_en": "Chest Diseases",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Radiation",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Radyasyon fiziğine özel kategori yok, genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Radiological and Ultrasound Technology",
+    "field": "Health Professions",
+    "yok_kod": 145,
+    "yok_tr": "Radyoloji ve Nükleer Tıp",
+    "yok_en": "Radiology and Nuclear Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Radiology, Nuclear Medicine and Imaging",
+    "field": "Medicine",
+    "yok_kod": 145,
+    "yok_tr": "Radyoloji ve Nükleer Tıp",
+    "yok_en": "Radiology and Nuclear Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Rehabilitation",
+    "field": "Medicine",
+    "yok_kod": 67,
+    "yok_tr": "Fiziksel Tıp ve Rehabilitasyon",
+    "yok_en": "Physical Medicine and Rehabilitation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Religious studies",
+    "field": "Arts and Humanities",
+    "yok_kod": 49,
+    "yok_tr": "Din",
+    "yok_en": "Religion",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Renewable Energy, Sustainability and the Environment",
+    "field": "Energy",
+    "yok_kod": 62,
+    "yok_tr": "Enerji",
+    "yok_en": "Energy",
+    "belirsiz": true,
+    "not": "Yenilenebilir enerjiye özel kategori yok, genel Enerji varsayıldı"
+  },
+  {
+    "subfield": "Reproductive Medicine",
+    "field": "Medicine",
+    "yok_kod": 104,
+    "yok_tr": "Kadın Hastalıkları ve Doğum",
+    "yok_en": "Obstetrics and Gynecology",
+    "belirsiz": true,
+    "not": "Aile Planlaması (4) de makul alternatif"
+  },
+  {
+    "subfield": "Research and Theory",
+    "field": "Nursing",
+    "yok_kod": 91,
+    "yok_tr": "Hemşirelik",
+    "yok_en": "Nursing",
+    "belirsiz": true,
+    "not": "Genel/şemsiye subfield, alan Hemşirelik varsayıldı"
+  },
+  {
+    "subfield": "Rheumatology",
+    "field": "Medicine",
+    "yok_kod": 147,
+    "yok_tr": "Romatoloji",
+    "yok_en": "Rheumatology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Safety Research",
+    "field": "Social Sciences",
+    "yok_kod": 108,
+    "yok_tr": "Kazalar",
+    "yok_en": "Accidents",
+    "belirsiz": true,
+    "not": "Zayıf eşleşme, Kazalar en yakını"
+  },
+  {
+    "subfield": "Safety, Risk, Reliability and Quality",
+    "field": "Engineering",
+    "yok_kod": 125,
+    "yok_tr": "Mühendislik Bilimleri",
+    "yok_en": "Engineering Sciences",
+    "belirsiz": true,
+    "not": "Güvenlik mühendisliğine özel kategori yok, Mühendislik Bilimleri en yakını"
+  },
+  {
+    "subfield": "Sensory Systems",
+    "field": "Neuroscience",
+    "yok_kod": 130,
+    "yok_tr": "Nöroloji",
+    "yok_en": "Neurology",
+    "belirsiz": true,
+    "not": "Duyu sistemlerine özel kategori yok, Nöroloji en yakını"
+  },
+  {
+    "subfield": "Signal Processing",
+    "field": "Computer Science",
+    "yok_kod": 58,
+    "yok_tr": "Elektrik ve Elektronik Mühendisliği",
+    "yok_en": "Electrical and Electronics Engineering",
+    "belirsiz": true,
+    "not": "Sinyal işlemeye özel kategori yok, Elektrik ve Elektronik Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Small Animals",
+    "field": "Veterinary",
+    "yok_kod": 176,
+    "yok_tr": "Veteriner Hekimliği",
+    "yok_en": "Veterinary Medicine",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Social Psychology",
+    "field": "Psychology",
+    "yok_kod": 143,
+    "yok_tr": "Psikoloji",
+    "yok_en": "Psychology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Sociology and Political Science",
+    "field": "Social Sciences",
+    "yok_kod": 158,
+    "yok_tr": "Sosyoloji",
+    "yok_en": "Sociology",
+    "belirsiz": true,
+    "not": "Siyasal Bilimler (156) de güçlü alternatif; topic seviyesinde bölünmesi gerekebilir (WoS'takine benzer)"
+  },
+  {
+    "subfield": "Software",
+    "field": "Computer Science",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Soil Science",
+    "field": "Agricultural and Biological Sciences",
+    "yok_kod": 177,
+    "yok_tr": "Ziraat",
+    "yok_en": "Agriculture",
+    "belirsiz": true,
+    "not": "Toprak bilimine özel kategori yok, genel Ziraat varsayıldı"
+  },
+  {
+    "subfield": "Space and Planetary Science",
+    "field": "Earth and Planetary Sciences",
+    "yok_kod": 15,
+    "yok_tr": "Astronomi ve Uzay Bilimleri",
+    "yok_en": "Astronomy and Space Sciences",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Spectroscopy",
+    "field": "Chemistry",
+    "yok_kod": 109,
+    "yok_tr": "Kimya",
+    "yok_en": "Chemistry",
+    "belirsiz": true,
+    "not": "Spektroskopiye özel kategori yok, genel Kimya varsayıldı"
+  },
+  {
+    "subfield": "Speech and Hearing",
+    "field": "Health Professions",
+    "yok_kod": 207,
+    "yok_tr": "Dil ve Konuşma Terapisi",
+    "yok_en": "Language and Speech Therapy",
+    "belirsiz": true,
+    "not": "Odyoloji (208) işitmeye özel alternatif"
+  },
+  {
+    "subfield": "Statistical and Nonlinear Physics",
+    "field": "Physics and Astronomy",
+    "yok_kod": 66,
+    "yok_tr": "Fizik ve Fizik Mühendisliği",
+    "yok_en": "Physics and Physics Engineering",
+    "belirsiz": true,
+    "not": "Bu alt dala özel kategori yok, genel fizik varsayıldı"
+  },
+  {
+    "subfield": "Statistics and Probability",
+    "field": "Mathematics",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Statistics, Probability and Uncertainty",
+    "field": "Decision Sciences",
+    "yok_kod": 99,
+    "yok_tr": "İstatistik",
+    "yok_en": "Statistics",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Strategy and Management",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 100,
+    "yok_tr": "İşletme",
+    "yok_en": "Business Administration",
+    "belirsiz": true,
+    "not": "Stratejik yönetime özel kategori yok, İşletme en yakını"
+  },
+  {
+    "subfield": "Structural Biology",
+    "field": "Biochemistry, Genetics and Molecular Biology",
+    "yok_kod": 26,
+    "yok_tr": "Biyofizik",
+    "yok_en": "Biophysics",
+    "belirsiz": true,
+    "not": "Yapısal biyolojiye özel kategori yok, Biyofizik en yakını"
+  },
+  {
+    "subfield": "Surfaces, Coatings and Films",
+    "field": "Materials Science",
+    "yok_kod": 119,
+    "yok_tr": "Metalurji Mühendisliği",
+    "yok_en": "Metallurgical Engineering",
+    "belirsiz": true,
+    "not": "Kaplama/yüzey bilimine özel kategori yok, Metalurji Mühendisliği en yakını"
+  },
+  {
+    "subfield": "Surgery",
+    "field": "Medicine",
+    "yok_kod": 75,
+    "yok_tr": "Genel Cerrahi",
+    "yok_en": "General Surgery",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Theoretical Computer Science",
+    "field": "Mathematics",
+    "yok_kod": 24,
+    "yok_tr": "Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol",
+    "yok_en": "Computer Engineering and Computer Science and Control",
+    "belirsiz": true,
+    "not": "Alan Matematik ama içerik bilgisayar bilimi, Bilgisayar Mühendisliği varsayıldı"
+  },
+  {
+    "subfield": "Tourism, Leisure and Hospitality Management",
+    "field": "Business, Management and Accounting",
+    "yok_kod": 168,
+    "yok_tr": "Turizm",
+    "yok_en": "Tourism",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Toxicology",
+    "field": "Pharmacology, Toxicology and Pharmaceutics",
+    "yok_kod": 191,
+    "yok_tr": "Farmasötik Toksikoloji",
+    "yok_en": "Pharmaceutical Toxicology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Transplantation",
+    "field": "Medicine",
+    "yok_kod": 75,
+    "yok_tr": "Genel Cerrahi",
+    "yok_en": "General Surgery",
+    "belirsiz": true,
+    "not": "Nakil cerrahisine özel kategori yok, Genel Cerrahi en yakını"
+  },
+  {
+    "subfield": "Transportation",
+    "field": "Social Sciences",
+    "yok_kod": 172,
+    "yok_tr": "Ulaşım",
+    "yok_en": "Transportation",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Urban Studies",
+    "field": "Social Sciences",
+    "yok_kod": 161,
+    "yok_tr": "Şehircilik ve Bölge Planlama",
+    "yok_en": "Urban and Regional Planning",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Urology",
+    "field": "Medicine",
+    "yok_kod": 175,
+    "yok_tr": "Üroloji",
+    "yok_en": "Urology",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Virology",
+    "field": "Immunology and Microbiology",
+    "yok_kod": 121,
+    "yok_tr": "Mikrobiyoloji",
+    "yok_en": "Microbiology",
+    "belirsiz": false,
+    "not": "elle düzeltildi (kullanıcı onayı)"
+  },
+  {
+    "subfield": "Visual Arts and Performing Arts",
+    "field": "Arts and Humanities",
+    "yok_kod": 150,
+    "yok_tr": "Sahne ve Görüntü Sanatları",
+    "yok_en": "Performing and Visual Arts",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Waste Management and Disposal",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": false,
+    "not": ""
+  },
+  {
+    "subfield": "Water Science and Technology",
+    "field": "Environmental Science",
+    "yok_kod": 36,
+    "yok_tr": "Çevre Mühendisliği",
+    "yok_en": "Environmental Engineering",
+    "belirsiz": true,
+    "not": "Su bilimine özel kategori yok, Çevre Mühendisliği en yakını"
+  }
+]
