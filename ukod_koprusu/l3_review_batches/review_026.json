@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13008",
+    "selected_l3_id": 3045,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Bamya genetik çeşitliliği ve ıslahı bitki ıslahıdır."
+  },
+  {
+    "topic_id": "T11229",
+    "selected_l3_id": 3045,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Genotip-çevre etkileşimi ve çeşit iyileştirme bitki ıslahıdır."
+  },
+  {
+    "topic_id": "T10719",
+    "selected_l3_id": 1681,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Üç boyutlu şekil modelleme akışkan adaylarıyla örtüşmüyor."
+  },
+  {
+    "topic_id": "T11338",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Nanolitografi elektrik mühendisliği adaylarında özgül karşılık bulmuyor."
+  },
+  {
+    "topic_id": "T11023",
+    "selected_l3_id": 1695,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Dış iskelet ve protez robotları rehabilitasyon mühendisliğidir."
+  },
+  {
+    "topic_id": "T13277",
+    "selected_l3_id": 651,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_026",
+    "reason": "Dijital din pratikleri iletişim teknolojileri ve dijital medya konusudur."
+  },
+  {
+    "topic_id": "T11992",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "CMOS görüntü sensörleri aday elektrik yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T10801",
+    "selected_l3_id": 2049,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "l3_review_026",
+    "reason": "SAR interferometrisi ve radar sistemleri havacılık elektroniğidir."
+  },
+  {
+    "topic_id": "T11393",
+    "selected_l3_id": 1688,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_026",
+    "reason": "Taşınabilir biyosensör ve point-of-care cihazları biyomedikal tanıdır."
+  },
+  {
+    "topic_id": "T12976",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Manyetik alanın bitki ve su etkileri tıbbi fizyoloji adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T11443",
+    "selected_l3_id": 1510,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Kontrol grafikleri ve süreç kapasitesi istatistiksel kalite kontroldür."
+  },
+  {
+    "topic_id": "T11763",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_026",
+    "reason": "İntraserebral kanama ve hematomlar merkezi sinir sistemi konusudur."
+  },
+  {
+    "topic_id": "T13217",
+    "selected_l3_id": 1460,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "İnorganik pigment sentezi ve karakterizasyonu katı hal kimyasıdır."
+  },
+  {
+    "topic_id": "T12949",
+    "selected_l3_id": 1340,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Bölünme, kast ve tarihsel kimlik tartışmaları tarihsel antropolojidir."
+  },
+  {
+    "topic_id": "T11818",
+    "selected_l3_id": 206,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Nikotinik reseptörler ve kolinerjik sinyalleşme hücre nörokimyasıdır."
+  },
+  {
+    "topic_id": "T11202",
+    "selected_l3_id": 1954,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Pompa kavitasyonu malzeme adaylarında özgül karşılık bulmuyor."
+  },
+  {
+    "topic_id": "T11439",
+    "selected_l3_id": 26,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Otomatik video özetleme, kare çıkarımı ve olay algılama video işlemedir."
+  },
+  {
+    "topic_id": "T11690",
+    "selected_l3_id": 1749,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Şarj edilebilir çinko-iyon piller elektrik enerjisi depolamadır."
+  },
+  {
+    "topic_id": "T12848",
+    "selected_l3_id": 2164,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Rorschach ve terapötik değerlendirme psikolojik metodoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T11915",
+    "selected_l3_id": 1472,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Pickering emülsiyonlarında arayüzde parçacık davranışı malzeme yapı ve dinamikleridir."
+  },
+  {
+    "topic_id": "T13531",
+    "selected_l3_id": 1012,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Kuantum ince filmler ve süperiletkenlik aday AOM yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T12350",
+    "selected_l3_id": 1744,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Türbülanslı parçacık akışları deniz mühendisliği adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T11933",
+    "selected_l3_id": 1665,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Madencilikte toplumsal sorumluluk ve çatışma yapı adaylarına özgül değildir."
+  },
+  {
+    "topic_id": "T13074",
+    "selected_l3_id": 2627,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Bankacılık birliği ve makro ihtiyati düzenleme finansal piyasalar ve kurumlardır."
+  },
+  {
+    "topic_id": "T11883",
+    "selected_l3_id": 466,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Öngörücü beyin, aktif çıkarım ve sinir dinamikleri hesaplamalı sinirbilimdir."
+  },
+  {
+    "topic_id": "T11480",
+    "selected_l3_id": 207,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Connexinler ve gap junctionlar hücresel etkileşimlerdir."
+  },
+  {
+    "topic_id": "T13362",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Sümüksü mantarlarla ağ optimizasyonu biyomedikal adaylara özgül değil."
+  },
+  {
+    "topic_id": "T14275",
+    "selected_l3_id": 1050,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Ehrlich'in farmakoloji ve antibiyotik tarihi tıp fiziği adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T13808",
+    "selected_l3_id": 1817,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Yapısal başarısızlık ve adli mühendislik kırılma mekaniğiyle örtüşür."
+  },
+  {
+    "topic_id": "T11918",
+    "selected_l3_id": 2046,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Tahmin yöntemleri ve zaman serileri üretim mühendisliği adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T12950",
+    "selected_l3_id": 756,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Sınıf ortamı, öğretmen-öğrenci ilişkisi ve başarı eğitimin psikolojik temelleridir."
+  },
+  {
+    "topic_id": "T13278",
+    "selected_l3_id": 922,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Yeşil ekonomi, kaynak verimliliği ve sürdürülebilir kalkınma doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T13924",
+    "selected_l3_id": 1802,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "IoT uygulamaları ve kablosuz sensör ağları veri iletişimidir."
+  },
+  {
+    "topic_id": "T12109",
+    "selected_l3_id": 829,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_026",
+    "reason": "Irk, eşitsizlik ve kırsal gruplara eğitim kapsayıcı eğitimdir."
+  },
+  {
+    "topic_id": "T12304",
+    "selected_l3_id": 1670,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Işınımla ısı transferinin Monte Carlo ve sayısal modellemesi hesaplamalı akış yöntemidir."
+  },
+  {
+    "topic_id": "T11426",
+    "selected_l3_id": 3021,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Genetiği değiştirilmiş ekinlerin risk ve kabulü GM tarla bitkileridir."
+  },
+  {
+    "topic_id": "T11887",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Kuazikristallerin kararlılık ve atomik yapısı malzemelerin fiziksel özellikleridir."
+  },
+  {
+    "topic_id": "T14497",
+    "selected_l3_id": 1089,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Hukuk eğitimi, insan hakları ve reform tartışmaları hukuk reformudur."
+  },
+  {
+    "topic_id": "T11819",
+    "selected_l3_id": 2201,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Dijital veriyle salgın izleme ve erken saptama hastalık denetimidir."
+  },
+  {
+    "topic_id": "T13228",
+    "selected_l3_id": 1235,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Singapur'da devlet müdahalesi ve toplumsal değişim sosyoekonomik gelişmedir."
+  },
+  {
+    "topic_id": "T10827",
+    "selected_l3_id": 2273,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Ortak karar alma ve hekim-hasta iletişimi sağlık danışmanlığı kapsamındadır."
+  },
+  {
+    "topic_id": "T13325",
+    "selected_l3_id": 1440,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_026",
+    "reason": "Gıda boyalarının HPLC ile tayini separasyon bilimidir."
+  },
+  {
+    "topic_id": "T12475",
+    "selected_l3_id": 2923,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Strigolakton sinyali ve parazitik bitkiler aday bitki koruma yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T12441",
+    "selected_l3_id": 205,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Hem biyosentezi ve porfiri mekanizmaları hücre metabolizmasıdır."
+  },
+  {
+    "topic_id": "T11557",
+    "selected_l3_id": 1926,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Yağlayıcılarda sürtünme ve aşınma triboloji konusudur."
+  },
+  {
+    "topic_id": "T12366",
+    "selected_l3_id": 942,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Levinas ve Derrida'da sorumluluk ve konukseverlik etik kapsamındadır."
+  },
+  {
+    "topic_id": "T11408",
+    "selected_l3_id": 1770,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Holografik ve stereoskopik gösterimler fotonik ve elektro-optik cihazlardır."
+  },
+  {
+    "topic_id": "T13547",
+    "selected_l3_id": 922,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Sanayi, yatırım, girişimcilik ve sürdürülebilirlik sürdürülebilir kalkınma ekonomisidir."
+  },
+  {
+    "topic_id": "T10573",
+    "selected_l3_id": 1750,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "l3_review_026",
+    "reason": "Harmonikler, reaktif güç ve dağıtım kalitesi elektrik şebeke ve sistemleridir."
+  },
+  {
+    "topic_id": "T13375",
+    "selected_l3_id": 2855,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Havza, kalite, ötrofikasyon ve arazi kullanımı etkileşimi ekohidrolojidir."
+  },
+  {
+    "topic_id": "T11268",
+    "selected_l3_id": 179,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Fotoreseptörler aracılı gelişim ve UV yanıtları bitki fizyolojisidir."
+  },
+  {
+    "topic_id": "T12955",
+    "selected_l3_id": 402,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Aterosklerozdaki T ve B hücre yanıtları hücresel immünolojidir."
+  },
+  {
+    "topic_id": "T11722",
+    "selected_l3_id": 2277,
+    "confidence": "high",
+    "embedding_rank": 9,
+    "reviewer": "l3_review_026",
+    "reason": "Hasta deneyimi, kalite raporlaması ve sistem yanıtı sağlık sistemleridir."
+  },
+  {
+    "topic_id": "T11005",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "CMOS'ta radyasyon kaynaklı hata toleransı aday elektrik yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T13667",
+    "selected_l3_id": 632,
+    "confidence": "medium",
+    "embedding_rank": 8,
+    "reviewer": "l3_review_026",
+    "reason": "Fransız entelektüel ve edebi eleştirisi modern ve postmodern edebiyata en yakındır."
+  },
+  {
+    "topic_id": "T11383",
+    "selected_l3_id": 2049,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Radar metasurface ve anten tasarımı havacılık elektroniğidir."
+  },
+  {
+    "topic_id": "T12230",
+    "selected_l3_id": 412,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Gebelikte kardiyomiyopati ve koroner diseksiyon kardiyolojidir."
+  },
+  {
+    "topic_id": "T11705",
+    "selected_l3_id": 2119,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Patolojik kumar, komorbidite ve tedavi klinik psikoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T12776",
+    "selected_l3_id": 1755,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Elektrohidrodinamik jet ve püskürtme elektrik alanları mühendislik elektromanyetiğidir."
+  },
+  {
+    "topic_id": "T11307",
+    "selected_l3_id": 160,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Few-shot öğrenme aday yapay zeka alt başlıklarına özgül değildir."
+  },
+  {
+    "topic_id": "T11101",
+    "selected_l3_id": 749,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Çevrimiçi öğrenme ve dijital eğitim öğretim teknolojileridir."
+  },
+  {
+    "topic_id": "T13721",
+    "selected_l3_id": 1291,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Siyaset biliminin yöntemleri ve disiplin tarihi siyaset bilimi metodolojisidir."
+  },
+  {
+    "topic_id": "T12494",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Wernicke-Korsakoff sendromu nöroloji ve nöromüsküler hastalıklar kapsamındadır."
+  },
+  {
+    "topic_id": "T12603",
+    "selected_l3_id": 1433,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "NMR ile kimyasal ve jeofizik analiz analitik spektrometridir."
+  },
+  {
+    "topic_id": "T11837",
+    "selected_l3_id": 1927,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Demir-çelik indirgeme kinetiği makine mühendisliği adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T11402",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Beyindeki vasküler malformasyonlar merkezi sinir sistemi konusudur."
+  },
+  {
+    "topic_id": "T13605",
+    "selected_l3_id": 1241,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Anne kaynaklı öldürme ve çocuk cinayetlerinde toplumsal cinsiyet boyutu merkezidir."
+  },
+  {
+    "topic_id": "T11545",
+    "selected_l3_id": 1531,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Banach uzayları aday matematiksel fizik yapraklarına özgül değildir."
+  },
+  {
+    "topic_id": "T14079",
+    "selected_l3_id": 1564,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Yükseköğretimde matematik eğitimi uygulamalı matematik adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T11411",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Çay polifenollerinin geniş sağlık etkileri klinik tıp yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T13145",
+    "selected_l3_id": 634,
+    "confidence": "high",
+    "embedding_rank": 12,
+    "reviewer": "l3_review_026",
+    "reason": "Polisiye anlatılar popüler ve tür edebiyatı kapsamındadır."
+  },
+  {
+    "topic_id": "T12969",
+    "selected_l3_id": 1235,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Adalet, yoksulluk ve eşitlik eksenli kalkınma sosyoekonomik gelişmedir."
+  },
+  {
+    "topic_id": "T10864",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Biyoreaktör ölçek büyütme ve karışma biyomedikal adaylara özgül değil."
+  },
+  {
+    "topic_id": "T12690",
+    "selected_l3_id": 1413,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Sınır bölgeleri, entegrasyon ve bölgesel yönetişim bölgesel çalışmalardır."
+  },
+  {
+    "topic_id": "T12677",
+    "selected_l3_id": 1690,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Golf vuruşunun kinematik ve yaralanma analizi biyomekanik mühendisliğidir."
+  },
+  {
+    "topic_id": "T11335",
+    "selected_l3_id": 208,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Prion proteinlerinin yanlış katlanması ve işlenmesi protein trafiğidir."
+  },
+  {
+    "topic_id": "T13065",
+    "selected_l3_id": 1893,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Maden planlama ve stokastik optimizasyon mekatronik adaylarına özgül değildir."
+  },
+  {
+    "topic_id": "T11318",
+    "selected_l3_id": 422,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Fitoöstrojenlerin östrojen reseptörü ve kemik etkileri endokrinolojiye en yakındır."
+  },
+  {
+    "topic_id": "T11553",
+    "selected_l3_id": 421,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Akne ve rosacea patogenezi ile tedavisi dermatolojidir."
+  },
+  {
+    "topic_id": "T12749",
+    "selected_l3_id": 260,
+    "confidence": "medium",
+    "embedding_rank": 10,
+    "reviewer": "l3_review_026",
+    "reason": "Irk, soy ve popülasyon genetiği antropolojik genetikle en yakın örtüşür."
+  },
+  {
+    "topic_id": "T13289",
+    "selected_l3_id": 392,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "İnfantil kolik ve ebeveyn stresi eczacılık adaylarına özgül değildir."
+  },
+  {
+    "topic_id": "T12274",
+    "selected_l3_id": 1448,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Polielektrolit ve çift tabaka etkileşimleri kolloit ve yüzey kimyasıdır."
+  },
+  {
+    "topic_id": "T11638",
+    "selected_l3_id": 412,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Kardiyak tümör ve trombüslerin tanı ve yönetimi kardiyolojidir."
+  },
+  {
+    "topic_id": "T10920",
+    "selected_l3_id": 385,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Mukozal nanoparçacık ve hedefli salım ilaç dağıtım teknolojileridir."
+  },
+  {
+    "topic_id": "T12936",
+    "selected_l3_id": 1424,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Kolombiya silahlı çatışması ve barış süreci uyuşmazlık çözümüdür."
+  },
+  {
+    "topic_id": "T11828",
+    "selected_l3_id": 1050,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Kornea rejenerasyonu ve cerrahi tıp fiziği adaylarına özgül değildir."
+  },
+  {
+    "topic_id": "T11352",
+    "selected_l3_id": 1806,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Yığma yapıların güçlendirilmesi ve deprem analizi betonarme yapılarla en yakındır."
+  },
+  {
+    "topic_id": "T13795",
+    "selected_l3_id": 658,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_026",
+    "reason": "Kültürlerarası yetkinlik ve iş iletişimi kişilerarası/kültürlerarası iletişimdir."
+  },
+  {
+    "topic_id": "T10886",
+    "selected_l3_id": 1933,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Multiferroik ve magnetoelektrik ince filmler elektronik-optik-manyetik malzemelerdir."
+  },
+  {
+    "topic_id": "T11953",
+    "selected_l3_id": 472,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Nöroetik ve insan geliştirme sinirbilim alt yapraklarına özgül değildir."
+  },
+  {
+    "topic_id": "T13084",
+    "selected_l3_id": 828,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Pandemide uzaktan ve ağ temelli eğitim eğitim teknolojisi kapsamındadır."
+  },
+  {
+    "topic_id": "T11150",
+    "selected_l3_id": 208,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "l3_review_026",
+    "reason": "ER stresi, UPR ve şaperon işlevleri protein trafiğiyle örtüşür."
+  },
+  {
+    "topic_id": "T11555",
+    "selected_l3_id": 2285,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Geniş sağlık araştırma yöntemleri aday sağlık hizmeti yapraklarına özgül değil."
+  },
+  {
+    "topic_id": "T13321",
+    "selected_l3_id": 660,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Podcastlerin radyo ile ilişkisi ve yayın pratikleri radyo yayıncılığıdır."
+  },
+  {
+    "topic_id": "T11939",
+    "selected_l3_id": 2738,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Kamu-özel ortaklıklarında risk ve başarı değerlendirmesi proje yönetimidir."
+  },
+  {
+    "topic_id": "T11373",
+    "selected_l3_id": 2090,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Uyku yoksunluğu ve yorgunluğun bilişsel etkileri hafıza ve dikkattir."
+  },
+  {
+    "topic_id": "T11031",
+    "selected_l3_id": 2046,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Ağ oyunları ve stratejik etkileşimler üretim mühendisliği adaylarına özgül değil."
+  },
+  {
+    "topic_id": "T10970",
+    "selected_l3_id": 2144,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_026",
+    "reason": "Sanal ekipler, liderlik ve ekip performansı yönetim psikolojisidir."
+  },
+  {
+    "topic_id": "T12733",
+    "selected_l3_id": 225,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_026",
+    "reason": "Vektörlerin iklimle değişen dağılımı küresel değişim biyolojisine en yakındır."
+  },
+  {
+    "topic_id": "T12205",
+    "selected_l3_id": 1780,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_026",
+    "reason": "Zaman serisi kümeleme ve sınıflama elektronik adaylarına özgül değildir."
+  }
+]

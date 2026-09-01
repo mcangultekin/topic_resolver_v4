@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13025",
+    "selected_l3_id": 2711,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin American History and Culture odağı, adaylar içindeki Ürün ve Marka Yönetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10397",
+    "selected_l3_id": 491,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Nutrition and Health in Aging odağı, adaylar içindeki Fizyopatoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13075",
+    "selected_l3_id": 1153,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Legal Systems and Judicial Processes odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Yasal Sistemler (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T11880",
+    "selected_l3_id": 1625,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Forest ecology and management odağı, adaylar içindeki Peyzaj Yönetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12904",
+    "selected_l3_id": 3014,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Diverse Educational Innovations Studies odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Tarım, Arazi ve Çiftlik Yönetimi (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10205",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Advanced Fiber Optic Sensors odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Elektrik Mühendisliği (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T12564",
+    "selected_l3_id": 1803,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Sensor Technology and Measurement Systems odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından İletişim Mühendisliği (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10202",
+    "selected_l3_id": 431,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Lung Cancer Diagnosis and Treatment odağı, adaylar içindeki Klinik Onkoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10417",
+    "selected_l3_id": 431,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Lung Cancer Treatments and Mutations odağı, adaylar içindeki Klinik Onkoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13360",
+    "selected_l3_id": 1381,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Economic and Social Issues odağı, adaylar içindeki Siyaset Sosyolojisi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13457",
+    "selected_l3_id": 2282,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Dental Education, Practice, Research odağı, adaylar içindeki Tıp Eğitimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11794",
+    "selected_l3_id": 636,
+    "confidence": "medium",
+    "embedding_rank": 9,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Early Modern Spanish Literature odağı, adaylar içindeki Rönesans Edebiyatı kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10033",
+    "selected_l3_id": 1829,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Concrete and Cement Materials Research odağı, adaylar içindeki Yapı Malzemeleri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10785",
+    "selected_l3_id": 928,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Economic Theory and Institutions odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Uygulamalı Ekonomi (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10096",
+    "selected_l3_id": 1463,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Metal-Organic Frameworks: Synthesis and Applications odağı, adaylar içindeki Metal Organik Çerçeveler kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11211",
+    "selected_l3_id": 2901,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme 3D Surveying and Cultural Heritage odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Jeoloji (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T12886",
+    "selected_l3_id": 2523,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Historical and Cultural Studies of Poland odağı, adaylar içindeki Yerel Tarih kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13147",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Ethics and bioethics in healthcare odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Halk Sağlığı (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T11959",
+    "selected_l3_id": 2278,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Employment and Welfare Studies odağı, adaylar içindeki Sağlık ve Toplum Hizmetleri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10421",
+    "selected_l3_id": 1164,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Pleistocene-Era Hominins and Archaeology odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Antropoloji (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10116",
+    "selected_l3_id": 510,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Sperm and Testicular Function odağı, adaylar içindeki Üreme kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14386",
+    "selected_l3_id": 2469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Libraries, Manuscripts, and Books odağı, adaylar içindeki Kültürel Miras Koleksiyonları ve Yorumlamaları kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10263",
+    "selected_l3_id": 2119,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Eating Disorders and Behaviors odağı, adaylar içindeki Klinik Psikoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11846",
+    "selected_l3_id": 2430,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Cultural Heritage Management and Preservation odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Arkeoloji (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T11741",
+    "selected_l3_id": 2030,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Flexible and Reconfigurable Manufacturing Systems odağı, adaylar içindeki Esnek İmalat Sistemleri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10534",
+    "selected_l3_id": 1813,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Structural Health Monitoring Techniques odağı, adaylar içindeki İnşaat Mühendisliğinde Sistem Tanımlama kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10554",
+    "selected_l3_id": 273,
+    "confidence": "medium",
+    "embedding_rank": 13,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Hemoglobinopathies and Related Disorders odağı, adaylar içindeki Moleküler Genetik kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12307",
+    "selected_l3_id": 2430,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Ancient Near East History odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Arkeoloji (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T13751",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Diverse Approaches in Healthcare and Education Studies odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Halk Sağlığı (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T14441",
+    "selected_l3_id": 3097,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Religion, Theology, History, Judaism, Christianity odağı, adaylar içindeki Yahudilik Araştırmaları kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12447",
+    "selected_l3_id": 269,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Spider Taxonomy and Behavior Studies odağı, adaylar içindeki Moleküler Evrim kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11316",
+    "selected_l3_id": 2201,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Mycobacterium research and diagnosis odağı, adaylar içindeki Hastalık Denetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14474",
+    "selected_l3_id": 1880,
+    "confidence": "medium",
+    "embedding_rank": 8,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Industrial Technology and Control Systems odağı, adaylar içindeki Kontrol Mühendisliği kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13177",
+    "selected_l3_id": 2900,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Geological and Geophysical Studies odağı, adaylar içindeki Yapısal Jeoloji ve Tektonik kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11508",
+    "selected_l3_id": 2687,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Corporate Taxation and Avoidance odağı, adaylar içindeki Vergilendirme Muhasebesi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13443",
+    "selected_l3_id": 2883,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Mineralogy and Gemology Studies odağı, adaylar içindeki İnorganik Jeokimya kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12033",
+    "selected_l3_id": 3006,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Agricultural Economics and Policy odağı, adaylar içindeki Çiftlik Yönetimi, Kırsal Yönetim ve Tarımsal İşletme kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13088",
+    "selected_l3_id": 2653,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Legal and Labor Studies odağı, adaylar içindeki Sanayi ve Çalışan İlişkileri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10660",
+    "selected_l3_id": 1468,
+    "confidence": "medium",
+    "embedding_rank": 8,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Conducting polymers and applications odağı, adaylar içindeki Makromoleküler Malzemeler kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14256",
+    "selected_l3_id": 2961,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Agricultural and Food Sciences odağı, adaylar içindeki Orman Biyokütlesi ve Biyoürünleri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11810",
+    "selected_l3_id": 2040,
+    "confidence": "medium",
+    "embedding_rank": 6,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Complex Systems and Decision Making odağı, adaylar içindeki Sistem Mühendisliği kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10081",
+    "selected_l3_id": 2676,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Auditing, Earnings Management, Governance odağı, adaylar içindeki Denetim ve Mali Sorumluluk kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13890",
+    "selected_l3_id": 2827,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Remote Sensing and Land Use odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Atmosfer Bilimleri (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T14515",
+    "selected_l3_id": 1105,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme International Law and Aviation odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Hukuk (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10816",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Cerebrovascular and Carotid Artery Diseases odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Klinik Tıp Bilimleri (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10310",
+    "selected_l3_id": 1467,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Corrosion Behavior and Inhibition odağı, adaylar içindeki İnorganik Malzemeler kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13067",
+    "selected_l3_id": 2887,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Geological Modeling and Analysis odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Jeokimya (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T12927",
+    "selected_l3_id": 2524,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Memory, History, Trauma, Identity odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Tarihsel Çalışmalar (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T12045",
+    "selected_l3_id": 3041,
+    "confidence": "medium",
+    "embedding_rank": 14,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Rice Cultivation and Yield Improvement odağı, adaylar içindeki Tahıllar ve Yemeklik Tane Baklagiller kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14309",
+    "selected_l3_id": 2643,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Employee Performance and Management odağı, adaylar içindeki İnsan Kaynakları Yönetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10682",
+    "selected_l3_id": 155,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Quantum Computing Algorithms and Architecture odağı, adaylar içindeki Modelleme ve Simülasyon kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14399",
+    "selected_l3_id": 231,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Invertebrate Taxonomy and Ecology odağı, adaylar içindeki Moleküler Ekoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10831",
+    "selected_l3_id": 402,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Cell Adhesion Molecules Research odağı, adaylar içindeki Hücresel İmmünoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10124",
+    "selected_l3_id": 445,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Prostate Cancer Diagnosis and Treatment odağı, adaylar içindeki Üroloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10154",
+    "selected_l3_id": 2655,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Customer Service Quality and Loyalty odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından İnsan Kaynakları ve Endüstriyel İlişkiler (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T13986",
+    "selected_l3_id": 2252,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Medical Practices and Rehabilitation odağı, adaylar içindeki Rehabilitasyon kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12473",
+    "selected_l3_id": 1186,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Pacific and Southeast Asian Studies odağı, adaylar içindeki Yerleşme Coğrafyası kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10515",
+    "selected_l3_id": 453,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Cancer-related molecular mechanisms research odağı, adaylar içindeki Kanser Genetiği kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10645",
+    "selected_l3_id": 416,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Cardiac Arrest and Resuscitation odağı, adaylar içindeki Acil Tıp kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13917",
+    "selected_l3_id": 1469,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Metal alaşımlarının yanıcılık sınırları ve yüksek basınç oksijendeki davranışı, Malzemelerin Fiziksel Özellikleri başlığıyla en doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10293",
+    "selected_l3_id": 481,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Thyroid Disorders and Treatments odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Tıbbi Biyokimya ve Metabolomik (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10479",
+    "selected_l3_id": 1662,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Structural Behavior of Reinforced Concrete odağı, adaylar içindeki Yapısal Bütünlük ve Hasar kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13238",
+    "selected_l3_id": 185,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Botanical Studies and Applications odağı, adaylar içindeki Etnobotanik kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10427",
+    "selected_l3_id": 465,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Visual perception and processing mechanisms odağı, adaylar içindeki Duyusal Sistemler kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12168",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Health and Medical Research Impacts odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Halk Sağlığı (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10060",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Smoking Behavior and Cessation odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Tıbbi Fizyoloji (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10241",
+    "selected_l3_id": 468,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Functional Brain Connectivity Studies odağı, adaylar içindeki Merkezi Sinir Sistemi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14362",
+    "selected_l3_id": 2720,
+    "confidence": "medium",
+    "embedding_rank": 11,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Diverse Legal and Medical Studies odağı, adaylar içindeki Endüstriyel Organizasyon kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10031",
+    "selected_l3_id": 402,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin T-cell and B-cell Immunology odağı, adaylar içindeki Hücresel İmmünoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10791",
+    "selected_l3_id": 1880,
+    "confidence": "medium",
+    "embedding_rank": 6,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Advanced Control Systems Optimization odağı, adaylar içindeki Kontrol Mühendisliği kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12308",
+    "selected_l3_id": 2119,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Mental Health and Psychiatry odağı, adaylar içindeki Klinik Psikoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10195",
+    "selected_l3_id": 498,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Antimicrobial Resistance in Staphylococcus odağı, adaylar içindeki Tıbbi Bakteriyoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T14477",
+    "selected_l3_id": 2703,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Management, Economics, and Public Policy odağı, adaylar içindeki Pazarlama Yönetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12446",
+    "selected_l3_id": 913,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Economic Growth and Fiscal Policies odağı, adaylar içindeki Kamu Ekonomisi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10298",
+    "selected_l3_id": 2768,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Urban Transport and Accessibility odağı, adaylar içindeki Akıllı Hareketlilik kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10783",
+    "selected_l3_id": 2004,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Additive Manufacturing and 3D Printing Technologies odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Otomotiv Mühendisliği (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T12310",
+    "selected_l3_id": 3041,
+    "confidence": "medium",
+    "embedding_rank": 8,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Crop Yield and Soil Fertility odağı, adaylar içindeki Tahıllar ve Yemeklik Tane Baklagiller kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12014",
+    "selected_l3_id": 1627,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Fish biology, ecology, and behavior odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Peyzaj Mimarlığı (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T11732",
+    "selected_l3_id": 352,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Assisted Reproductive Technology and Twin Pregnancy odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Çocuk Sağlığı ve Hastalıkları (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T11970",
+    "selected_l3_id": 201,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Molecular Biology Techniques and Applications odağı, adaylar içindeki Analitik Biyokimya kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13888",
+    "selected_l3_id": 1393,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Social Policies and Family odağı, adaylar içindeki Uygulamalı Sosyoloji, Program Değerlendirmesi ve Sosyal Etki Değerlendirmesi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12129",
+    "selected_l3_id": 1783,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Global Energy Security and Policy odağı, adaylar içindeki Enerji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10756",
+    "selected_l3_id": 264,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Estrogen and related hormone effects odağı, adaylar içindeki Gen İfadesi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10512",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Orthopaedic implants and arthroplasty odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Cerrahi (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T13711",
+    "selected_l3_id": 205,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Environmental Science and Technology odağı, adaylar içindeki Hücre Metabolizması kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12040",
+    "selected_l3_id": 2745,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme International Arbitration and Investment Law odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Strateji, Yönetim ve Örgütsel Davranış (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10355",
+    "selected_l3_id": 2114,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Impact of Technology on Adolescents odağı, adaylar içindeki Sosyal Gelişim kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T11323",
+    "selected_l3_id": 1003,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Gamma-ray bursts and supernovae odağı, adaylar içindeki Yüksek Enerji Astrofiziği ve Kozmik Işınlar kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10184",
+    "selected_l3_id": 204,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Plant Molecular Biology Research odağı, adaylar içindeki Hücre Gelişimi, Proliferasyon ve Ölümü kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10005",
+    "selected_l3_id": 1625,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Ecology and Vegetation Dynamics Studies odağı, adaylar içindeki Peyzaj Yönetimi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10603",
+    "selected_l3_id": 1750,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Smart Grid Energy Management odağı, adaylar içindeki Elektrik Enerjisi Taşıma, Şebeke ve Sistemleri kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13500",
+    "selected_l3_id": 1515,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Probability and Statistical Research odağı, adaylar içindeki Olasılık Teorisi kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10043",
+    "selected_l3_id": 2198,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Substance Abuse Treatment and Outcomes odağı, adaylar içindeki Davranışsal Epidemiyoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T13460",
+    "selected_l3_id": 1205,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Historical Studies in Latin America odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Demografi (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10659",
+    "selected_l3_id": 536,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Marine animal studies overview odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Ekolojik Uygulamalar (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10458",
+    "selected_l3_id": 319,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Bladder and Urothelial Cancer Treatments odağı, adaylar içindeki Cerrahi Onkoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T12522",
+    "selected_l3_id": 1564,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Mathematics Education and Pedagogy odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Uygulamalı Matematik (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10086",
+    "selected_l3_id": 491,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Alzheimer's disease research and treatments odağı, adaylar içindeki Fizyopatoloji kapsamıyla doğrudan örtüşmektedir."
+  },
+  {
+    "topic_id": "T10395",
+    "selected_l3_id": 2046,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Küme Construction Project Management and Performance odağında; adaylar içinde bunu doğrudan karşılayan özgül bir L3 bulunmadığından Üretim ve Endüstri Mühendisliği (Diğer) seçildi."
+  },
+  {
+    "topic_id": "T10150",
+    "selected_l3_id": 502,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümenin Antifungal resistance and susceptibility odağı, adaylar içindeki Tıbbi Mikoloji kapsamıyla doğrudan örtüşmektedir."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13073",
+    "selected_l3_id": 1338,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "China's Ethnic Minorities and Relations: konu kapsamı Political Anthropology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10408",
+    "selected_l3_id": 434,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_013",
+    "reason": "Chronic Kidney Disease and Diabetes: konu kapsamı Nefroloji ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13268",
+    "selected_l3_id": 2475,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Photographic and Visual Arts: konu kapsamı Heritage, Archive and Museum Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13101",
+    "selected_l3_id": 1084,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "Legal and Social Justice Studies: konu kapsamı Family Law ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11130",
+    "selected_l3_id": 160,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Coding theory and cryptography: konu kapsamı Artificial Intelligence (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12450",
+    "selected_l3_id": 995,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_013",
+    "reason": "Radio Astronomy Observations and Technology: konu kapsamı Astronomical Instrumentation ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12275",
+    "selected_l3_id": 1193,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_013",
+    "reason": "Gender and Feminist Studies: konu kapsamı Feminist and Queer Theories ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10983",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Aortic aneurysm repair treatments: konu kapsamı Clinical Sciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11386",
+    "selected_l3_id": 295,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Bee Products Chemical Analysis: konu kapsamı Zoology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11310",
+    "selected_l3_id": 274,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Connective tissue disorders research: konu kapsamı Genetics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13316",
+    "selected_l3_id": 2475,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Crafts, Textile, and Design: konu kapsamı Heritage, Archive and Museum Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11337",
+    "selected_l3_id": 468,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_013",
+    "reason": "Tryptophan and brain disorders: konu kapsamı Central Nervous System ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11689",
+    "selected_l3_id": 160,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Adversarial Robustness in Machine Learning: konu kapsamı Artificial Intelligence (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11473",
+    "selected_l3_id": 423,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_013",
+    "reason": "Appendicitis Diagnosis and Management: konu kapsamı Gastroenterology and Hepatology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11577",
+    "selected_l3_id": 2095,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Cognitive Abilities and Testing: konu kapsamı Cognitive and Computational Psychology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10483",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_013",
+    "reason": "Nerve injury and regeneration: konu kapsamı Neurology and Neuromuscular Diseases ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11192",
+    "selected_l3_id": 1744,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Underwater Vehicles and Communication Systems: konu kapsamı Maritime Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11407",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Innovative Microfluidic and Catalytic Techniques Innovation: konu kapsamı Biomedical Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12987",
+    "selected_l3_id": 3098,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Religion and Society in Latin America: konu kapsamı Religious Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11669",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Head and Neck Surgical Oncology: konu kapsamı Surgery (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11293",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Orthopedic Infections and Treatments: konu kapsamı Surgery (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11789",
+    "selected_l3_id": 3062,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Land Rights and Reforms: konu kapsamı Soil Sciences and Plant Nutrition (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11870",
+    "selected_l3_id": 1832,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Structural Analysis and Optimization: konu kapsamı Civil Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11511",
+    "selected_l3_id": 1665,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Dyeing and Modifying Textile Fibers: konu kapsamı Building (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10934",
+    "selected_l3_id": 213,
+    "confidence": "medium",
+    "embedding_rank": 9,
+    "reviewer": "l3_second_013",
+    "reason": "Heat shock proteins research: konu kapsamı Signal Transduction ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12824",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Infections and bacterial resistance: konu kapsamı Medical Physiology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10849",
+    "selected_l3_id": 1544,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "Finite Group Theory Research: konu kapsamı Group Theory and Generalisations ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11984",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Anatomy and Medical Technology: konu kapsamı Biomedical Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12825",
+    "selected_l3_id": 928,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Defense, Military, and Policy Studies: konu kapsamı Applied Economics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12191",
+    "selected_l3_id": 1480,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "Chemical Reaction Mechanisms: konu kapsamı Physical Organic Chemistry ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10587",
+    "selected_l3_id": 2204,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Autophagy in Disease and Therapy: konu kapsamı Epidemiology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11882",
+    "selected_l3_id": 205,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_013",
+    "reason": "Plant biochemistry and biosynthesis: konu kapsamı Cell Metabolism ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12438",
+    "selected_l3_id": 421,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_013",
+    "reason": "Urticaria and Related Conditions: konu kapsamı Dermatology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10315",
+    "selected_l3_id": 1523,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Decision-Making and Behavioral Economics: konu kapsamı Statistics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11886",
+    "selected_l3_id": 3062,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Agricultural risk and resilience: konu kapsamı Soil Sciences and Plant Nutrition (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11950",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Cardiovascular Syncope and Autonomic Disorders: konu kapsamı Surgery (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12164",
+    "selected_l3_id": 833,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Education Practices and Challenges: konu kapsamı Specialist Studies in Education (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10854",
+    "selected_l3_id": 2125,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Bipolar Disorder and Treatment: konu kapsamı Clinical and Health Psychology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11294",
+    "selected_l3_id": 315,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Infant Nutrition and Health: konu kapsamı Nutrition and Dietetics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10295",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Plasmonic and Surface Plasmon Research: konu kapsamı Biomedical Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12561",
+    "selected_l3_id": 218,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "bioluminescence and chemiluminescence research: konu kapsamı Biochemistry and Cell Biology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11680",
+    "selected_l3_id": 1531,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Advanced Algebra and Geometry: konu kapsamı Mathematical Physics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11935",
+    "selected_l3_id": 641,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Literacy, Media, and Education: konu kapsamı Literary Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10739",
+    "selected_l3_id": 1012,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Electromagnetic Scattering and Analysis: konu kapsamı Atomic, Molecular and Optical Physics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11967",
+    "selected_l3_id": 422,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_013",
+    "reason": "Electrolyte and hormonal disorders: konu kapsamı Endocrinology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12006",
+    "selected_l3_id": 2148,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Ergonomics and Musculoskeletal Disorders: konu kapsamı Social and Personality Psychology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12094",
+    "selected_l3_id": 215,
+    "confidence": "medium",
+    "embedding_rank": 16,
+    "reviewer": "l3_second_013",
+    "reason": "Hemoglobin structure and function: konu kapsamı Structural Biology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11902",
+    "selected_l3_id": 160,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Intelligent Tutoring Systems and Adaptive Learning: konu kapsamı Artificial Intelligence (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11302",
+    "selected_l3_id": 1725,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "CO2 Sequestration and Geologic Interactions: konu kapsamı Environmental Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10363",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Low-power high-performance VLSI design: konu kapsamı Electrical Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12436",
+    "selected_l3_id": 3048,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Agronomic Practices and Intercropping Systems: konu kapsamı Field Crops and Pasture Production (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10582",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Ethics in Clinical Research: konu kapsamı Public Health (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10872",
+    "selected_l3_id": 3090,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Veterinary Equine Medical Research: konu kapsamı Veterinary Sciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14258",
+    "selected_l3_id": 1105,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Legal and Policy Issues: konu kapsamı Law in Context (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10524",
+    "selected_l3_id": 1893,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Traffic control and management: konu kapsamı Control Engineering, Mechatronics and Robotics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11630",
+    "selected_l3_id": 1441,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Petroleum Processing and Analysis: konu kapsamı Analytical Chemistry (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14232",
+    "selected_l3_id": 2860,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Water Resource Management and Quality: konu kapsamı Hydrology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11252",
+    "selected_l3_id": 1523,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Evolutionary Game Theory and Cooperation: konu kapsamı Statistics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11404",
+    "selected_l3_id": 3062,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Irrigation Practices and Water Management: konu kapsamı Soil Sciences and Plant Nutrition (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11071",
+    "selected_l3_id": 392,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Treatment of Major Depression: konu kapsamı Pharmacology and Pharmaceutical Sciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14514",
+    "selected_l3_id": 2285,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Medical Research and Practices: konu kapsamı Health Services and Systems (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11098",
+    "selected_l3_id": 188,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Seed Germination and Physiology: konu kapsamı Botany (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12360",
+    "selected_l3_id": 218,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Plant-derived Lignans Synthesis and Bioactivity: konu kapsamı Biochemistry and Cell Biology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14406",
+    "selected_l3_id": 1523,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Multidisciplinary Science and Engineering Research: konu kapsamı Statistics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11297",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Ferroptosis and cancer prognosis: konu kapsamı Clinical Sciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11131",
+    "selected_l3_id": 203,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_013",
+    "reason": "Proteoglycans and glycosaminoglycans research: konu kapsamı Glycobiology ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14480",
+    "selected_l3_id": 833,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Historical Education and Society: konu kapsamı Specialist Studies in Education (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12563",
+    "selected_l3_id": 1205,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "History and Politics in Latin America: konu kapsamı Demography (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11906",
+    "selected_l3_id": 1198,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Gender, Sexuality, and Education: konu kapsamı Gender Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11862",
+    "selected_l3_id": 3014,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Agriculture, Land Use, Rural Development: konu kapsamı Agriculture, Land and Farm Management (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11721",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Blood properties and coagulation: konu kapsamı Clinical Sciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13554",
+    "selected_l3_id": 2524,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Brazilian cultural history and politics: konu kapsamı Historical Studies (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10769",
+    "selected_l3_id": 274,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "BRCA gene mutations in cancer: konu kapsamı Genetics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12044",
+    "selected_l3_id": 1452,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Advanced Physical and Chemical Molecular Interactions: konu kapsamı Physical Chemistry (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12918",
+    "selected_l3_id": 2655,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Healthcare Systems and Technology: konu kapsamı Human Resources and Industrial Relations (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11380",
+    "selected_l3_id": 1323,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Child Welfare and Adoption: konu kapsamı Social Policy (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10437",
+    "selected_l3_id": 760,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Educational theories and practices: konu kapsamı Curriculum and Instration (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12099",
+    "selected_l3_id": 1927,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Advanced materials and composites: konu kapsamı Mechanical Engineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12668",
+    "selected_l3_id": 218,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Yeasts and Rust Fungi Studies: konu kapsamı Biochemistry and Cell Biology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10945",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Lysosomal Storage Disorders Research: konu kapsamı Medical Physiology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11843",
+    "selected_l3_id": 2655,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Family Business Performance and Succession: konu kapsamı Human Resources and Industrial Relations (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11521",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Salivary Gland Disorders and Functions: konu kapsamı Medical Physiology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T14442",
+    "selected_l3_id": 961,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Historical Studies in Science: konu kapsamı Systematic Philosophy (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12963",
+    "selected_l3_id": 472,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Anesthesia and Neurotoxicity Research: konu kapsamı Neurosciences (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13613",
+    "selected_l3_id": 833,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Health, Education, and Cultural Studies: konu kapsamı Specialist Studies in Education (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11699",
+    "selected_l3_id": 1477,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "High-Velocity Impact and Material Behavior: konu kapsamı Macromolecular and Materials Chemistry (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12815",
+    "selected_l3_id": 2745,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Management and Organizational Practices: konu kapsamı Strategy, Management and Organisational Behaviour (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13185",
+    "selected_l3_id": 1711,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Phytochemistry and Bioactive Compounds: konu kapsamı Bioengineering (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11166",
+    "selected_l3_id": 1553,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Analytic Number Theory Research: konu kapsamı Pure Mathematics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11806",
+    "selected_l3_id": 833,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Service-Learning and Community Engagement: konu kapsamı Specialist Studies in Education (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13142",
+    "selected_l3_id": 3048,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "GABA and Rice Research: konu kapsamı Field Crops and Pasture Production (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10853",
+    "selected_l3_id": 2095,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes: konu kapsamı Cognitive and Computational Psychology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11286",
+    "selected_l3_id": 1477,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Polyoxometalates: Synthesis and Applications: konu kapsamı Macromolecular and Materials Chemistry (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12037",
+    "selected_l3_id": 1564,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Algebraic and Geometric Analysis: konu kapsamı Applied Mathematics (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12306",
+    "selected_l3_id": 1665,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Urban and Freight Transport Logistics: konu kapsamı Building (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11559",
+    "selected_l3_id": 204,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "Retinoids in leukemia and cellular processes: konu kapsamı Cell Development, Proliferation and Death ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T11314",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Clinical Laboratory Practices and Quality Control: konu kapsamı Medical Physiology (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T13538",
+    "selected_l3_id": 581,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_013",
+    "reason": "Linguistics and Language Analysis: konu kapsamı Applied Linguistics and Educational Linguistics ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10646",
+    "selected_l3_id": 1323,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_013",
+    "reason": "Experimental Behavioral Economics Studies: konu kapsamı Social Policy (Other) ile en iyi örtüşür."
+  },
+  {
+    "topic_id": "T12722",
+    "selected_l3_id": 913,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_013",
+    "reason": "Innovation Policy and R&D: konu kapsamı Public Economy ile en iyi örtüşür."
+  }
+]

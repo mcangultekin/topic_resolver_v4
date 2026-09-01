@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T11096",
+    "selected_l3_id": 2054,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Uçuş Dinamiği yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12642",
+    "selected_l3_id": 1698,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11778",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14055",
+    "selected_l3_id": 2708,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Tüketici Davranışı yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13271",
+    "selected_l3_id": 1105,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14035",
+    "selected_l3_id": 2475,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12782",
+    "selected_l3_id": 2044,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Üretimde Optimizasyon yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11909",
+    "selected_l3_id": 495,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12832",
+    "selected_l3_id": 224,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Karasal Ekoloji yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13475",
+    "selected_l3_id": 859,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13225",
+    "selected_l3_id": 2437,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Çağdaş Avrupa Tarihi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14011",
+    "selected_l3_id": 1887,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Otomasyon Mühendisliği yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12415",
+    "selected_l3_id": 2643,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan İnsan Kaynakları Yönetimi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12193",
+    "selected_l3_id": 417,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Ağrı yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12149",
+    "selected_l3_id": 1473,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Nanokimya yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14424",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11608",
+    "selected_l3_id": 1698,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14500",
+    "selected_l3_id": 1531,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12655",
+    "selected_l3_id": 2216,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Sağlıkta Hakkaniyet yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12721",
+    "selected_l3_id": 2915,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14119",
+    "selected_l3_id": 1205,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12048",
+    "selected_l3_id": 2941,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14503",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12344",
+    "selected_l3_id": 3051,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Bitki Besleme ve Toprak Verimliliği yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13000",
+    "selected_l3_id": 1414,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Küreselleşme yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12812",
+    "selected_l3_id": 1557,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Matematiksel Yöntemler ve Özel Fonksiyonlar yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13384",
+    "selected_l3_id": 2723,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan İnovasyon Yönetimi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13248",
+    "selected_l3_id": 331,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12078",
+    "selected_l3_id": 1698,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11940",
+    "selected_l3_id": 1473,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Nanokimya yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13849",
+    "selected_l3_id": 495,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12237",
+    "selected_l3_id": 320,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Çocuk Cerrahisi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12582",
+    "selected_l3_id": 379,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Farmakognozi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T10964",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14435",
+    "selected_l3_id": 16,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12053",
+    "selected_l3_id": 331,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13442",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12769",
+    "selected_l3_id": 322,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Gastroenteroloji Cerrahisi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14280",
+    "selected_l3_id": 16,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12915",
+    "selected_l3_id": 205,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Hücre Metabolizması yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11607",
+    "selected_l3_id": 1755,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Mühendislik Elektromanyetiği yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14512",
+    "selected_l3_id": 2221,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12331",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Nöroloji ve Nöromüsküler Hastalıklar yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14331",
+    "selected_l3_id": 381,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Farmasotik Botanik yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13476",
+    "selected_l3_id": 1281,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Anayasa ve Siyasal Kurumlar yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13847",
+    "selected_l3_id": 352,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11832",
+    "selected_l3_id": 2282,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Tıp Eğitimi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13535",
+    "selected_l3_id": 1893,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13541",
+    "selected_l3_id": 130,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13875",
+    "selected_l3_id": 1089,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Hukuk Reformu yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13453",
+    "selected_l3_id": 480,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Tıbbi biyokimya - Proteinler, Peptitler ve Proteomik yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T10871",
+    "selected_l3_id": 1481,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Organik Kimyasal Sentez yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14046",
+    "selected_l3_id": 641,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13828",
+    "selected_l3_id": 331,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11248",
+    "selected_l3_id": 1747,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Devreler ve Sistemler yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12315",
+    "selected_l3_id": 2255,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12709",
+    "selected_l3_id": 1893,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12406",
+    "selected_l3_id": 1927,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12318",
+    "selected_l3_id": 1481,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Organik Kimyasal Sentez yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13121",
+    "selected_l3_id": 2056,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13720",
+    "selected_l3_id": 1503,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Adli Değerlendirme, Çıkarım ve İstatistik yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13037",
+    "selected_l3_id": 381,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Farmasotik Botanik yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11605",
+    "selected_l3_id": 23,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Örüntü Tanıma yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13295",
+    "selected_l3_id": 2046,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13242",
+    "selected_l3_id": 2285,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12541",
+    "selected_l3_id": 66,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13542",
+    "selected_l3_id": 2129,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Benlik yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13263",
+    "selected_l3_id": 1664,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Yapı Fiziği yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13422",
+    "selected_l3_id": 218,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13487",
+    "selected_l3_id": 1564,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13329",
+    "selected_l3_id": 637,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Sömürge Dönemi Sonrası Edebiyatı yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11471",
+    "selected_l3_id": 1475,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Polimerizasyon Mekanizmaları yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12631",
+    "selected_l3_id": 317,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Ağız, Yüz ve Çene Cerrahisi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13080",
+    "selected_l3_id": 1004,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12311",
+    "selected_l3_id": 1290,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Siyasal Teori ve Siyaset Felsefesi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13467",
+    "selected_l3_id": 395,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Göz Hastalıkları yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12923",
+    "selected_l3_id": 20,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Görüntü İşleme yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T14438",
+    "selected_l3_id": 2941,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14230",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14093",
+    "selected_l3_id": 2285,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12136",
+    "selected_l3_id": 1458,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Geçiş Metal Kimyası yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13208",
+    "selected_l3_id": 1481,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Organik Kimyasal Sentez yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11523",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T12695",
+    "selected_l3_id": 326,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Jinekolojik Onkoloji Cerrahisi yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12295",
+    "selected_l3_id": 969,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Çağdaş Felsefe yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13865",
+    "selected_l3_id": 1174,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Kültür Coğrafyası yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13803",
+    "selected_l3_id": 2655,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11502",
+    "selected_l3_id": 2655,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13048",
+    "selected_l3_id": 2216,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Sağlıkta Hakkaniyet yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13965",
+    "selected_l3_id": 1681,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T14036",
+    "selected_l3_id": 641,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13673",
+    "selected_l3_id": 16,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13898",
+    "selected_l3_id": 160,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T11897",
+    "selected_l3_id": 1008,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Fotonik, Optoelektronik ve Optik İletişim yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T13481",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Nöroloji ve Nöromüsküler Hastalıklar yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12738",
+    "selected_l3_id": 2745,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13317",
+    "selected_l3_id": 656,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Medya Okuryazarlığı yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T12410",
+    "selected_l3_id": 1484,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_review_036",
+    "reason": "Konu, bu L2 adayları içinde onu yeterince özgül karşılayan bir yaprak taşımıyor."
+  },
+  {
+    "topic_id": "T13159",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Malzemelerin Fiziksel Özellikleri yaprağıyla örtüşür."
+  },
+  {
+    "topic_id": "T11884",
+    "selected_l3_id": 217,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_036",
+    "reason": "Konu odağı doğrudan Genotoksisite ve Sitotoksisite yaprağıyla örtüşür."
+  }
+]

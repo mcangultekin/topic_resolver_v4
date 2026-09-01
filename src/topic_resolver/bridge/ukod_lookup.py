@@ -1,4 +1,4 @@
-"""OpenAlex topic'inden UKOD L2 düğümüne çeviri (sıfırdan kurulan köprü).
+"""OpenAlex topic'inden UKOD L3 yaprağına çeviri (sıfırdan kurulan köprü).
 
 Önceki UKOD köprüsünden (`lookup.py`, `data/raw/ukod_bridge_level3.json`)
 tamamen bağımsız. WoS/Scopus/YÖK köprülerindeki kalıbın aynısı: taban katman
@@ -6,8 +6,8 @@ subfield->L2 (245 subfield, `ukod_koprusu/subfield_l2_reviewed.json`) her
 topic'e yayılır; büyük/karışık subfield'lerin topic seviyesinde elle
 doğrulanmış düzeltmesi (henüz üretilmedi) yükleme sırasında üzerine binecek.
 
-Şu an sadece L2 seviyesine kadar iniyor — L3 (yaprak) seviyesine inme kararı
-henüz verilmedi.
+Nihai L3 inceleme köprüsü mevcutsa onu kullanır; yoksa geriye uyumluluk için
+mevcut L2 taban+düzeltme köprüsünü yükler.
 """
 
 from __future__ import annotations
@@ -26,12 +26,14 @@ class UkodBridgeError(ValueError):
 
 UKOD_BRIDGE_LEVEL2 = DATA_RAW / "ukod_bridge_level2.json"
 UKOD_BRIDGE_DUZELTMELERI2 = DATA_PROCESSED / "ukod_bridge_duzeltmeleri2.json"
+UKOD_BRIDGE_LEVEL3_REVIEWED = DATA_PROCESSED / "ukod_bridge_level3_reviewed.json"
 
 
 @dataclass(frozen=True)
 class UkodBridgeEntry:
     topic_id: str
     l2_id: int
+    l3_id: int | None = None
     belirsiz: bool = False
     duzeltildi: bool = False
 
@@ -45,9 +47,11 @@ class UkodBridge:
         return len(self.entries)
 
     def node_for(self, topic_id: str) -> UkodNode | None:
-        """Topic'in bağlandığı UKOD L2 düğümü; köprüde yoksa None."""
+        """Topic'in bağlandığı en spesifik UKOD düğümü; köprüde yoksa None."""
         entry = self.entries.get(topic_id)
-        return self.taxonomy.require(entry.l2_id) if entry else None
+        if entry is None:
+            return None
+        return self.taxonomy.require(entry.l3_id if entry.l3_id is not None else entry.l2_id)
 
     def entry_for(self, topic_id: str) -> UkodBridgeEntry | None:
         return self.entries.get(topic_id)
@@ -60,8 +64,25 @@ def load_ukod_bridge(
     duzeltmeleri_uygula: bool = True,
 ) -> UkodBridge:
     """Taban köprüyü okur ve varsa elle düzeltmeleri üzerine uygular."""
-    path = path or UKOD_BRIDGE_LEVEL2
     taxonomy = taxonomy or load_taxonomy()
+    # Varsayılan çağrıda, tamamlanmış L3 köprüsünü L2 fallback'inin önüne al.
+    if path is None and duzeltmeleri_uygula and UKOD_BRIDGE_LEVEL3_REVIEWED.exists():
+        payload = json.loads(UKOD_BRIDGE_LEVEL3_REVIEWED.read_text(encoding="utf-8"))
+        entries: dict[str, UkodBridgeEntry] = {}
+        for mapping in payload["mappings"]:
+            topic_id = mapping["topic_id"]
+            l2_id = int(mapping["l2_id"])
+            l3_id = int(mapping["l3_id"])
+            l2 = taxonomy.get(l2_id)
+            l3 = taxonomy.get(l3_id)
+            if l2 is None or l2.level != 2 or l3 is None or not l3.is_leaf or l3.parent_id != l2_id:
+                raise UkodBridgeError(f"nihai L3 köprü kaydı geçersiz: {topic_id}")
+            entries[topic_id] = UkodBridgeEntry(topic_id=topic_id, l2_id=l2_id, l3_id=l3_id)
+        if not entries:
+            raise UkodBridgeError("nihai L3 köprü boş")
+        return UkodBridge(entries=entries, taxonomy=taxonomy)
+
+    path = path or UKOD_BRIDGE_LEVEL2
     payload = json.loads(path.read_text(encoding="utf-8"))
 
     entries: dict[str, UkodBridgeEntry] = {}

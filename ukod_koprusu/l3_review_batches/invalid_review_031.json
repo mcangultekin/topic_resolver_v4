@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13305",
+    "selected_l3_id": 731,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11362",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11848",
+    "selected_l3_id": 206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12209",
+    "selected_l3_id": 2184,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11575",
+    "selected_l3_id": 1063,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14179",
+    "selected_l3_id": 515,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13204",
+    "selected_l3_id": 2727,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12263",
+    "selected_l3_id": 1414,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13936",
+    "selected_l3_id": 790,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12258",
+    "selected_l3_id": 2123,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12937",
+    "selected_l3_id": 421,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12588",
+    "selected_l3_id": 1469,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13057",
+    "selected_l3_id": 1234,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10286",
+    "selected_l3_id": 5,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10986",
+    "selected_l3_id": 1777,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14485",
+    "selected_l3_id": 2113,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12576",
+    "selected_l3_id": 209,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12034",
+    "selected_l3_id": 5,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11840",
+    "selected_l3_id": 417,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12493",
+    "selected_l3_id": 2139,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11458",
+    "selected_l3_id": 1746,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11670",
+    "selected_l3_id": 2245,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12292",
+    "selected_l3_id": 23,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12581",
+    "selected_l3_id": 1918,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13170",
+    "selected_l3_id": 1095,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11661",
+    "selected_l3_id": 1951,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12351",
+    "selected_l3_id": 1551,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11441",
+    "selected_l3_id": 1483,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13009",
+    "selected_l3_id": 2958,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11793",
+    "selected_l3_id": 2145,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12301",
+    "selected_l3_id": 469,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12392",
+    "selected_l3_id": 2692,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13114",
+    "selected_l3_id": 1768,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11001",
+    "selected_l3_id": 413,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11034",
+    "selected_l3_id": 1777,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12805",
+    "selected_l3_id": 157,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12322",
+    "selected_l3_id": 3077,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12540",
+    "selected_l3_id": 1670,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12354",
+    "selected_l3_id": 749,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12468",
+    "selected_l3_id": 2929,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12498",
+    "selected_l3_id": 1157,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13252",
+    "selected_l3_id": 2216,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12133",
+    "selected_l3_id": 974,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13024",
+    "selected_l3_id": 637,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12251",
+    "selected_l3_id": 1481,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10720",
+    "selected_l3_id": 58,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12405",
+    "selected_l3_id": 1687,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11275",
+    "selected_l3_id": 3059,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12412",
+    "selected_l3_id": 202,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12110",
+    "selected_l3_id": 436,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12650",
+    "selected_l3_id": 466,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11158",
+    "selected_l3_id": 1798,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12104",
+    "selected_l3_id": 213,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10637",
+    "selected_l3_id": 149,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11558",
+    "selected_l3_id": 1940,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11039",
+    "selected_l3_id": 742,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12598",
+    "selected_l3_id": 327,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11829",
+    "selected_l3_id": 1555,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13948",
+    "selected_l3_id": 1195,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12849",
+    "selected_l3_id": 501,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11736",
+    "selected_l3_id": 202,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13146",
+    "selected_l3_id": 2622,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12560",
+    "selected_l3_id": 2052,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14231",
+    "selected_l3_id": 922,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11038",
+    "selected_l3_id": 2054,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11451",
+    "selected_l3_id": 1752,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12054",
+    "selected_l3_id": 2214,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12291",
+    "selected_l3_id": 413,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12867",
+    "selected_l3_id": 209,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12451",
+    "selected_l3_id": 1754,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13117",
+    "selected_l3_id": 795,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12085",
+    "selected_l3_id": 1703,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12688",
+    "selected_l3_id": 205,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12074",
+    "selected_l3_id": 1695,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13405",
+    "selected_l3_id": 6,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12600",
+    "selected_l3_id": 425,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13365",
+    "selected_l3_id": 375,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12223",
+    "selected_l3_id": 302,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12507",
+    "selected_l3_id": 627,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14201",
+    "selected_l3_id": 81,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14078",
+    "selected_l3_id": 2195,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11756",
+    "selected_l3_id": 2140,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14255",
+    "selected_l3_id": 1098,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11830",
+    "selected_l3_id": 1557,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11766",
+    "selected_l3_id": 1929,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13157",
+    "selected_l3_id": 216,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14499",
+    "selected_l3_id": 3042,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13899",
+    "selected_l3_id": 223,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12543",
+    "selected_l3_id": 1723,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13310",
+    "selected_l3_id": 583,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13668",
+    "selected_l3_id": 2966,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12626",
+    "selected_l3_id": 2123,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12746",
+    "selected_l3_id": 2028,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11910",
+    "selected_l3_id": 1049,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13814",
+    "selected_l3_id": 580,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10578",
+    "selected_l3_id": 1480,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12117",
+    "selected_l3_id": 329,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13433",
+    "selected_l3_id": 637,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13572",
+    "selected_l3_id": 1427,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12621",
+    "selected_l3_id": 466,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_031",
+    "reason": "Konu açıklaması, kendi L2 aday havuzunda bu özgül yaprakla en yakın anlam uyumunu gösteriyor."
+  }
+]

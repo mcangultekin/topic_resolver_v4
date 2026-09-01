@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T14147",
+    "selected_l3_id": 2723,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Innovative Approaches in Technology and Social Development: Open Innovation, User-Centric Design, Participatory Design, Public Sector Innovation odağı Innovation Management ile en tutarlı eşleşiyor. İkinci incelemedeki Stakeholder Engagement alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10807",
+    "selected_l3_id": 1455,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Synthesis and characterization of novel inorganic/organometallic compounds: Main Group Chemistry, Covalent Radii, N-Heterocyclic Carbene, Stable Compounds odağı Main Group Metal Chemistry ile en tutarlı eşleşiyor. İkinci incelemedeki Transition Metal Chemistry alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10249",
+    "selected_l3_id": 1803,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Distributed Control Multi-Agent Systems: Consensus, Multi-Agent Systems, Cooperative Control, Formation Control odağı Communications Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Antennas and Propagation alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12439",
+    "selected_l3_id": 370,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Dental Research and COVID-19: COVID-19, Dental Practice, Transmission Routes, Teledentistry odağı Dental Public Health ile en tutarlı eşleşiyor. İkinci incelemedeki Paedodontics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11305",
+    "selected_l3_id": 209,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Amyloidosis: Diagnosis, Treatment, Outcomes: Transthyretin, Cardiac Amyloidosis, Light Chain Amyloidosis, RNAi Therapy odağı Proteomics and Intermolecular Interactions ile en tutarlı eşleşiyor. İkinci incelemedeki Radiobiology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11017",
+    "selected_l3_id": 24,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Chaos-based Image/Signal Encryption: Chaos, Image Encryption, Chaotic Maps, Optical Encryption odağı Image and Video Coding ile en tutarlı eşleşiyor. İkinci incelemedeki Image Processing alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13166",
+    "selected_l3_id": 16,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Information Science and Libraries: Information Science, Information Policy, Mediação da Informação, Sociedade da Informação odağı Information Systems (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Electronic Documentation Management Systems alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11448",
+    "selected_l3_id": 23,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Face recognition and analysis: Face Recognition, Facial Landmark Detection, Deep Learning, Age Estimation odağı Pattern Recognition ile en tutarlı eşleşiyor. İkinci incelemedeki Computer Vision alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14143",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Economic and Technological Innovation: Economic Complexity, Product Space, Development, Innovation odağı Applied Economics (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Engineering Economy alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14139",
+    "selected_l3_id": 2741,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "E-commerce and Technology Innovations: Cross-Border E-Commerce, Logistics, Digital Technologies, Supply Chain odağı International Business ile en tutarlı eşleşiyor. İkinci incelemedeki Innovation Management alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13562",
+    "selected_l3_id": 2770,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Cruise Tourism Development and Management: Cruise Tourism, Environmental Impact, Economic Contribution, Sustainability odağı Maritime Transportation and Freight Services ile en tutarlı eşleşiyor. İkinci incelemedeki Passenger Needs alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12243",
+    "selected_l3_id": 3045,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Research in Cotton Cultivation: Cotton Genomics, Fiber Development, Polyploidization, QTL Analysis odağı Crop and Pasture Breeding ile en tutarlı eşleşiyor. İkinci incelemedeki Industrial Crops alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11919",
+    "selected_l3_id": 204,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "dental development and anomalies: Tooth Development, Molecular Signaling, Ectodermal Dysplasia, Genetic Regulation odağı Cell Development, Proliferation and Death ile en tutarlı eşleşiyor. İkinci incelemedeki Biochemistry and Cell Biology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12035",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Pain Management and Placebo Effect: Placebo, Nocebo, Neurobiological Mechanisms, Expectation odağı Central Nervous System ile en tutarlı eşleşiyor. İkinci incelemedeki Sensory Systems alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12855",
+    "selected_l3_id": 3045,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Peanut Plant Research Studies: Peanut, Genomics, Breeding, Drought Tolerance odağı Crop and Pasture Breeding ile en tutarlı eşleşiyor. İkinci incelemedeki Cereals and Legumes alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10565",
+    "selected_l3_id": 2118,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Psychopathy, Forensic Psychiatry, Sexual Offending: Psychopathy, Criminal Behavior, Risk Assessment, Mental Disorders odağı Clinical Neuropsychology ile en tutarlı eşleşiyor. İkinci incelemedeki Clinical Psychology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10357",
+    "selected_l3_id": 2027,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Efficiency Analysis Using DEA: Data Envelopment Analysis, Efficiency Measurement, Productivity Growth, Environmental Efficiency odağı Multiple Criteria Decision Making ile en tutarlı eşleşiyor. İkinci incelemedeki Optimization in Manufacturing alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10626",
+    "selected_l3_id": 2056,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "High-Temperature Coating Behaviors: Thermal Barrier Coatings, Gas Turbine Engines, Cold Spray Deposition, High-Temperature Corrosion odağı Aerospace Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Aerospace Materials alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11804",
+    "selected_l3_id": 1012,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Quantum many-body systems: Entanglement, Many-Body Localization, Quantum Thermalization, Matrix Product States odağı Atomic, Molecular and Optical Physics (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Atomic and Molecular Physics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13655",
+    "selected_l3_id": 1279,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Canadian Policy and Governance: Border Security, North American Trade, Cross-Border Commerce, Neoliberal Discourse odağı Policy and Administration (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Public Policy alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13373",
+    "selected_l3_id": 3,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Data Mining and Machine Learning Applications: Data Mining, Classification Algorithms, Neural Networks, Clustering Methods odağı Information Modelling, Management and Ontologies ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14484",
+    "selected_l3_id": 12,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Technology and Data Analysis: Big Data, Data Analysis, Smart Factory, Quality Management odağı Decision Support and Group Support Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems Philosophy, Research Methods and Theory alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11570",
+    "selected_l3_id": 436,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Periodontal Regeneration and Treatments: Platelet-Rich Plasma, Regenerative Medicine, Growth Factors, Tissue Regeneration odağı Orthopaedics ile en tutarlı eşleşiyor. İkinci incelemedeki Clinical Sciences (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11276",
+    "selected_l3_id": 155,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Solar Radiation and Photovoltaics: Solar Radiation, Forecasting, Machine Learning, Artificial Neural Networks odağı Modelling and Simulation ile en tutarlı eşleşiyor. İkinci incelemedeki Artificial Intelligence (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11303",
+    "selected_l3_id": 148,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Bayesian Modeling and Causal Inference: Bayesian Networks, Causal Inference, Graphical Models, Probabilistic Learning odağı Knowledge Representation and Reasoning ile en tutarlı eşleşiyor. İkinci incelemedeki Artificial Intelligence (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11186",
+    "selected_l3_id": 2862,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Hydrology and Drought Analysis: Drought, Monitoring, Global Warming, Hydrological odağı Climatology ile en tutarlı eşleşiyor. İkinci incelemedeki Climate Change Science (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14347",
+    "selected_l3_id": 2,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Big Data and Digital Economy: Big Data, Cloud Computing, Security, Energy Efficiency odağı Information Security Management ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems For Sustainable Development and The Public Good alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13318",
+    "selected_l3_id": 2863,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Diverse Scientific Research in Ukraine: Climate Change, Forest Biodiversity, Tourism Industry, Economic Consequences odağı Climate Change Processes ile en tutarlı eşleşiyor. İkinci incelemedeki Climate Change Science (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12554",
+    "selected_l3_id": 312,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Vitamin C and Antioxidants Research: Vitamin C, Antioxidant, Ascorbic Acid, Cancer odağı Clinical Nutrition ile en tutarlı eşleşiyor. İkinci incelemedeki Nutritional Science alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12370",
+    "selected_l3_id": 267,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Advances in Cucurbitaceae Research: Cucurbit Genetics, Genomics, Domestication, Phylogenetic Relationships odağı Genomics ile en tutarlı eşleşiyor. İkinci incelemedeki Genetics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12999",
+    "selected_l3_id": 2478,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Medieval History and Crusades: Mediterranean, Cross-Cultural Encounters, Crusades, Islamic History odağı Political and Civilization History of Islam ile en tutarlı eşleşiyor. İkinci incelemedeki Medieval European History alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12107",
+    "selected_l3_id": 501,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Leprosy Research and Treatment: Leprosy, Mycobacterium leprae, Genetics, Immune Response odağı Medical Infection Agents ile en tutarlı eşleşiyor. İkinci incelemedeki Medical Bacteriology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12592",
+    "selected_l3_id": 1067,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Opinion Dynamics and Social Influence: Opinion Dynamics, Social Influence, Bounded Confidence, Agent-Based Modeling odağı Condensed Matter Physics (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Soft Condensed Matter alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11450",
+    "selected_l3_id": 168,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Model-Driven Software Engineering Techniques: Model-Driven Engineering, Domain-Specific Languages, Model Transformation, Metamodeling odağı Formal Methods For Software ile en tutarlı eşleşiyor. İkinci incelemedeki Automated Software Engineering alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13713",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Diverse Perspectives in Modern Studies: Tax Policy, Automation, Robots, Globalization odağı Applied Economics (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Public Economics - Taxation and Revenue alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11568",
+    "selected_l3_id": 2046,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Railway Systems and Energy Efficiency: Train Scheduling, Railway Timetabling, Energy Efficiency, Traffic Management odağı Manufacturing and Industrial Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Optimization in Manufacturing alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13127",
+    "selected_l3_id": 202,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Biotin and Related Studies: Proximity Labeling, Biotin, Enzymatic Tagging, Protein-Protein Interactions odağı Enzymes ile en tutarlı eşleşiyor. İkinci incelemedeki Proteomics and Intermolecular Interactions alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12578",
+    "selected_l3_id": 331,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Diagnosis and treatment of tuberculosis: Abdominal Tuberculosis, Diagnostic Challenges, Peritoneal Tuberculosis, Imaging Features odağı Surgery (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Gastroenterology Surgery alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12862",
+    "selected_l3_id": 3098,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Catholicism and Religious Studies: Catholicism, American, Church, Vatican II odağı Religious Studies (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Christian Studies alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11677",
+    "selected_l3_id": 218,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Congenital heart defects research: Cardiomyocyte Renewal, Heart Regeneration, Cardiac Progenitor Population, Congenital Heart Defects odağı Biochemistry and Cell Biology (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Cell Development, Proliferation and Death alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11414",
+    "selected_l3_id": 1006,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Quantum optics and atomic interactions: Electromagnetically Induced Transparency, Slow Light, Quantum Memory, Coherent Optical Media odağı Atomic and Molecular Physics ile en tutarlı eşleşiyor. İkinci incelemedeki Lasers and Quantum Electronics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14037",
+    "selected_l3_id": 796,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Arabic Language Education Studies: Authentic Learning, Online Learning, Multilingual Education, Active Learning odağı Child Development Education ile en tutarlı eşleşiyor. İkinci incelemedeki Social and Humanities Education (Excluding Economics, Business and Management) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11300",
+    "selected_l3_id": 731,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Global Educational Policies and Reforms: Globalization, Neoliberalism, Education Policy, Comparative Education odağı Leadership in Education ile en tutarlı eşleşiyor. İkinci incelemedeki Education Planning alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11877",
+    "selected_l3_id": 1793,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Iron oxide chemistry and applications: Hematite, Photoelectrodes, Water Splitting, Nanostructures odağı Energy Systems Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Solar Energy Systems alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13196",
+    "selected_l3_id": 1290,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Political Theory and Influence: John Stuart Mill, Alexis de Tocqueville, Benjamin Constant, Imperialism odağı Political Theory and Political Philosophy ile en tutarlı eşleşiyor. İkinci incelemedeki Intellectual History of Politics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10488",
+    "selected_l3_id": 1711,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Nanocomposite Films for Food Packaging: Chitin, Chitosan, Biomedical Applications, Antimicrobial odağı Bioengineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Biomaterial alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10752",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Terahertz technology and applications: Terahertz Technology, Spectroscopy, Imaging, Security Applications odağı Electrical Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Engineering Electromagnetics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11951",
+    "selected_l3_id": 323,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Trauma Management and Diagnosis: Rib Fractures, Traumatic Chest Injuries, Emergency Thoracotomy, Pulmonary Contusion odağı General Surgery ile en tutarlı eşleşiyor. İkinci incelemedeki Thoracic Surgery alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11567",
+    "selected_l3_id": 66,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "semigroups and automata theory: Automata, Formal Languages, Regular Expressions, Finite Automata odağı Theory of Computation (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Computational Logic and Formal Languages alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12151",
+    "selected_l3_id": 2273,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Interpreting and Communication in Healthcare: Language Barriers, Medical Interpreters, Limited English Proficiency, Healthcare Communication odağı Health Counselling ile en tutarlı eşleşiyor. İkinci incelemedeki Health Services and Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11264",
+    "selected_l3_id": 379,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Coffee research and impacts: Caffeine, Coffee, Health Effects, Energy Drinks odağı Pharmacognosy ile en tutarlı eşleşiyor. İkinci incelemedeki Medical Pharmacology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11574",
+    "selected_l3_id": 155,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Artificial Intelligence in Games: Monte Carlo Tree Search, Procedural Content Generation, Interactive Storytelling, Player Modeling odağı Modelling and Simulation ile en tutarlı eşleşiyor. İkinci incelemedeki Artificial Intelligence (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13892",
+    "selected_l3_id": 2987,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Aquatic life and conservation: Seahorses, Syngnathidae, Conservation, Management odağı Shellfish Culture ile en tutarlı eşleşiyor. İkinci incelemedeki Fisheries Management alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14124",
+    "selected_l3_id": 2932,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Food, Nutrition, and Cultural Practices: Alimentation, Nutrition, Food Program, Cultural Identity odağı Food Sustainability ile en tutarlı eşleşiyor. İkinci incelemedeki Food Sciences (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10642",
+    "selected_l3_id": 1049,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Plasma Applications and Diagnostics: Plasma Medicine, Atmospheric Pressure Plasmas, Non-Thermal Plasma, Reactive Species odağı Medical Physics ile en tutarlı eşleşiyor. İkinci incelemedeki Medical and Biological Physics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10149",
+    "selected_l3_id": 1164,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Anthropological Studies and Insights: Globalization, Neoliberalism, Governmentality, Ethnography odağı Anthropology (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Cultural Anthropology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10723",
+    "selected_l3_id": 1916,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Advanced Welding Techniques Analysis: Friction Stir Welding, Processing, Microstructure, Aluminum Alloys odağı Resource Technologies ile en tutarlı eşleşiyor. İkinci incelemedeki Material Design and Behaviors alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11664",
+    "selected_l3_id": 1922,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Fiber-reinforced polymer composites: Carbon Fiber, Recycling, Composite Materials, Polymer Composites odağı Material Design and Behaviors ile en tutarlı eşleşiyor. İkinci incelemedeki Resource Technologies alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11775",
+    "selected_l3_id": 1049,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "COVID-19 diagnosis using AI: Deep Learning, Medical Imaging, COVID-19, Convolutional Neural Networks odağı Medical Physics ile en tutarlı eşleşiyor. İkinci incelemedeki Medical and Biological Physics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12841",
+    "selected_l3_id": 2987,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Echinoderm biology and ecology: Sea Cucumbers, Functional Foods, Aquaculture, Triterpene Glycosides odağı Shellfish Culture ile en tutarlı eşleşiyor. İkinci incelemedeki Aquaculture alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10962",
+    "selected_l3_id": 1669,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Thermodynamic properties of mixtures: Density, Viscosity, Surface Tension, Binary Mixtures odağı Experimental Methods in Fluid Flow, Heat and Mass Transfer ile en tutarlı eşleşiyor. İkinci incelemedeki Non-Newtonian Fluid Flows (Incl. Rheology) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13836",
+    "selected_l3_id": 1803,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Educational Research and Pedagogy: RFID, Security, Privacy, IoT odağı Communications Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Network Engineering alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11116",
+    "selected_l3_id": 416,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Trauma, Hemostasis, Coagulopathy, Resuscitation: Trauma, Coagulopathy, Resuscitation, Glycocalyx odağı Emergency Medicine ile en tutarlı eşleşiyor. İkinci incelemedeki Intensive Care alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14184",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Metallurgy and Material Science: Nickel-Aluminium Bronze, Corrosion, Microstructure, Cavitation Erosion odağı Physical Properties of Materials ile en tutarlı eşleşiyor. İkinci incelemedeki Macromolecular and Materials Chemistry (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12103",
+    "selected_l3_id": 454,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Cancer Risks and Factors: Obesity, Cancer, Body Mass Index, Breast Cancer odağı Cancer Cell Biology ile en tutarlı eşleşiyor. İkinci incelemedeki Predictive and Prognostic Markers alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12681",
+    "selected_l3_id": 2277,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Global Healthcare and Medical Tourism: Medical Tourism, Healthcare Outsourcing, Wellness Tourism, Globalization of Healthcare odağı Health Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Health Care Administration alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11317",
+    "selected_l3_id": 2032,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Fire dynamics and safety research: Tunnel Fires, Smoke Control, Ventilation Systems, Fire Dynamics odağı Manufacturing Safety and Quality ile en tutarlı eşleşiyor. İkinci incelemedeki Manufacturing and Industrial Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10909",
+    "selected_l3_id": 1484,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Edible Oils Quality and Analysis: Olive Oil, Antioxidant Activity, Phenolic Compounds, Health Effects odağı Organic Chemistry (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Natural Products and Bioactive Compounds alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12666",
+    "selected_l3_id": 2119,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Historical Psychiatry and Medical Practices: Psychiatry, Mental Health, History, Psychopharmacology odağı Clinical Psychology ile en tutarlı eşleşiyor. İkinci incelemedeki Clinical and Health Psychology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13909",
+    "selected_l3_id": 533,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Environmental Quality and Pollution: Ecological Assessment, Urban Development, Environmental Management, Eco-cities odağı Ecosystem Function ile en tutarlı eşleşiyor. İkinci incelemedeki Ecological Applications (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11723",
+    "selected_l3_id": 1938,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Optical Coatings and Gratings: Antireflective Coatings, Nanostructures, Thin-Film Materials, Optical Gratings odağı Plating Technology ile en tutarlı eşleşiyor. İkinci incelemedeki Electronic, Optics and Magnetic Materials alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14464",
+    "selected_l3_id": 2636,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Community Development and Social Impact: Impact Investing, Social Impact Bonds, Finance, Social Finance odağı Finance and Investment (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Non-Profit Finance and Risk alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10845",
+    "selected_l3_id": 1508,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Advanced Causal Inference Techniques: Causal Inference, Propensity Score, Observational Studies, Treatment Effects odağı Statistical Analysis ile en tutarlı eşleşiyor. İkinci incelemedeki Applied Statistics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13382",
+    "selected_l3_id": 1887,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Robotics and Automated Systems: Cloud Robotics, Internet of Robotic Things, Cognitive Infocommunications, Service Robots odağı Automation Engineering ile en tutarlı eşleşiyor. İkinci incelemedeki Control Engineering, Mechatronics and Robotics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14181",
+    "selected_l3_id": 824,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Academic Freedom and Politics: Academic Freedom, Political Bias, Faculty Partisanship, Education Research odağı Higher Education Studies (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Higher Education Policies alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12895",
+    "selected_l3_id": 1095,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Environmental law and policy: Rights of Nature, Environmental Law, Climate Change Litigation, Aarhus Convention odağı Law, Gender and Sexuality ile en tutarlı eşleşiyor. İkinci incelemedeki Law in Context (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12221",
+    "selected_l3_id": 1419,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Cybersecurity and Cyber Warfare Studies: Cyber Security, Internet Governance, Global Cybersecurity, Cyber Warfare odağı International Security ile en tutarlı eşleşiyor. İkinci incelemedeki Security Studies alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12023",
+    "selected_l3_id": 389,
+    "confidence": "high",
+    "embedding_rank": 11,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Cholinesterase and Neurodegenerative Diseases: Cholinesterase Inhibitors, Acetylcholinesterase, Butyrylcholinesterase, Alzheimer's Disease odağı Basic Pharmacology ile en tutarlı eşleşiyor. İkinci incelemedeki Medical Pharmacology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14226",
+    "selected_l3_id": 2215,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Migration, Racism, and Human Rights: International Migration, Healthcare Access, Refugee Law, Social Integration odağı Social Determinants of Health ile en tutarlı eşleşiyor. İkinci incelemedeki Health Equity alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13950",
+    "selected_l3_id": 230,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Collembola Taxonomy and Ecology Studies: Collembola, diversity, systematics, phylogeny odağı Community Ecology ile en tutarlı eşleşiyor. İkinci incelemedeki Ecology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11078",
+    "selected_l3_id": 213,
+    "confidence": "high",
+    "embedding_rank": 9,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Inflammasome and immune disorders: Inflammasome, NLRP3, Pyroptosis, Interleukin-1 odağı Signal Transduction ile en tutarlı eşleşiyor. İkinci incelemedeki Biochemistry and Cell Biology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12520",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Psychology of Moral and Emotional Judgment: Moral Judgment, Disgust, Neuroscience, Emotion odağı Central Nervous System ile en tutarlı eşleşiyor. İkinci incelemedeki Neurosciences (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13285",
+    "selected_l3_id": 1172,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Local Governance and Development: Village Fund, Local Government, Rural Development, Community Empowerment odağı Development Geography ile en tutarlı eşleşiyor. İkinci incelemedeki Rural and Regional Geography alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12314",
+    "selected_l3_id": 309,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Nuts composition and effects: Nut Consumption, Health Benefits, Antioxidants, Fatty Acids odağı Food Properties ile en tutarlı eşleşiyor. İkinci incelemedeki Public Health Nutrition alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13386",
+    "selected_l3_id": 4,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Educational Methods and Teacher Development: Education, Technology, Innovation, Pedagogy odağı Information Systems Education ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12934",
+    "selected_l3_id": 230,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Plant and fungal interactions: Endophyte Symbiosis, Grass-Fungal Interaction, Alkaloid Biosynthesis, Plant Stress Tolerance odağı Community Ecology ile en tutarlı eşleşiyor. İkinci incelemedeki Molecular Ecology alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10611",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Organic Light-Emitting Diodes Research: Organic Light-Emitting Diodes, Phosphorescent Materials, Delayed Fluorescence, Electroluminescence odağı Electrical Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Lighting alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13234",
+    "selected_l3_id": 1531,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "advanced mathematical theories: p-adic, mathematical physics, ultrametric, dynamics odağı Mathematical Physics (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Algebraic Structures in Mathematical Physics alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11946",
+    "selected_l3_id": 2049,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Antenna Design and Optimization: Antenna Arrays, Optimization, Particle Swarm Optimization, Differential Evolution odağı Avionics ile en tutarlı eşleşiyor. İkinci incelemedeki Aerospace Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11094",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Face Recognition and Perception: Face Perception, Neural Mechanisms, Visual Cortex, Emotional Expressions odağı Central Nervous System ile en tutarlı eşleşiyor. İkinci incelemedeki Sensory Systems alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11672",
+    "selected_l3_id": 1663,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Recycling and utilization of industrial and municipal waste in materials production: Waste Materials, Utilization, Brick Production, Ceramic Materials odağı Building Technology ile en tutarlı eşleşiyor. İkinci incelemedeki Building Industry Studies alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12335",
+    "selected_l3_id": 2119,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Sexuality, Behavior, and Technology: Hypersexual Disorder, Pornography Consumption, Compulsive Sexual Behavior, Internet Pornography odağı Clinical Psychology ile en tutarlı eşleşiyor. İkinci incelemedeki Clinical and Health Psychology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12632",
+    "selected_l3_id": 2307,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Visual Culture and Art Theory: Visual Culture, Intermediality, Ekphrasis, Iconic Turn odağı Performance Art ile en tutarlı eşleşiyor. İkinci incelemedeki Photography, Video and Lens-Based Practice alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11237",
+    "selected_l3_id": 218,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Plant Gene Expression Analysis: Flavonoid Biosynthesis, Transcription Factors, MYB, WRKY odağı Biochemistry and Cell Biology (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Signal Transduction alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10828",
+    "selected_l3_id": 1770,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Biometric Identification and Security: Biometric Recognition, Security, Privacy, Authentication odağı Photonic and Electro-Optical Devices, Sensors and Systems (Excl. Communications) ile en tutarlı eşleşiyor. İkinci incelemedeki Electronics, Sensors and Digital Hardware (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T10726",
+    "selected_l3_id": 1323,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Career Development and Diversity: Social Cognitive Theory, Career Development, STEM Education, Gender Disparities odağı Social Policy (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Labor Economics and Industrial Relations alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11392",
+    "selected_l3_id": 1750,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Energy Harvesting in Wireless Networks: Wireless Energy Harvesting, Information Transfer, RF Energy Harvesting, Wireless Power Transfer odağı Electrical Energy Transmission, Networks and Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Electrical Energy Storage alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12512",
+    "selected_l3_id": 1163,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "History of Colonial Brazil: Brazilian slavery, colonial Brazil, African diaspora, social dynamics odağı Cultural Anthropology ile en tutarlı eşleşiyor. İkinci incelemedeki Anthropology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T11797",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "graph theory and CDMA systems: Fiber Bragg Grating, Spectral Amplitude Coding, Security Performance, Coherent and Incoherent Systems odağı Electrical Engineering (Other) ile en tutarlı eşleşiyor. İkinci incelemedeki Circuits and Systems alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13513",
+    "selected_l3_id": 1585,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-006",
+    "reason": "Urban and sociocultural dynamics: Urban Ethnography, Social Dynamics, Cultural Identity, Community Engagement odağı Public Participation and Community Engagement ile en tutarlı eşleşiyor. İkinci incelemedeki Urban Analysis and Development alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "topic_id": "T13665",
+    "selected_l3_id": 1163,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Legal and cultural studies analysis: Entangled Histories, Global Migration, Maritime Communities, Cultural Exchange odağı Cultural Anthropology ile en tutarlı eşleşiyor. İkinci incelemedeki Anthropology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13573",
+    "selected_l3_id": 1086,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Government, Law, and Information Management: European Union, governance, legal framework, human rights odağı Information and Technology Law ile en tutarlı eşleşiyor. İkinci incelemedeki Law in Context (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13662",
+    "selected_l3_id": 2270,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Qualitative research in health: Narrative Inquiry, Biographical Narratives, Socialization Theory, Qualitative Research odağı Palliative Care ile en tutarlı eşleşiyor. İkinci incelemedeki Health Services and Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14190",
+    "selected_l3_id": 681,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Military history and social perspectives: Cultural Representation, Social Movements, Gender Dynamics, Economic Systems odağı Globalisation and Culture ile en tutarlı eşleşiyor. İkinci incelemedeki Cultural Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13041",
+    "selected_l3_id": 1386,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Contemporary Social and Economic Issues: Urbanism, Development Policy, Sociological Analysis, Globalization odağı Regional Development and Globalisation in Sociology ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14122",
+    "selected_l3_id": 749,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Impact of Education Environments: Education, Technology, Learning, Teaching odağı Instructional Technologies ile en tutarlı eşleşiyor. İkinci incelemedeki Curriculum and Instration (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14103",
+    "selected_l3_id": 15,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Educational Management and Quality: Information Technology, Education Management, Curriculum Integration, ICT in Education odağı Management Information Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14486",
+    "selected_l3_id": 327,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Cardiovascular, Neuropeptides, and Oxidative Stress Research: Urotensin II, Cardiovascular Disease, Vasoconstriction, Hypertension odağı Cardiovascular Surgery ile en tutarlı eşleşiyor. İkinci incelemedeki Surgery (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13027",
+    "selected_l3_id": 2035,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Applied Advanced Technologies: Digital Twin, Intelligent Manufacturing, Internet of Things, Big Data odağı Additive Manufacturing ile en tutarlı eşleşiyor. İkinci incelemedeki Manufacturing and Industrial Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13889",
+    "selected_l3_id": 1470,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Advanced Materials and Semiconductor Technologies: Thin-Film Deposition, Nanomaterials Synthesis, Polymer Coatings, Thermal Conductivity odağı Optical Properties of Materials ile en tutarlı eşleşiyor. İkinci incelemedeki Macromolecular and Materials Chemistry (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13307",
+    "selected_l3_id": 1674,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Diverse Scientific and Engineering Research: Morphological Analysis, Computational Physics, Educational Reform, System Design odağı Multiphysics Flows (Incl. Multiphase and Reacting Flows) ile en tutarlı eşleşiyor. İkinci incelemedeki Fluid Mechanics and Thermal Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13961",
+    "selected_l3_id": 922,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Socioeconomics of Resources and Conservation: Conservation Reserve Program, Economic Impact, Biodiversity, Agricultural Sustainability odağı Sustainable Development ile en tutarlı eşleşiyor. İkinci incelemedeki Applied Economics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14279",
+    "selected_l3_id": 2863,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Academic Research and Education Studies: Environmental History, Global Crisis, Climate Change, Social Equity odağı Climate Change Processes ile en tutarlı eşleşiyor. İkinci incelemedeki Climate Change Science (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13249",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Dielectric properties of ceramics: Giant Dielectric Constant, Perovskite-Related Oxides, Colossal Permittivity, Internal Barrier Layer Capacitor odağı Physical Properties of Materials ile en tutarlı eşleşiyor. İkinci incelemedeki Macromolecular and Materials Chemistry (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13056",
+    "selected_l3_id": 827,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Various Academic Research Studies: Research Methods, Educational Interventions, Social Sciences, Healthcare Management odağı Education Policy ile en tutarlı eşleşiyor. İkinci incelemedeki Specialist Studies in Education (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13918",
+    "selected_l3_id": 1746,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Advanced Data and IoT Technologies: 5G, IoT, Big Data, Deep Learning odağı Lighting ile en tutarlı eşleşiyor. İkinci incelemedeki Electrical Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13345",
+    "selected_l3_id": 1796,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Advanced Technologies and Applied Computing: Image Transmission, Wireless Sensor Networks, Artificial Intelligence, Machine Learning odağı Antennas and Propagation ile en tutarlı eşleşiyor. İkinci incelemedeki Communications Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13592",
+    "selected_l3_id": 516,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Advanced Scientific Techniques and Applications: Environmental Monitoring, Nuclear Magnetic Resonance, Fiber-Optic Communication, Agricultural Industry odağı Environmental Assessment and Monitoring ile en tutarlı eşleşiyor. İkinci incelemedeki Environmental Management (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14383",
+    "selected_l3_id": 1232,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Global Development and Urbanization: Globalization, Sustainability, Social Change, Complexity Theory odağı Urban Community Development ile en tutarlı eşleşiyor. İkinci incelemedeki Development Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14161",
+    "selected_l3_id": 831,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Health and Education Studies: Education, Learning, Teaching, Student Performance odağı Learning Sciences ile en tutarlı eşleşiyor. İkinci incelemedeki Specialist Studies in Education (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13515",
+    "selected_l3_id": 2469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Cultural and Communication Design Research: Cultural Product Design, Communication Theory, Cross-cultural, Sustainability odağı Cultural Heritage Collections and Interpretations ile en tutarlı eşleşiyor. İkinci incelemedeki Heritage, Archive and Museum Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13663",
+    "selected_l3_id": 2855,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Sustainability, Environment, and Optimization Algorithms: Water Resources Management, Sustainability, Climate Change, Genetic Algorithm odağı Ecohydrology ile en tutarlı eşleşiyor. İkinci incelemedeki Hydrology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13244",
+    "selected_l3_id": 517,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Analysis of environmental and stochastic processes: Coastal Reservoirs, Water Resource Development, Environmental Impact Assessment, Freshwater Storage odağı Natural Resource Management ile en tutarlı eşleşiyor. İkinci incelemedeki Environmental Management (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14443",
+    "selected_l3_id": 1418,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "COVID-19, Geopolitics, Technology, Migration: US-China Relations, Global Economic Competition, Innovation Management, International Trade odağı International Migration ile en tutarlı eşleşiyor. İkinci incelemedeki International Relations (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13148",
+    "selected_l3_id": 1717,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Environmental and Air Quality Management: Air Quality Management, Statistics, Local Government, Environmental Policy odağı Air Pollution Modelling and Control ile en tutarlı eşleşiyor. İkinci incelemedeki Environmental Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14145",
+    "selected_l3_id": 1772,
+    "confidence": "high",
+    "embedding_rank": 17,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Diverse Cultural Media Analysis: Smart Refrigerator, IoT, PDCA Cycle, Inventory Management odağı Embedded Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Electronics, Sensors and Digital Hardware (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14084",
+    "selected_l3_id": 1389,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Methodology and Impact of Social Science Research: Case Study, Qualitative Research, Meta-Analysis, Small and Medium Enterprises odağı Sociological Methodology and Research Methods ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T12942",
+    "selected_l3_id": 669,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Cultural Studies and Postmodernism: Media, Technology, Society, Artificial Intelligence odağı New Media ile en tutarlı eşleşiyor. İkinci incelemedeki Communication and Media Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14422",
+    "selected_l3_id": 1388,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Sociology, Governance, and Technology: Discourse Analysis, Social Sciences, Qualitative Research, Quantitative Research odağı Qualitative Methods in Sociology ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14218",
+    "selected_l3_id": 1236,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Engineering Education and Global Impact: Sustainable Development, Social Change, Engineering Education, Climate Change odağı Poverty, Inclusivity and Wellbeing ile en tutarlı eşleşiyor. İkinci incelemedeki Development Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14130",
+    "selected_l3_id": 2277,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Healthcare, Law, Governance, and Management Studies: Health Care Systems, Human Rights, Marketing Strategy, Social Deprivation odağı Health Systems ile en tutarlı eşleşiyor. İkinci incelemedeki Health Services and Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14340",
+    "selected_l3_id": 1357,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Islamic Social Reporting: Social Communication, Sustainable Development, Education, Corporate Social Responsibility odağı Sociology of Religion ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13853",
+    "selected_l3_id": 728,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Teacher Education and Assessments: Performance Assessment, Teacher Preparation, edTPA, Student Learning odağı Supervision in Education ile en tutarlı eşleşiyor. İkinci incelemedeki Educational Administration, Supervision, Planning and Economics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13647",
+    "selected_l3_id": 14,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "AI and Big Data Applications: Artificial Intelligence, Internet of Things, Data Mining, Deep Learning odağı Information Systems For Sustainable Development and The Public Good ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14000",
+    "selected_l3_id": 643,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Cultural, Social, and Media Studies: Media, Society, Culture, Identity odağı Media Studies ile en tutarlı eşleşiyor. İkinci incelemedeki Communication and Media Studies (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13610",
+    "selected_l3_id": 990,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Society, Economy, and Ethics Research: Ethics, Globalization, Cultural Studies, Neoliberalism odağı Applied Ethics ile en tutarlı eşleşiyor. İkinci incelemedeki Applied Philosophy (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13606",
+    "selected_l3_id": 583,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Umberto Eco and Semiotics: Semiotics, Interdisciplinary, Knowledge Representation, Cultural Studies odağı Textlinguistics ile en tutarlı eşleşiyor. İkinci incelemedeki Linguistics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13741",
+    "selected_l3_id": 1163,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Cross-Cultural and Social Analysis: Social Science, Cultural Analysis, Ethnographic Research, Rural Development odağı Cultural Anthropology ile en tutarlı eşleşiyor. İkinci incelemedeki Anthropology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14456",
+    "selected_l3_id": 1657,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Blasting Impact and Analysis: Disaster Management, Infrastructure Development, Geological Prediction, Risk Assessment odağı Building Construction Management and Project Planning ile en tutarlı eşleşiyor. İkinci incelemedeki Building (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13524",
+    "selected_l3_id": 2216,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Venezuelan Migration and Society: Venezuela, crisis, public health, migration odağı Health Equity ile en tutarlı eşleşiyor. İkinci incelemedeki Public Health (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13982",
+    "selected_l3_id": 1381,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Social Movements and Cultural Identity: Race, Power, Social Change, Racism odağı Political Sociology ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13387",
+    "selected_l3_id": 916,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Politics, Economics, and Education Policy: economic policy, public finance, taxation, labor market odağı Public Economics - Taxation and Revenue ile en tutarlı eşleşiyor. İkinci incelemedeki Applied Economics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13311",
+    "selected_l3_id": 1374,
+    "confidence": "high",
+    "embedding_rank": 10,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Sociology and Cultural Identity Studies: Ideology, Knowledge Production, Leadership, Education odağı Sociology of Culture ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14098",
+    "selected_l3_id": 1761,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Energy Efficiency in Computing: Power Consumption, Server Selection Algorithms, Fog Computing, Energy-Efficient Models odağı Digital Processor Architectures ile en tutarlı eşleşiyor. İkinci incelemedeki Electronics, Sensors and Digital Hardware (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13968",
+    "selected_l3_id": 2139,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Contemporary Cultural and Social Studies: Psychoanalysis, Politics, Social Movements, Postcolonialism odağı Political Psychology ile en tutarlı eşleşiyor. İkinci incelemedeki Social and Personality Psychology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13994",
+    "selected_l3_id": 1382,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "The Impact of Diversity and Innovation on Society: Diversity, Innovation, Higher Education, Fourth Industrial Revolution odağı Social Change ile en tutarlı eşleşiyor. İkinci incelemedeki Sociology (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13797",
+    "selected_l3_id": 1515,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Probabilistic Statistics in Medicine: Statistics, Data Analysis, Probability, Experimental Design odağı Probability Theory ile en tutarlı eşleşiyor. İkinci incelemedeki Statistics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13755",
+    "selected_l3_id": 1172,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Global socioeconomic and cultural dynamics: Global Development, Policy Analysis, Economic Growth, Sustainable Development odağı Development Geography ile en tutarlı eşleşiyor. İkinci incelemedeki Human Geography (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13975",
+    "selected_l3_id": 1783,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Energy, Economy, and Technology Trends: Energy Internet, Smart Products, Industrial Revolution, Sustainability odağı Energy ile en tutarlı eşleşiyor. İkinci incelemedeki Energy Systems Engineering (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13880",
+    "selected_l3_id": 1517,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Innovative Education Methods and Tools: Convenience Sampling, Purposive Sampling, Selection Bias, Internet-based Study odağı Theory of Sampling ile en tutarlı eşleşiyor. İkinci incelemedeki Statistics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T13676",
+    "selected_l3_id": 4,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Educational and Technological Research: Big Data, Machine Learning, Education, Learning Analytics odağı Information Systems Education ile en tutarlı eşleşiyor. İkinci incelemedeki Information Systems (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  },
+  {
+    "topic_id": "T14352",
+    "selected_l3_id": 922,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-013-final",
+    "reason": "Globalization and Economic Impact: Globalization, Economic Development, International Relations, Science and Technology Policy odağı Sustainable Development ile en tutarlı eşleşiyor. İkinci incelemedeki Applied Economics (Other) alternatifi daha dar/farklı bir ekseni vurguluyor; seçilen kapsam konu kümesinin baskın yönünü daha doğrudan karşılıyor."
+  }
+]

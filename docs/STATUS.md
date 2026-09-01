@@ -144,6 +144,59 @@ Plan (kullanıcıyla konuşuldu, henüz uygulanmadı):
   ilerlenecek, sadece düşük güvenli/sınırda kalan bir örneklem elle
   kontrol edilecek. Kesin eşik/örnekleme yöntemi henüz kararlaştırılmadı.
 
+### 4.1 L3 çalışması checkpoint — 2026-08-31
+
+Kullanıcı kararıyla yukarıdaki örneklemli/çoğunlukla otomatik plan terk
+edildi: bu katman kritik olduğu için **4516 topic'in tamamı**, kendi L2'sinin
+tam L3 aday listesi görülerek tek tek anlamsal incelemeden geçirilecek.
+Gömlem yalnızca aday sıralama sinyalidir; nihai kararı otomatik vermez.
+
+- `ukod_koprusu/build_l3_candidates.py` eklendi. Her topic için kesinleşmiş
+  L2, `(Diğer)` hariç bütün spesifik L3 çocukları, E5-base skorları ve
+  `(Diğer)` fallback'i üretiliyor.
+- Üretilen `ukod_koprusu/l3_adaylari_gomlem.json`: 4516/4516 benzersiz
+  topic, 2627 spesifik L3, topic'lerin kullandığı 179 L2. Aday sayısı topic
+  başına 2–61, medyan 14. `(Diğer)` semantik sıralamaya katılmıyor.
+- İlk tur kararları `ukod_koprusu/l3_review_batches/review_*.json`
+  partilerinde tutuluyor. Şema ve inceleme kuralları aynı klasördeki
+  `README.md` dosyasında.
+- **Checkpoint: kaynak `records[0:1450]` tamamlandı ve doğrulandı.** Toplam
+  1450/4516 kayıt, 16 parti: 1135 high, 312 medium, 3 low; 337 `(Diğer)`;
+  499 gömlem top-1 dışı spesifik seçim.
+- Devam noktası: **`records[1450:1550]`**. Yeni parti başlatmadan önce
+  kullanıcıdan devam komutu bekleniyor.
+- `ukod_koprusu/validate_l3_reviews.py` mevcut partileri kaynak adaylara
+  karşı doğruluyor. `build_l3_bridge.py`, 4516 inceleme tamamlanmadan nihai
+  köprü yazmayı reddediyor.
+- İlk tur tamamlandıktan sonra `build_l3_second_review_queue.py`; bütün
+  `(Diğer)`, medium/low, gömlem top-1 dışı kararlar ile her L2'den yaklaşık
+  %10 yüksek-güven denetim örneğini bağımsız ikinci tura çıkaracak.
+- Henüz canlı köprüye bağlanmadı; `bridge/ukod_lookup.py` hâlâ mevcut L2
+  köprüsünü kullanıyor. Eski/devre dışı L3 dosyaları kullanılmadı.
+
+### 4.2 L3 tamamlandı — 2026-09-01
+
+UKOD L3 çalışması üç aşamalı inceleme ile tamamlandı ve canlı köprüye
+bağlandı:
+
+- İlk tur: 4516/4516 topic, kendi L2'sinin tam L3 aday havuzu üzerinden
+  incelendi.
+- Kör ikinci tur: `(Diğer)`, medium/low güven, gömlem top-1 dışı kararlar
+  ve L2-katmanlı denetim örnekleri olmak üzere 3095/3095 kayıt bağımsız
+  incelendi. İlk turla 1743 karar aynı kaldı; 1352 ayrışma oluştu.
+- Üçüncü tur (adjudication): 1352/1352 ayrışma, iki kararın gerekçeleri ve
+  tam aday listesi görülerek nihai seçime bağlandı.
+- Nihai çıktı: `data/processed/ukod_bridge_level3_reviewed.json` — 4516
+  topic; 1421 yalnız ilk tur, 1743 ilk+ikinci tur uzlaşısı, 1352
+  adjudication kararı; 1230 `(Diğer)` yaprağı.
+- `bridge/ukod_lookup.py` bu dosya varsa varsayılan olarak L3 yaprağını
+  döndürür. Nihai dosya yoksa veya `duzeltmeleri_uygula=False` verilirse
+  önceki L2 taban köprüsüne geri düşer.
+- `tests/test_ukod_l3_bridge.py` eklendi; test paketi **28 passed**.
+- `l3_review_batches/invalid_review_028`–`031` dosyaları denetimde
+  reddedilen ara çıktılardır; `review_*.json` deseniyle yüklenmez ve nihai
+  köprüde kullanılmaz.
+
 ---
 
 ## 5. Bilinmesi gerekenler / dikkat noktaları

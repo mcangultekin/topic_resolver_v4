@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13380",
+    "selected_l3_id": 2095,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Sound Studies and Aurality odağı bağımsız yeniden değerlendirildi; Bilişsel ve Hesaplamalı Psikoloji (Diğer), ilk 2088 ile ikinci 2095 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12508",
+    "selected_l3_id": 1563,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Functional Equations Stability Results odağı bağımsız yeniden değerlendirildi; Yaklaşım Teorisi ve Asimptotik Yöntemler, ilk 1563 ile ikinci 1564 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12997",
+    "selected_l3_id": 2148,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Outdoor and Experiential Education odağı bağımsız yeniden değerlendirildi; Sosyal ve Kişilik Psikolojisi (Diğer), ilk 2148 ile ikinci 2142 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13354",
+    "selected_l3_id": 267,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Genetics and Physical Performance odağı bağımsız yeniden değerlendirildi; Genomik, ilk 267 ile ikinci 274 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13980",
+    "selected_l3_id": 304,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Alexander von Humboldt Studies odağı bağımsız yeniden değerlendirildi; Mikrobiyoloji (Diğer), ilk 304 ile ikinci 300 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13299",
+    "selected_l3_id": 731,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Educational Leadership and Administration odağı bağımsız yeniden değerlendirildi; Eğitimde Liderlik, ilk 731 ile ikinci 727 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13765",
+    "selected_l3_id": 1389,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Social Science and Policy Research odağı bağımsız yeniden değerlendirildi; Sosyolojik Metodoloji ve Araştırma Yöntemleri, ilk 1389 ile ikinci 1388 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13588",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Regional resilience and development odağı bağımsız yeniden değerlendirildi; Uygulamalı Ekonomi (Diğer), ilk 920 ile ikinci 928 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12387",
+    "selected_l3_id": 407,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Galectins and Cancer Biology odağı bağımsız yeniden değerlendirildi; Tümör İmmünolojisi, ilk 407 ile ikinci 408 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12707",
+    "selected_l3_id": 1780,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Vehicle License Plate Recognition odağı bağımsız yeniden değerlendirildi; Elektronik, Sensörler ve Dijital Donanım (Diğer), ilk 1780 ile ikinci 1778 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14294",
+    "selected_l3_id": 928,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Impulse Buying and Technology Impacts odağı bağımsız yeniden değerlendirildi; Uygulamalı Ekonomi (Diğer), ilk 918 ile ikinci 928 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12846",
+    "selected_l3_id": 2209,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ginkgo biloba and Cashew Applications odağı bağımsız yeniden değerlendirildi; Fitoterapi, ilk 2209 ile ikinci 2210 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12007",
+    "selected_l3_id": 2056,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Plasma and Flow Control in Aerodynamics odağı bağımsız yeniden değerlendirildi; Uzay Mühendisliği (Diğer), ilk 2056 ile ikinci 2052 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12980",
+    "selected_l3_id": 2125,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Family Caregiving in Mental Illness odağı bağımsız yeniden değerlendirildi; Klinik ve Sağlık Psikolojisi (Diğer), ilk 2119 ile ikinci 2125 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12684",
+    "selected_l3_id": 2125,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Stuttering Research and Treatment odağı bağımsız yeniden değerlendirildi; Klinik ve Sağlık Psikolojisi (Diğer), ilk 2119 ile ikinci 2125 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13718",
+    "selected_l3_id": 643,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Media Influence and Politics odağı bağımsız yeniden değerlendirildi; Basın Çalışmaları, ilk 654 ile ikinci 643 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13790",
+    "selected_l3_id": 1927,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Waste Management and Environmental Impact odağı bağımsız yeniden değerlendirildi; Makine Mühendisliği (Diğer), ilk 1913 ile ikinci 1927 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12808",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ferroelectric and Negative Capacitance Devices odağı bağımsız yeniden değerlendirildi; Elektrik Mühendisliği (Diğer), ilk 1748 ile ikinci 1757 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12088",
+    "selected_l3_id": 1314,
+    "confidence": "medium",
+    "embedding_rank": 14,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Intergenerational and Educational Inequality Studies odağı bağımsız yeniden değerlendirildi; Sosyal Adalet, ilk 1314 ile ikinci 1323 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12474",
+    "selected_l3_id": 827,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Education Discipline and Inequality odağı bağımsız yeniden değerlendirildi; Eğitim Politikası, ilk 827 ile ikinci 829 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T11498",
+    "selected_l3_id": 1795,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Security in Wireless Sensor Networks odağı bağımsız yeniden değerlendirildi; Ağ Mühendisliği, ilk 1795 ile ikinci 1798 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12814",
+    "selected_l3_id": 155,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Gaussian Processes and Bayesian Inference odağı bağımsız yeniden değerlendirildi; Modelleme ve Simülasyon, ilk 155 ile ikinci 160 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14207",
+    "selected_l3_id": 820,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Higher Education Practises and Engagement odağı bağımsız yeniden değerlendirildi; Yükseköğretimde Program Geliştirme ve Yeterlilikler, ilk 820 ile ikinci 824 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13378",
+    "selected_l3_id": 3048,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Agricultural Development and Policies odağı bağımsız yeniden değerlendirildi; Tarla Bitkileri Yetiştirme ve Islahı (Diğer), ilk 3034 ile ikinci 3048 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14206",
+    "selected_l3_id": 1105,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Animal Law and Welfare odağı bağımsız yeniden değerlendirildi; Hukuk (Diğer), ilk 1094 ile ikinci 1105 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T11504",
+    "selected_l3_id": 1803,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Advanced Authentication Protocols Security odağı bağımsız yeniden değerlendirildi; İletişim Mühendisliği (Diğer), ilk 1802 ile ikinci 1803 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13371",
+    "selected_l3_id": 2056,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Military Defense Systems Analysis odağı bağımsız yeniden değerlendirildi; Uzay Mühendisliği (Diğer), ilk 2055 ile ikinci 2056 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14097",
+    "selected_l3_id": 769,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Chemistry Education and Research odağı bağımsız yeniden değerlendirildi; Kimya Eğitimi, ilk 769 ile ikinci 771 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13576",
+    "selected_l3_id": 2524,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Cyprus History, Politics, Society odağı bağımsız yeniden değerlendirildi; Tarihsel Çalışmalar (Diğer), ilk 2515 ile ikinci 2524 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12210",
+    "selected_l3_id": 1268,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Policy Transfer and Learning odağı bağımsız yeniden değerlendirildi; Kamu Politikası, ilk 1268 ile ikinci 1279 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13767",
+    "selected_l3_id": 392,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Leech Biology and Applications odağı bağımsız yeniden değerlendirildi; Eczacılık ve İlaç Bilimleri (Diğer), ilk 379 ile ikinci 392 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14177",
+    "selected_l3_id": 536,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Water Resources and Management odağı bağımsız yeniden değerlendirildi; Ekolojik Uygulamalar (Diğer), ilk 533 ile ikinci 536 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13039",
+    "selected_l3_id": 1467,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Magnesium Oxide Properties and Applications odağı bağımsız yeniden değerlendirildi; İnorganik Malzemeler, ilk 1467 ile ikinci 1469 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13959",
+    "selected_l3_id": 670,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Swearing, Euphemism, Multilingualism odağı bağımsız yeniden değerlendirildi; İletişim ve Medya Çalışmaları (Diğer), ilk 658 ile ikinci 670 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13419",
+    "selected_l3_id": 2120,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ego Development and Educational Practices odağı bağımsız yeniden değerlendirildi; Psikolojik danışmanlık, ilk 2120 ile ikinci 2125 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13132",
+    "selected_l3_id": 1725,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Hydropower, Displacement, Environmental Impact odağı bağımsız yeniden değerlendirildi; Çevre Mühendisliği (Diğer), ilk 1720 ile ikinci 1725 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14344",
+    "selected_l3_id": 494,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Pathogenesis and Treatment of Hiccups odağı bağımsız yeniden değerlendirildi; Sistem Fizyolojisi, ilk 494 ile ikinci 491 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12793",
+    "selected_l3_id": 211,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Caveolin-1 and cellular processes odağı bağımsız yeniden değerlendirildi; Reseptörler ve Membran Biyolojisi, ilk 211 ile ikinci 208 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13878",
+    "selected_l3_id": 331,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Case Reports on Hematomas odağı bağımsız yeniden değerlendirildi; Cerrahi (Diğer), ilk 323 ile ikinci 331 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12122",
+    "selected_l3_id": 1760,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Physical Unclonable Functions (PUFs) and Hardware Security odağı bağımsız yeniden değerlendirildi; Dijital Elektronik Cihazlar, ilk 1760 ile ikinci 1761 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13258",
+    "selected_l3_id": 472,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Williams Syndrome Research odağı bağımsız yeniden değerlendirildi; Sinirbilim (Diğer), ilk 468 ile ikinci 472 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14360",
+    "selected_l3_id": 379,
+    "confidence": "high",
+    "embedding_rank": 9,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Psidium guajava Extracts and Applications odağı bağımsız yeniden değerlendirildi; Farmakognozi, ilk 379 ile ikinci 381 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12628",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Polymer Foaming and Composites odağı bağımsız yeniden değerlendirildi; Malzemelerin Fiziksel Özellikleri, ilk 1469 ile ikinci 1468 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14373",
+    "selected_l3_id": 2717,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Securities Regulation and Market Practices odağı bağımsız yeniden değerlendirildi; Pazarlama (Diğer), ilk 2705 ile ikinci 2717 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13441",
+    "selected_l3_id": 2494,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ottoman Empire History and Society odağı bağımsız yeniden değerlendirildi; Osmanlı Sosyoekonomik Tarihi, ilk 2494 ile ikinci 2496 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13563",
+    "selected_l3_id": 545,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Chemical Analysis and Environmental Impact odağı bağımsız yeniden değerlendirildi; Su Kalitesi ve Su Kirliliği, ilk 545 ile ikinci 543 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12155",
+    "selected_l3_id": 1755,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Microwave Dielectric Ceramics Synthesis odağı bağımsız yeniden değerlendirildi; Mühendislik Elektromanyetiği, ilk 1755 ile ikinci 1757 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14350",
+    "selected_l3_id": 1405,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Innovation, Sustainability, Human-Machine Systems odağı bağımsız yeniden değerlendirildi; Sosyoloji (Diğer), ilk 1353 ile ikinci 1350 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14304",
+    "selected_l3_id": 1927,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Transport Systems and Technology odağı bağımsız yeniden değerlendirildi; Makine Mühendisliği (Diğer), ilk 1923 ile ikinci 1927 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13991",
+    "selected_l3_id": 467,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Nuclear Receptors and Signaling odağı bağımsız yeniden değerlendirildi; Hücresel Sinir Sistemi, ilk 467 ile ikinci 469 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12101",
+    "selected_l3_id": 2046,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Advanced Bandit Algorithms Research odağı bağımsız yeniden değerlendirildi; Üretim ve Endüstri Mühendisliği (Diğer), ilk 2041 ile ikinci 2046 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12933",
+    "selected_l3_id": 2733,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Franchising Strategies and Performance odağı bağımsız yeniden değerlendirildi; Organizasyon ve Yönetim Teorisi, ilk 2733 ile ikinci 2739 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13661",
+    "selected_l3_id": 3098,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Reformed Theology and Governance odağı bağımsız yeniden değerlendirildi; Dini Araştırmalar (Diğer), ilk 3095 ile ikinci 3098 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12269",
+    "selected_l3_id": 2179,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Effects of Vibration on Health odağı bağımsız yeniden değerlendirildi; Egzersiz Fizyolojisi, ilk 2179 ile ikinci 2185 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T11931",
+    "selected_l3_id": 382,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Organoselenium and organotellurium chemistry odağı bağımsız yeniden değerlendirildi; Farmasotik Kimya, ilk 382 ile ikinci 391 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14150",
+    "selected_l3_id": 237,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Biochemical and biochemical processes odağı bağımsız yeniden değerlendirildi; Biyokataliz ve Enzim Teknolojisi, ilk 237 ile ikinci 240 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12326",
+    "selected_l3_id": 1780,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Network Packet Processing and Optimization odağı bağımsız yeniden değerlendirildi; Elektronik, Sensörler ve Dijital Donanım (Diğer), ilk 1780 ile ikinci 1761 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13309",
+    "selected_l3_id": 1508,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Reliability and Agreement in Measurement odağı bağımsız yeniden değerlendirildi; İstatistiksel Analiz, ilk 1508 ile ikinci 1520 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12452",
+    "selected_l3_id": 1757,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Electrowetting and Microfluidic Technologies odağı bağımsız yeniden değerlendirildi; Elektrik Mühendisliği (Diğer), ilk 1755 ile ikinci 1757 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13264",
+    "selected_l3_id": 966,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Walter Benjamin Studies Compilation odağı bağımsız yeniden değerlendirildi; 20. Yüzyıl Felsefesi, ilk 966 ile ikinci 974 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13461",
+    "selected_l3_id": 685,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Vladimir Nabokov Literary Studies odağı bağımsız yeniden değerlendirildi; Ulus ve Bölgenin Kültürel Çalışmaları, ilk 685 ile ikinci 678 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13748",
+    "selected_l3_id": 1803,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Advanced Statistical Modeling Techniques odağı bağımsız yeniden değerlendirildi; İletişim Mühendisliği (Diğer), ilk 1803 ile ikinci 1802 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13403",
+    "selected_l3_id": 824,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Higher Education in Latin America odağı bağımsız yeniden değerlendirildi; Yükseköğretim Çalışmaları (Diğer), ilk 818 ile ikinci 824 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13087",
+    "selected_l3_id": 973,
+    "confidence": "high",
+    "embedding_rank": 14,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Simone de Beauvoir and Sartre odağı bağımsız yeniden değerlendirildi; Kıta Felsefesi, ilk 973 ile ikinci 966 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14188",
+    "selected_l3_id": 1105,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Latin American Legal and Economic Studies odağı bağımsız yeniden değerlendirildi; Hukuk (Diğer), ilk 1089 ile ikinci 1105 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13906",
+    "selected_l3_id": 1322,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Social Issues and Policies odağı bağımsız yeniden değerlendirildi; Sosyal Refah Politikaları, ilk 1322 ile ikinci 1314 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13397",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Hallucinations in medical conditions odağı bağımsız yeniden değerlendirildi; Nöroloji ve Nöromüsküler Hastalıklar, ilk 469 ile ikinci 465 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13985",
+    "selected_l3_id": 2745,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Enterprise Management and Information Systems odağı bağımsız yeniden değerlendirildi; Strateji, Yönetim ve Örgütsel Davranış (Diğer), ilk 2723 ile ikinci 2745 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13250",
+    "selected_l3_id": 641,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Semiotics and Representation Studies odağı bağımsız yeniden değerlendirildi; Edebi Çalışmalar (Diğer), ilk 641 ile ikinci 626 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13054",
+    "selected_l3_id": 3014,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Agricultural and Financial Auditing odağı bağımsız yeniden değerlendirildi; Tarım, Arazi ve Çiftlik Yönetimi (Diğer), ilk 3014 ile ikinci 3006 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13826",
+    "selected_l3_id": 1237,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Bangladesh Politics, Society, and Development odağı bağımsız yeniden değerlendirildi; Gelişme Çalışmaları (Diğer), ilk 1234 ile ikinci 1237 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13893",
+    "selected_l3_id": 520,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Sustainable Development and Policies odağı bağımsız yeniden değerlendirildi; Çevre Yönetimi (Diğer), ilk 517 ile ikinci 520 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13197",
+    "selected_l3_id": 173,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Spreadsheets and End-User Computing odağı bağımsız yeniden değerlendirildi; Yazılım Mühendisliği (Diğer), ilk 169 ile ikinci 173 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13082",
+    "selected_l3_id": 520,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Water and Land Management odağı bağımsız yeniden değerlendirildi; Çevre Yönetimi (Diğer), ilk 517 ile ikinci 520 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13833",
+    "selected_l3_id": 1484,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ferrocene Chemistry and Applications odağı bağımsız yeniden değerlendirildi; Organik Kimya (Diğer), ilk 1484 ile ikinci 1481 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12662",
+    "selected_l3_id": 2745,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Digitalization and Economic Development in Agriculture odağı bağımsız yeniden değerlendirildi; Strateji, Yönetim ve Örgütsel Davranış (Diğer), ilk 2740 ile ikinci 2745 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14224",
+    "selected_l3_id": 1793,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Oil, Gas, and Environmental Issues odağı bağımsız yeniden değerlendirildi; Enerji Sistemleri Mühendisliği (Diğer), ilk 1783 ile ikinci 1793 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13789",
+    "selected_l3_id": 732,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Global Education Systems and Policies odağı bağımsız yeniden değerlendirildi; Eğitim Yönetimi, Teftişi, Planlaması ve Ekonomisi (Diğer), ilk 729 ile ikinci 732 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13862",
+    "selected_l3_id": 1954,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Soil, Finite Element Methods odağı bağımsız yeniden değerlendirildi; Malzeme Mühendisliği (Diğer), ilk 1954 ile ikinci 1937 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13549",
+    "selected_l3_id": 1342,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Minority Rights and Languages odağı bağımsız yeniden değerlendirildi; Sosyal ve Kültürel Antropoloji (Diğer), ilk 1342 ile ikinci 1338 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13218",
+    "selected_l3_id": 3041,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Sesame and Sesamin Research odağı bağımsız yeniden değerlendirildi; Tahıllar ve Yemeklik Tane Baklagiller, ilk 3041 ile ikinci 3037 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13825",
+    "selected_l3_id": 913,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Economic Policies and Impacts odağı bağımsız yeniden değerlendirildi; Kamu Ekonomisi, ilk 913 ile ikinci 916 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13981",
+    "selected_l3_id": 833,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Violence, Education, and Gender Studies odağı bağımsız yeniden değerlendirildi; Eğitim Üzerine Çalışmalar (Diğer), ilk 833 ile ikinci 831 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12879",
+    "selected_l3_id": 1800,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Distributed Sensor Networks and Detection Algorithms odağı bağımsız yeniden değerlendirildi; Sinyal İşleme, ilk 1800 ile ikinci 1798 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13791",
+    "selected_l3_id": 3079,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Veterinary medicine and infectious diseases odağı bağımsız yeniden değerlendirildi; Veteriner Mikrobiyolojisi, ilk 3079 ile ikinci 3067 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13732",
+    "selected_l3_id": 1627,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Aerospace, Electronics, Mathematical Modeling odağı bağımsız yeniden değerlendirildi; Peyzaj Mimarlığı (Diğer), ilk 1627 ile ikinci 1621 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13921",
+    "selected_l3_id": 381,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Biological Stains and Phytochemicals odağı bağımsız yeniden değerlendirildi; Farmasotik Botanik, ilk 381 ile ikinci 379 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13581",
+    "selected_l3_id": 1342,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin New Caledonia Indigenous Studies odağı bağımsız yeniden değerlendirildi; Sosyal ve Kültürel Antropoloji (Diğer), ilk 1342 ile ikinci 1338 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13777",
+    "selected_l3_id": 2148,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Cognitive and psychological constructs research odağı bağımsız yeniden değerlendirildi; Sosyal ve Kişilik Psikolojisi (Diğer), ilk 2140 ile ikinci 2148 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14269",
+    "selected_l3_id": 3014,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Food Security and Socioeconomic Dynamics odağı bağımsız yeniden değerlendirildi; Tarım, Arazi ve Çiftlik Yönetimi (Diğer), ilk 3006 ile ikinci 3014 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14187",
+    "selected_l3_id": 16,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Varied Academic Research Topics odağı bağımsız yeniden değerlendirildi; Bilgi Sistemleri (Diğer), ilk 16 ile ikinci 13 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13505",
+    "selected_l3_id": 392,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Apelin-related biomedical research odağı bağımsız yeniden değerlendirildi; Eczacılık ve İlaç Bilimleri (Diğer), ilk 389 ile ikinci 392 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12299",
+    "selected_l3_id": 1474,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Radiation Shielding Materials Analysis odağı bağımsız yeniden değerlendirildi; Nükleer Kimya, ilk 1474 ile ikinci 1469 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13247",
+    "selected_l3_id": 1187,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Local Governance and Planning odağı bağımsız yeniden değerlendirildi; Beşeri Coğrafya (Diğer), ilk 1179 ile ikinci 1187 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13757",
+    "selected_l3_id": 961,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Graphic Design and Typography odağı bağımsız yeniden değerlendirildi; Sistematik Felsefe (Diğer), ilk 961 ile ikinci 941 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13288",
+    "selected_l3_id": 3014,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Banking, Crisis Management, COVID-19 Impact odağı bağımsız yeniden değerlendirildi; Tarım, Arazi ve Çiftlik Yönetimi (Diğer), ilk 3014 ile ikinci 3006 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13722",
+    "selected_l3_id": 1698,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Ergonomics and Human Factors odağı bağımsız yeniden değerlendirildi; Biyomedikal Mühendisliği (Diğer), ilk 1698 ile ikinci 1690 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T13858",
+    "selected_l3_id": 1996,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Technical Engine Diagnostics and Monitoring odağı bağımsız yeniden değerlendirildi; İçten Yanmalı Motorlar, ilk 1996 ile ikinci 2003 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T12177",
+    "selected_l3_id": 2046,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Resource-Constrained Project Scheduling odağı bağımsız yeniden değerlendirildi; Üretim ve Endüstri Mühendisliği (Diğer), ilk 2044 ile ikinci 2046 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  },
+  {
+    "topic_id": "T14209",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-adjudication-011",
+    "reason": "Kümenin Public health and occupational medicine odağı bağımsız yeniden değerlendirildi; Halk Sağlığı (Diğer), ilk 2221 ile ikinci 2216 seçenekleri arasından aday havuzuyla en uyumlu bulundu."
+  }
+]

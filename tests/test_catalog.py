@@ -18,8 +18,8 @@ def test_topic_ids_are_short_form():
 
 def test_ukod_levels_match_the_published_taxonomy():
     taxonomy = load_taxonomy()
-    assert len(taxonomy) == 3109
-    assert len(taxonomy.leaves()) == 2856
+    assert len(taxonomy) == 3110
+    assert len(taxonomy.leaves()) == 2857
 
 
 def test_ukod_paths_reach_the_root():

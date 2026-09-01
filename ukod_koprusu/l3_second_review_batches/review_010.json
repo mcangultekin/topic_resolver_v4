@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T10481",
+    "selected_l3_id": 45,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Computer Graphics and Visualization Techniques: en uygun kapsam Computer Graphics olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13270",
+    "selected_l3_id": 16,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "QR Code Applications and Technologies: en uygun kapsam Information Systems (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12931",
+    "selected_l3_id": 760,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Educational Methods and Outcomes: en uygun kapsam Curriculum and Instration (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13106",
+    "selected_l3_id": 472,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Neuroscience, Education and Cognitive Function: en uygun kapsam Neurosciences (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10738",
+    "selected_l3_id": 679,
+    "confidence": "medium",
+    "embedding_rank": 14,
+    "reviewer": "l3_second_010",
+    "reason": "Posthumanist Ethics and Activism: en uygun kapsam Cultural Theory olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10326",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Indoor and Outdoor Localization Technologies: en uygun kapsam Electrical Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10288",
+    "selected_l3_id": 1557,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Fractional Differential Equations Solutions: en uygun kapsam Mathematical Methods and Special Functions olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14169",
+    "selected_l3_id": 548,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Public Health and Environmental Issues: en uygun kapsam Pollution and Contamination (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11097",
+    "selected_l3_id": 2125,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Cerebral Palsy and Movement Disorders: en uygun kapsam Clinical and Health Psychology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10424",
+    "selected_l3_id": 1750,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_010",
+    "reason": "Electric Power System Optimization: en uygun kapsam Electrical Energy Transmission, Networks and Systems olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12379",
+    "selected_l3_id": 455,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_010",
+    "reason": "Cancer Diagnosis and Treatment: en uygun kapsam Cancer Diagnosis olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10339",
+    "selected_l3_id": 1670,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Advanced Numerical Methods in Computational Mathematics: en uygun kapsam Computational Methods in Fluid Flow, Heat and Mass Transfer (Incl. Computational Fluid Dynamics) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14028",
+    "selected_l3_id": 390,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "l3_second_010",
+    "reason": "Healthcare and Venom Research: en uygun kapsam Medical Pharmacology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12019",
+    "selected_l3_id": 2056,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Calibration and Measurement Techniques: en uygun kapsam Aerospace Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12388",
+    "selected_l3_id": 218,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Identification and Quantification in Food: en uygun kapsam Biochemistry and Cell Biology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13392",
+    "selected_l3_id": 2588,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "History of Education in Spain: en uygun kapsam History of Specific Fields (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10730",
+    "selected_l3_id": 2116,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Language Development and Disorders: en uygun kapsam Developmental Psychology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10131",
+    "selected_l3_id": 1954,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Gold and Silver Nanoparticles Synthesis and Applications: en uygun kapsam Materials Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10412",
+    "selected_l3_id": 1685,
+    "confidence": "medium",
+    "embedding_rank": 6,
+    "reviewer": "l3_second_010",
+    "reason": "Microfluidic and Capillary Electrophoresis Applications: en uygun kapsam Biomedical Instrumentation olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13614",
+    "selected_l3_id": 1368,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_010",
+    "reason": "Social and Economic Solidarity: en uygun kapsam Economic Sociology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12180",
+    "selected_l3_id": 536,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Polar Research and Ecology: en uygun kapsam Ecological Applications (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11684",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Vibrio bacteria research studies: en uygun kapsam Medical Physiology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10367",
+    "selected_l3_id": 3014,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Agricultural Innovations and Practices: en uygun kapsam Agriculture, Land and Farm Management (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13564",
+    "selected_l3_id": 732,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Education and Public Policy: en uygun kapsam Educational Administration, Supervision, Planning and Economics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11176",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Radiation Therapy and Dosimetry: en uygun kapsam Clinical Sciences (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10297",
+    "selected_l3_id": 961,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Philosophical Ethics and Theory: en uygun kapsam Systematic Philosophy (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10053",
+    "selected_l3_id": 1422,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "International Relations and Foreign Policy: en uygun kapsam Politics in International Relations olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10674",
+    "selected_l3_id": 732,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "School Choice and Performance: en uygun kapsam Educational Administration, Supervision, Planning and Economics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11334",
+    "selected_l3_id": 2125,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Psychosomatic Disorders and Their Treatments: en uygun kapsam Clinical and Health Psychology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11540",
+    "selected_l3_id": 1198,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Gender, Feminism, and Media: en uygun kapsam Gender Studies (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14020",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Medical research and treatments: en uygun kapsam Surgery (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10513",
+    "selected_l3_id": 1468,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_010",
+    "reason": "Natural Fiber Reinforced Composites: en uygun kapsam Macromolecular Materials olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12834",
+    "selected_l3_id": 2911,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_010",
+    "reason": "Flowering Plant Growth and Cultivation: en uygun kapsam Pomology and Treatment olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12993",
+    "selected_l3_id": 2113,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Psychology of Development and Education: en uygun kapsam Learning Psychology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13491",
+    "selected_l3_id": 1405,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Social and Political Issues: en uygun kapsam Sociology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11037",
+    "selected_l3_id": 2204,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Fungal Infections and Studies: en uygun kapsam Epidemiology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11163",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Organ Donation and Transplantation: en uygun kapsam Public Health (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10692",
+    "selected_l3_id": 548,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Urban Green Space and Health: en uygun kapsam Pollution and Contamination (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10722",
+    "selected_l3_id": 1346,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Work-Family Balance Challenges: en uygun kapsam Sociology of Family and Relationships olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11420",
+    "selected_l3_id": 1187,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Geographies of human-animal interactions: en uygun kapsam Human Geography (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13844",
+    "selected_l3_id": 824,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Higher Education Learning Practices: en uygun kapsam Higher Education Studies (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12005",
+    "selected_l3_id": 495,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Spaceflight effects on biology: en uygun kapsam Medical Physiology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14357",
+    "selected_l3_id": 2357,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Architecture, Design, and Social History: en uygun kapsam Restoration and Conservation of Art Works (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11222",
+    "selected_l3_id": 1933,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_010",
+    "reason": "Magnetic Properties and Applications: en uygun kapsam Electronic, Optics and Magnetic Materials olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10888",
+    "selected_l3_id": 27,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Augmented-reality applications have no matching listed computer-vision specialty."
+  },
+  {
+    "topic_id": "T10779",
+    "selected_l3_id": 534,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Coastal wetland ecosystem dynamics: en uygun kapsam Landscape Ecology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13595",
+    "selected_l3_id": 686,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Archaeology and Cultural Heritage: en uygun kapsam Cultural Studies (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10046",
+    "selected_l3_id": 1880,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_010",
+    "reason": "Stability and Control of Uncertain Systems: en uygun kapsam Control Engineering olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11226",
+    "selected_l3_id": 3048,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Milk Quality and Mastitis in Dairy Cows: en uygun kapsam Field Crops and Pasture Production (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11512",
+    "selected_l3_id": 160,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Anomaly Detection Techniques and Applications: en uygun kapsam Artificial Intelligence (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11369",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Genetic factors in colorectal cancer: en uygun kapsam Clinical Sciences (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10345",
+    "selected_l3_id": 414,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Hematopoietic Stem Cell Transplantation: en uygun kapsam Cardiovascular Medicine and Haematology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10528",
+    "selected_l3_id": 2204,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Adipokines, Inflammation, and Metabolic Diseases: en uygun kapsam Epidemiology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12847",
+    "selected_l3_id": 2285,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Healthcare Systems and Challenges: en uygun kapsam Health Services and Systems (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10623",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Thin-Film Transistor Technologies: en uygun kapsam Electrical Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10313",
+    "selected_l3_id": 1954,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Surface Modification and Superhydrophobicity: en uygun kapsam Materials Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12124",
+    "selected_l3_id": 1780,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Engineering Education and Curriculum Development: en uygun kapsam Electronics, Sensors and Digital Hardware (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14437",
+    "selected_l3_id": 352,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Ethics and Legal Issues in Pediatric Healthcare: en uygun kapsam Paediatrics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11854",
+    "selected_l3_id": 1954,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Laser-induced spectroscopy and plasma: en uygun kapsam Materials Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10161",
+    "selected_l3_id": 1954,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Rock Mechanics and Modeling: en uygun kapsam Materials Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13691",
+    "selected_l3_id": 1793,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Energy, Environment, Agriculture Analysis: en uygun kapsam Energy Systems Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11385",
+    "selected_l3_id": 216,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Natural product bioactivities and synthesis: en uygun kapsam Cancer Biology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11324",
+    "selected_l3_id": 1050,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Spectroscopy Techniques in Biomedical and Chemical Research: en uygun kapsam Medical and Biological Physics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11381",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Infectious Diseases and Tuberculosis: en uygun kapsam Surgery (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12156",
+    "selected_l3_id": 1130,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "World Trade Organization Law: en uygun kapsam Commercial Law (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12557",
+    "selected_l3_id": 1460,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_010",
+    "reason": "Inorganic Chemistry and Materials: en uygun kapsam Solid State Chemistry olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10361",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Silicon Carbide Semiconductor Technologies: en uygun kapsam Electrical Engineering (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11783",
+    "selected_l3_id": 1300,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Turkey's Politics and Society: en uygun kapsam Political Science (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13118",
+    "selected_l3_id": 2121,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Psychological Treatments and Disorders: en uygun kapsam Psychotherapy Practise and Research olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12817",
+    "selected_l3_id": 390,
+    "confidence": "medium",
+    "embedding_rank": 9,
+    "reviewer": "l3_second_010",
+    "reason": "Pharmacological Effects of Natural Compounds: en uygun kapsam Medical Pharmacology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10389",
+    "selected_l3_id": 1475,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Polymer crystallization and properties: en uygun kapsam Polymerisation Mechanisms olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14444",
+    "selected_l3_id": 1791,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Power Systems and Renewable Energy: en uygun kapsam Renewable Energy Resources olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10138",
+    "selected_l3_id": 1802,
+    "confidence": "medium",
+    "embedding_rank": 6,
+    "reviewer": "l3_second_010",
+    "reason": "Network Traffic and Congestion Control: en uygun kapsam Data Communications olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11547",
+    "selected_l3_id": 463,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Sesquiterpenes and Asteraceae Studies: en uygun kapsam Oncology and Carcinogenesis (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14334",
+    "selected_l3_id": 928,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "HIV/AIDS Impact and Responses: en uygun kapsam Applied Economics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10448",
+    "selected_l3_id": 468,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_010",
+    "reason": "Memory and Neural Mechanisms: en uygun kapsam Central Nervous System olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14052",
+    "selected_l3_id": 1187,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Galician and Iberian cultural studies: en uygun kapsam Human Geography (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11415",
+    "selected_l3_id": 1067,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Noncommutative and Quantum Gravity Theories: en uygun kapsam Condensed Matter Physics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11288",
+    "selected_l3_id": 505,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Clostridium difficile and Clostridium perfringens research: en uygun kapsam Medical Microbiology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13051",
+    "selected_l3_id": 1387,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Qualitative Comparative Analysis Research: en uygun kapsam Quantitative Methods in Sociology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10057",
+    "selected_l3_id": 23,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Face and Expression Recognition: en uygun kapsam Pattern Recognition olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12257",
+    "selected_l3_id": 202,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_010",
+    "reason": "Bioactive natural compounds: en uygun kapsam Enzymes olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14348",
+    "selected_l3_id": 1346,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Marriage and Family Dynamics: en uygun kapsam Sociology of Family and Relationships olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13388",
+    "selected_l3_id": 530,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_010",
+    "reason": "Rangeland and Wildlife Management: en uygun kapsam Biosecurity Science and Invasive Species Ecology olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10705",
+    "selected_l3_id": 1922,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Additive Manufacturing Materials and Processes: en uygun kapsam Material Design and Behaviors olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13233",
+    "selected_l3_id": 2255,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Occupational Health and Safety Management: en uygun kapsam Allied Health and Rehabilitation Science (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10246",
+    "selected_l3_id": 1798,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_010",
+    "reason": "Mobile Ad Hoc Networks: en uygun kapsam Wireless Communication Systems and Technologies (Incl. Microwave and Millimetrewave) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11903",
+    "selected_l3_id": 2690,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Private Equity and Venture Capital: en uygun kapsam Accounting, Auditing and Accountability (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11344",
+    "selected_l3_id": 1665,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Traffic Prediction and Management Techniques: en uygun kapsam Building (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10489",
+    "selected_l3_id": 468,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_010",
+    "reason": "Regulation of Appetite and Obesity: en uygun kapsam Central Nervous System olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12897",
+    "selected_l3_id": 1915,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_010",
+    "reason": "Structural Analysis of Composite Materials: en uygun kapsam Solid Mechanics olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12701",
+    "selected_l3_id": 295,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Biological Control of Invasive Species: en uygun kapsam Zoology (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T10928",
+    "selected_l3_id": 1518,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Probabilistic and Robust Engineering Design: en uygun kapsam Risk Analysis olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11108",
+    "selected_l3_id": 520,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Municipal Solid Waste Management: en uygun kapsam Environmental Management (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12179",
+    "selected_l3_id": 2308,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Art Education and Development: en uygun kapsam Visual Arts (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11333",
+    "selected_l3_id": 2827,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Climate change and permafrost: en uygun kapsam Atmospheric Sciences (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T11043",
+    "selected_l3_id": 928,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Merger and Competition Analysis: en uygun kapsam Applied Economics (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T13946",
+    "selected_l3_id": 2252,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_010",
+    "reason": "Musculoskeletal Disorders and Rehabilitation: en uygun kapsam Rehabilitation olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T12013",
+    "selected_l3_id": 520,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Sustainable Development and Environmental Policy: en uygun kapsam Environmental Management (Other) olarak değerlendirildi."
+  },
+  {
+    "topic_id": "T14372",
+    "selected_l3_id": 520,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_second_010",
+    "reason": "Environmental and Biological Research in Conflict Zones: en uygun kapsam Environmental Management (Other) olarak değerlendirildi."
+  }
+]

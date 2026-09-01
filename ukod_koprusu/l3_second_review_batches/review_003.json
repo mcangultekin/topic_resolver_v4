@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T14002",
+    "selected_l3_id": 2308,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Sanat, teknoloji ve kültürel miras kesişimi aday görsel sanat uzmanlıklarından birine dar biçimde karşılık gelmiyor."
+  },
+  {
+    "topic_id": "T12912",
+    "selected_l3_id": 626,
+    "confidence": "high",
+    "embedding_rank": 9,
+    "reviewer": "l3_second_003",
+    "reason": "Shakespeare uyarlaması, ekran uyarlama kuramı ve eleştiri edebi teori odağındadır."
+  },
+  {
+    "topic_id": "T11657",
+    "selected_l3_id": 2357,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Dijital koruma ve arşiv bilimi, sanat eseri restorasyonunun listelenen alt dalları değildir."
+  },
+  {
+    "topic_id": "T10589",
+    "selected_l3_id": 762,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Erken çocukluk, okul hazırbulunuşluğu ve sınıf kalitesi doğrudan okul öncesi eğitim kapsamındadır."
+  },
+  {
+    "topic_id": "T10207",
+    "selected_l3_id": 212,
+    "confidence": "medium",
+    "embedding_rank": 9,
+    "reviewer": "l3_second_003",
+    "reason": "DNA temelli tasarım ve işlevsel biyomoleküler aygıtlar sentetik biyolojiyle en yakın örtüşür."
+  },
+  {
+    "topic_id": "T10280",
+    "selected_l3_id": 331,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Omuz patolojisi, artroplasti ve ortopedik rehabilitasyon mevcut cerrahi alt dallarında yer almıyor."
+  },
+  {
+    "topic_id": "T10400",
+    "selected_l3_id": 1795,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Ağ saldırı tespiti, DDoS savunması ve IoT ağ güvenliği ağ mühendisliğiyle doğrudan ilişkilidir."
+  },
+  {
+    "topic_id": "T10644",
+    "selected_l3_id": 2827,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Buzullar, kar örtüsü ve iklim etkileri aday atmosfer alt alanlarının hiçbirine özgü değildir."
+  },
+  {
+    "topic_id": "T14081",
+    "selected_l3_id": 581,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Yabancı dil öğretimi, edinim ve eğitim teknolojisi uygulamalı/eğitim dilbilimi kapsamındadır."
+  },
+  {
+    "topic_id": "T10378",
+    "selected_l3_id": 1049,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Klinik MR görüntüleme teknikleri doğrudan tıp fiziği kapsamındadır."
+  },
+  {
+    "topic_id": "T12495",
+    "selected_l3_id": 1748,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "CMOS ESD koruması ve devre tasarımı elektrik devreleri ve sistemleriyle en yakın eşleşir."
+  },
+  {
+    "topic_id": "T10171",
+    "selected_l3_id": 1698,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Lignoselülozik biyoetanol ve biyoyakıt üretimi biyomedikal mühendisliği alt alanlarının dışındadır."
+  },
+  {
+    "topic_id": "T12137",
+    "selected_l3_id": 928,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Parasal denge, varlık fiyatı ve likidite modelleri aday uygulamalı ekonomi uzmanlıklarına özgü değil."
+  },
+  {
+    "topic_id": "T12502",
+    "selected_l3_id": 1590,
+    "confidence": "medium",
+    "embedding_rank": 10,
+    "reviewer": "l3_second_003",
+    "reason": "Kentsel küçülme, yeniden kentleşme ve nüfus değişimi kentsel analiz ve geliştirme odağına en yakındır."
+  },
+  {
+    "topic_id": "T13070",
+    "selected_l3_id": 2430,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Kimlik, bellek siyaseti ve somut olmayan miras, arkeoloji adaylarındaki spesifik araştırma alanlarına sığmıyor."
+  },
+  {
+    "topic_id": "T13754",
+    "selected_l3_id": 2524,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Orta/Doğu Avrupa jeopolitiği, kimlik ve göç çoklu tarihsel uzmanlıklar arasında dağılmıştır."
+  },
+  {
+    "topic_id": "T11801",
+    "selected_l3_id": 1744,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Rezervuar yönetimi, kuyu yerleştirme ve petrol üretim tahmini deniz mühendisliği adaylarıyla örtüşmez."
+  },
+  {
+    "topic_id": "T13518",
+    "selected_l3_id": 1611,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Parametrik tasarım, dijital üretim ve yapay zekâ destekli mimari mimarlık/tasarımda bilgi teknolojileridir."
+  },
+  {
+    "topic_id": "T10163",
+    "selected_l3_id": 458,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Platin bazlı antikanser ilaçlar ve direnç mekanizmaları kemoterapinin doğrudan konusudur."
+  },
+  {
+    "topic_id": "T12755",
+    "selected_l3_id": 1088,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Klinik hukuk eğitimi, mesleki etik ve hukuka erişim hukuk eğitimiyle doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T11537",
+    "selected_l3_id": 2285,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Yoğun bakımda etik sıkıntı, tükenmişlik ve konsültasyon aday sağlık hizmetleri alt alanlarından ayrı bir etik odağıdır."
+  },
+  {
+    "topic_id": "T12339",
+    "selected_l3_id": 392,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Tıbbi malpraktis, sorumluluk ve dava sonuçları eczacılık/ilaç bilimi adaylarıyla örtüşmüyor."
+  },
+  {
+    "topic_id": "T13845",
+    "selected_l3_id": 2447,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Vizigot monarşisi ve Hispanya geç antikçağı, verilen eskiçağ coğrafi tarih adaylarına net biçimde girmiyor."
+  },
+  {
+    "topic_id": "T10158",
+    "selected_l3_id": 456,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Kontrol noktası blokajı, immünoterapi kombinasyonları ve yanıt stratejileri kanser tedavisidir."
+  },
+  {
+    "topic_id": "T12123",
+    "selected_l3_id": 2681,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Kurumsal yönetim, firma değeri ve finansal performans doğrudan kurumsal yönetişim alt alanıyla örtüşür."
+  },
+  {
+    "topic_id": "T10289",
+    "selected_l3_id": 1279,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "AB bütünleşmesi, demokratik açık ve çok düzeyli yönetişim tek bir politika/yönetim uzmanlığına indirgenemiyor."
+  },
+  {
+    "topic_id": "T12705",
+    "selected_l3_id": 545,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Kirlilik izleme, su kalitesi yönetimi ve çevresel risk değerlendirmesi su kalitesi/su kirliliği alanına en yakındır."
+  },
+  {
+    "topic_id": "T10973",
+    "selected_l3_id": 1457,
+    "confidence": "high",
+    "embedding_rank": 10,
+    "reviewer": "l3_second_003",
+    "reason": "Aktinit ve lantanit kimyası F-blok kimyasının doğrudan konusudur."
+  },
+  {
+    "topic_id": "T14005",
+    "selected_l3_id": 2437,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Belarus, Çekya ve Slovakya eksenli post-komünist dönüşüm çağdaş Avrupa tarihidir."
+  },
+  {
+    "topic_id": "T12359",
+    "selected_l3_id": 230,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Epifitlerin konak-ağaç ilişkileri ve kanopi toplulukları topluluk ekolojisiyle en yakın eşleşir."
+  },
+  {
+    "topic_id": "T10876",
+    "selected_l3_id": 1887,
+    "confidence": "high",
+    "embedding_rank": 10,
+    "reviewer": "l3_second_003",
+    "reason": "Endüstriyel süreç arıza tespiti, izleme ve tanı otomasyon mühendisliği kapsamındadır."
+  },
+  {
+    "topic_id": "T14490",
+    "selected_l3_id": 1314,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_003",
+    "reason": "Sosyal ve ekonomik haklar ile kırılgan grupların korunması sosyal adalet odağıyla en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10494",
+    "selected_l3_id": 2917,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Bitki virüsü enfeksiyonu, antiviral savunma ve patojenite fitopatolojinin doğrudan konusudur."
+  },
+  {
+    "topic_id": "T10450",
+    "selected_l3_id": 2983,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Yem formülasyonu, balık sağlığı ve büyüme performansı balık yetiştiriciliğiyle doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T12890",
+    "selected_l3_id": 1163,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "İpek Yollarındaki kültürel etkileşim, göçebe toplumlar ve değişim kültürel antropolojiye en yakındır."
+  },
+  {
+    "topic_id": "T10382",
+    "selected_l3_id": 1012,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Spintronik, kuantum nokta ve elektron taşınımı aday atomik/optik alt alanlarına özgü değildir."
+  },
+  {
+    "topic_id": "T12961",
+    "selected_l3_id": 1235,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "l3_second_003",
+    "reason": "AB uyum politikası, yapısal fonlar ve bölgesel yakınsama sosyoekonomik gelişim odağındadır."
+  },
+  {
+    "topic_id": "T10023",
+    "selected_l3_id": 2119,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Şizofreninin tanı, bilişsel ve tedavi araştırmaları klinik psikolojinin doğrudan kapsamındadır."
+  },
+  {
+    "topic_id": "T12767",
+    "selected_l3_id": 1105,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Milletlerarası özel hukuk, yetki ve kanunlar ihtilafı verilen hukuk alt alanlarında spesifik karşılık bulmuyor."
+  },
+  {
+    "topic_id": "T12542",
+    "selected_l3_id": 641,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "EMI/CLIL ve yabancı dil öğretimi edebiyat çalışmaları adaylarının dışında kalıyor."
+  },
+  {
+    "topic_id": "T10147",
+    "selected_l3_id": 481,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Antibiyotik direnci ve bakteriyel moleküler epidemiyoloji tıbbi biyokimya/metabolomik adaylarına sığmıyor."
+  },
+  {
+    "topic_id": "T14047",
+    "selected_l3_id": 2904,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Karadeniz paleo-oşinografisi, deniz seviyesi ve havza değişimi fiziksel oşinografiyle en yakından ilişkilidir."
+  },
+  {
+    "topic_id": "T13504",
+    "selected_l3_id": 2520,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Etiyopya-Eritre çatışması, barış ve sınır-aşan ilişkiler uluslararası tarih odağına en yakındır."
+  },
+  {
+    "topic_id": "T11048",
+    "selected_l3_id": 536,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Bakteriyofaj ekolojisi ve viromlar aday ekolojik uygulama uzmanlıklarından biri değildir."
+  },
+  {
+    "topic_id": "T10167",
+    "selected_l3_id": 2201,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "l3_second_003",
+    "reason": "İnfluenza salgınları, aşı etkinliği ve yayılımın izlenmesi hastalık denetimiyle en yakın eşleşir."
+  },
+  {
+    "topic_id": "T11925",
+    "selected_l3_id": 2941,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Gastronomi turizmi ve destinasyon deneyimi gıda bilimlerindeki teknik adayların dışında kalıyor."
+  },
+  {
+    "topic_id": "T12471",
+    "selected_l3_id": 953,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Bilginin dolaşımı ve bilim tarihinin tarih yazımı tarih felsefesine en yakın felsefi adaydır."
+  },
+  {
+    "topic_id": "T11948",
+    "selected_l3_id": 1471,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Malzeme bilişimiyle özellik tahmini ve hesaplamalı tasarım malzemelerin teorisi ve tasarımı kapsamındadır."
+  },
+  {
+    "topic_id": "T14101",
+    "selected_l3_id": 2636,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Küresel finans krizinin kültürel, kentsel ve tarihsel etkileri tek finans alt alanına indirgenemiyor."
+  },
+  {
+    "topic_id": "T10312",
+    "selected_l3_id": 2277,
+    "confidence": "high",
+    "embedding_rank": 8,
+    "reviewer": "l3_second_003",
+    "reason": "Brezilya sağlık sistemi, erişim ve politika incelemeleri sağlık sistemleri odağıyla doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T11148",
+    "selected_l3_id": 2093,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Dilsel zaman metaforları, kavrayış ve sinirsel anlama mekanizmaları psikodilbilim kapsamındadır."
+  },
+  {
+    "topic_id": "T11629",
+    "selected_l3_id": 351,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "İn utero koşullar, düşük doğum ağırlığı ve erken yaşam programlanması yenidoğan/erken yaşam sağlığı odağındadır."
+  },
+  {
+    "topic_id": "T10613",
+    "selected_l3_id": 274,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Viral vektörler ve gen tedavisi, aday genetik uzmanlıklarından ayrı özgül bir uygulama alanıdır."
+  },
+  {
+    "topic_id": "T10409",
+    "selected_l3_id": 1749,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Yakıt hücresi teknolojisi ve enerji dönüşümü elektrik enerjisi depolama/dönüşüm altyapısıyla en yakın eşleşir."
+  },
+  {
+    "topic_id": "T10300",
+    "selected_l3_id": 2204,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Konjenital kalp hastalığının klinik yönetimi, epidemiyolojinin dar aday başlıklarından biri değildir."
+  },
+  {
+    "topic_id": "T11113",
+    "selected_l3_id": 2318,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Müzik, gençlik, kimlik ve kültür/rap incelemeleri müzikoloji ve etnomüzikoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T11201",
+    "selected_l3_id": 1934,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Dinamik yeniden kristalleşme, deformasyon ve mikroyapı evrimi fiziksel metalurjinin doğrudan konusudur."
+  },
+  {
+    "topic_id": "T12514",
+    "selected_l3_id": 2475,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Moda, kimlik ve giyim sosyolojisi miras/arşiv/müze adaylarından herhangi birine özgü değil."
+  },
+  {
+    "topic_id": "T10168",
+    "selected_l3_id": 2122,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Pandeminin anksiyete, depresyon ve sağlık davranışları üzerindeki etkileri sağlık psikolojisi kapsamındadır."
+  },
+  {
+    "topic_id": "T10059",
+    "selected_l3_id": 1692,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "İskeleler, kemik rejenerasyonu ve doku mühendisliği teknikleri doğrudan doku mühendisliğidir."
+  },
+  {
+    "topic_id": "T13158",
+    "selected_l3_id": 2502,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Britanya siyaseti, Thatcherizm ve sanayisizleşmenin tarihsel analizi Avrupa siyasi tarihidir."
+  },
+  {
+    "topic_id": "T10083",
+    "selected_l3_id": 1473,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Grafen sentezi, iki boyutlu nano malzeme ve nano-kompozit uygulamaları nanokimya alanına girer."
+  },
+  {
+    "topic_id": "T11177",
+    "selected_l3_id": 1007,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Kuantum koherens, titreşim dinamiği ve enerji aktarımının spektroskopik incelemesi doğrusal olmayan optik/spektroskopiye en yakındır."
+  },
+  {
+    "topic_id": "T13743",
+    "selected_l3_id": 686,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Edebiyat, kent, çevre, medya ve kimliği kapsayan çok konulu küme tek kültürel çalışma alt alanına sığmıyor."
+  },
+  {
+    "topic_id": "T13175",
+    "selected_l3_id": 995,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Antikythera düzeneği, usturlaplar ve astronomik ölçüm araçları astronomik aygıtlar alanına girer."
+  },
+  {
+    "topic_id": "T13763",
+    "selected_l3_id": 1105,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Avrupa hukuk ve toplum dönüşümlerini birleştiren geniş tarihsel küme tek hukuk uzmanlığına indirgenemiyor."
+  },
+  {
+    "topic_id": "T10049",
+    "selected_l3_id": 1012,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Skyrmionlar ve spintronik incelemeleri aday atomik/moleküler/optik alt alanları dışındadır."
+  },
+  {
+    "topic_id": "T13212",
+    "selected_l3_id": 2524,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Tarihsel sosyoloji, mülteci çalışmaları ve toplumsal teori tek tarihsel çalışma uzmanlığına indirgenemiyor."
+  },
+  {
+    "topic_id": "T11817",
+    "selected_l3_id": 2629,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Konut piyasası, finansallaşma ve varlık temelli refah gayrimenkul değerleme ve finansmanıyla doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T12863",
+    "selected_l3_id": 16,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Kütüphane 2.0, akademik kütüphane hizmetleri ve kullanıcı katılımı bilgi sistemleri adaylarına özgü değildir."
+  },
+  {
+    "topic_id": "T14321",
+    "selected_l3_id": 3096,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Din eğitimi, dinlerarası ilişkiler ve dinî çeşitlilik karşılaştırmalı din araştırmalarıyla en yakın eşleşir."
+  },
+  {
+    "topic_id": "T13861",
+    "selected_l3_id": 2273,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_second_003",
+    "reason": "Öğrencilerde sağlıklı yaşam, beslenme, fiziksel aktivite ve ruh sağlığı sağlık danışmanlığıyla en yakın örtüşür."
+  },
+  {
+    "topic_id": "T10180",
+    "selected_l3_id": 1440,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Katı faz mikroekstraksiyon ve örnek hazırlama yöntemleri separasyon biliminin doğrudan konusudur."
+  },
+  {
+    "topic_id": "T13156",
+    "selected_l3_id": 579,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Dilbilimin tarihi, dilbilgisel değişim ve yapısalcılığın gelişimi tarihsel/karşılaştırmalı dilbilimdir."
+  },
+  {
+    "topic_id": "T10349",
+    "selected_l3_id": 2655,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Göç ağları, havaleler ve beyin göçü insan kaynakları/iş ilişkileri alt alanlarının dışındadır."
+  },
+  {
+    "topic_id": "T10044",
+    "selected_l3_id": 215,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Protein yapı tahmini, moleküler dinamik ve katlanma doğrudan yapısal biyoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T11667",
+    "selected_l3_id": 1688,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Nefes VOC analizi ve elektronik burunla hastalık saptama biyomedikal tanı alanına girer."
+  },
+  {
+    "topic_id": "T10132",
+    "selected_l3_id": 1467,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Seramik sentezi, sinterleme ve yüksek sıcaklık seramikleri inorganik malzemeler kapsamındadır."
+  },
+  {
+    "topic_id": "T11520",
+    "selected_l3_id": 1067,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Stokastik termodinamik ve dalgalanma teoremleri yoğun madde adaylarının dar alt başlıklarına sığmıyor."
+  },
+  {
+    "topic_id": "T10580",
+    "selected_l3_id": 402,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Dendritik hücrelerin antijen sunumu ve T-hücresi yanıtı hücresel immünolojinin çekirdeğidir."
+  },
+  {
+    "topic_id": "T10543",
+    "selected_l3_id": 431,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Prostat kanseri tedavisi, klinik denemeler ve hormon tedavisi klinik onkoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T10098",
+    "selected_l3_id": 3048,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Ruminant besleme ve rumen fizyolojisi tarla bitkileri yetiştirme/ıslahı adaylarıyla örtüşmüyor."
+  },
+  {
+    "topic_id": "T10269",
+    "selected_l3_id": 218,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "DNA metilasyonu, histon değişimleri ve epigenetik düzenleme listelenen hücre alt alanlarından daha geniştir."
+  },
+  {
+    "topic_id": "T10101",
+    "selected_l3_id": 16,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Bulut bilişim, Hadoop ve veri merkezi kaynak yönetimi bilgi sistemleri adaylarının hiçbirine özgü değil."
+  },
+  {
+    "topic_id": "T11430",
+    "selected_l3_id": 2277,
+    "confidence": "medium",
+    "embedding_rank": 13,
+    "reviewer": "l3_second_003",
+    "reason": "Hastane hazırlığı, kaynak tahsisi ve afet müdahalesi sağlık sistemleri düzeyindeki örgütlenmeyle en yakın örtüşür."
+  },
+  {
+    "topic_id": "T13224",
+    "selected_l3_id": 2255,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Beden eğitimi, motor öğrenme ve spor psikolojisi yardımcı sağlık/rehabilitasyon adaylarına dar biçimde sığmıyor."
+  },
+  {
+    "topic_id": "T11212",
+    "selected_l3_id": 2403,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Raman, XRF ve hiperspektral tekniklerle eser analizi arkeoloji bilimi kapsamındadır."
+  },
+  {
+    "topic_id": "T11595",
+    "selected_l3_id": 1469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Tekstil konforu, nem/ısı taşınımı ve lif özellikleri malzemelerin fiziksel özellikleriyle doğrudan örtüşür."
+  },
+  {
+    "topic_id": "T11761",
+    "selected_l3_id": 2123,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Psikolojik dayanıklılık, başa çıkma ve ruh sağlığı sonuçları stres psikolojisi odağındadır."
+  },
+  {
+    "topic_id": "T10164",
+    "selected_l3_id": 16,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Tedarik zinciri, yalın üretim ve kalite yönetimi bilgi sistemleri adaylarının dışında kalıyor."
+  },
+  {
+    "topic_id": "T11890",
+    "selected_l3_id": 1523,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "SI birimleri, temel sabitler ve metrolojik belirsizlik istatistik alt alanlarının dar kapsamına girmiyor."
+  },
+  {
+    "topic_id": "T10557",
+    "selected_l3_id": 662,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Sosyal medyanın kamusal tartışma ve siyasal katılıma etkisi sosyal medya çalışmaları kapsamındadır."
+  },
+  {
+    "topic_id": "T10185",
+    "selected_l3_id": 431,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_second_003",
+    "reason": "Lenfoma sınıflaması, tedavisi ve sağkalım belirteçleri klinik onkoloji kapsamındadır."
+  },
+  {
+    "topic_id": "T10144",
+    "selected_l3_id": 412,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_second_003",
+    "reason": "Hipertansiyon yönetimi ve kardiyovasküler risk doğrudan kardiyoloji alanına girer."
+  },
+  {
+    "topic_id": "T10010",
+    "selected_l3_id": 2214,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_second_003",
+    "reason": "Obezite, fiziksel aktivite ve beslenmeye yönelik nüfus müdahaleleri sağlığın geliştirilmesi kapsamındadır."
+  },
+  {
+    "topic_id": "T12229",
+    "selected_l3_id": 352,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Prenatal antiepileptik maruziyet, teratojenite ve nörogelişim çoklu çocuk alt alanlarına yayılıyor."
+  },
+  {
+    "topic_id": "T14008",
+    "selected_l3_id": 928,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Ekonomik diplomasi ve uluslararası müzakere, aday uygulamalı ekonomi alt alanlarından birine özgü değildir."
+  },
+  {
+    "topic_id": "T10839",
+    "selected_l3_id": 331,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Pankreas adacıkları, beta hücresi ve diyabet biyolojisi cerrahi adaylarının kapsamı dışındadır."
+  },
+  {
+    "topic_id": "T12184",
+    "selected_l3_id": 641,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "l3_second_003",
+    "reason": "Söylem, okuryazarlık ve dil eğitimi edebi çalışmalar adaylarının dar uzmanlıkları dışında kalıyor."
+  },
+  {
+    "topic_id": "T10466",
+    "selected_l3_id": 2820,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_second_003",
+    "reason": "Sayısal hava tahmini, veri asimilasyonu ve mezoölçekli modelleme atmosferik dinamikler kapsamındadır."
+  }
+]

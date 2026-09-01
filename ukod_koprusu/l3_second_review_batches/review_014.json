@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T12222",
+    "selected_l3_id": 1748,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki IoT-based Smart Home Systems odağı, adaylar içinde Elektrik Devreleri ve Sistemleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13108",
+    "selected_l3_id": 2206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Therapeutic Uses of Natural Elements odağı, adaylar içinde Geleneksel Çin Tıbbı ve Tedavileri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14472",
+    "selected_l3_id": 530,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Environmental and Cultural Studies in Latin America and Beyond odağı, adaylar içinde Biyoemniyet Bilimi ve İstilacı Türler Ekolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11054",
+    "selected_l3_id": 326,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Adrenal and Paraganglionic Tumors odağı, adaylar içinde Jinekolojik Onkoloji Cerrahisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11956",
+    "selected_l3_id": 206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Sexual Differentiation and Disorders odağı, adaylar içinde Hücre Nörokimyası başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12594",
+    "selected_l3_id": 2737,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Collaboration in agile enterprises odağı, adaylar içinde Paydaş Katılımı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11816",
+    "selected_l3_id": 2265,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Nursing Roles and Practices odağı, adaylar içinde Genel Pratisyenlik başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10884",
+    "selected_l3_id": 1557,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Holomorphic and Operator Theory odağı, adaylar içinde Matematiksel Yöntemler ve Özel Fonksiyonlar başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13781",
+    "selected_l3_id": 228,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Coleoptera: Cerambycidae studies odağı, adaylar içinde Radyoekoloji başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10813",
+    "selected_l3_id": 2115,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Sport Psychology and Performance odağı, adaylar içinde Zeka Gelişimi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11064",
+    "selected_l3_id": 411,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Antiplatelet Therapy and Cardiovascular Diseases odağı, adaylar içinde Hematoloji başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10639",
+    "selected_l3_id": 156,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Advanced Software Engineering Methodologies odağı, adaylar içinde Otonom Ajanlar ve Çok Yönlü Sistemler başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12913",
+    "selected_l3_id": 1383,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Multidisciplinary Research Papers Compilation odağı, adaylar içinde Sosyal Demografi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13296",
+    "selected_l3_id": 2191,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Physical Education and Sports Studies odağı, adaylar içinde Egzersiz ve Spor Psikolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11529",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Refrigeration and Air Conditioning Technologies odağı, adaylar içinde Gaz Dinamiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12827",
+    "selected_l3_id": 205,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Biochemical and Molecular Research odağı, adaylar içinde Hücre Metabolizması başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11400",
+    "selected_l3_id": 2145,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Motivation and Self-Concept in Sports odağı, adaylar içinde Madde Bağımlılığı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12397",
+    "selected_l3_id": 952,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Critical Theory and Philosophy odağı, adaylar içinde Siyaset Felsefesi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12264",
+    "selected_l3_id": 328,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Tissue Engineering and Regenerative Medicine odağı, adaylar içinde Plastik, Rekonstrüktif ve Estetik Cerrahi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13473",
+    "selected_l3_id": 858,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Economic Zones and Regional Development odağı, adaylar içinde Radikal İktisat başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11503",
+    "selected_l3_id": 459,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Cytokine Signaling Pathways and Interactions odağı, adaylar içinde Moleküler Hedefler başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12858",
+    "selected_l3_id": 2918,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Plant Disease Resistance and Genetics odağı, adaylar içinde Herboloji başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10869",
+    "selected_l3_id": 207,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Polysaccharides and Plant Cell Walls odağı, adaylar içinde Hücresel Etkileşimler başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11057",
+    "selected_l3_id": 425,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Cardiac Ischemia and Reperfusion odağı, adaylar içinde Göğüs Hastalıkları başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12431",
+    "selected_l3_id": 3044,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Sugarcane Cultivation and Processing odağı, adaylar içinde Tarımda Bitki Biyokütlesi ve Biyoürünleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11208",
+    "selected_l3_id": 1683,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Lignin and Wood Chemistry odağı, adaylar içinde Biyofabrikasyon başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10194",
+    "selected_l3_id": 1563,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Nonlinear Partial Differential Equations odağı, adaylar içinde Yaklaşım Teorisi ve Asimptotik Yöntemler başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12906",
+    "selected_l3_id": 324,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Surgical Sutures and Adhesives odağı, adaylar içinde Göğüs Cerrahisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13393",
+    "selected_l3_id": 2123,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Child Nutrition and Feeding Issues odağı, adaylar içinde Stres başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11345",
+    "selected_l3_id": 1513,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Cognitive and developmental aspects of mathematical skills odağı, adaylar içinde Mekansal İstatistik başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10169",
+    "selected_l3_id": 208,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Protein Kinase Regulation and GTPase Signaling odağı, adaylar içinde Protein Trafiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13533",
+    "selected_l3_id": 318,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Medical Case Reports and Studies odağı, adaylar içinde Beyin ve Sinir Cerrahisi (Nöroşirurji) başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14368",
+    "selected_l3_id": 2044,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Evaluation and Optimization Models odağı, adaylar içinde Üretimde Optimizasyon başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11683",
+    "selected_l3_id": 1009,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Quantum and Classical Electrodynamics odağı, adaylar içinde Lazerler ve Kuantum Elektroniği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10917",
+    "selected_l3_id": 1889,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Smart Grid Security and Resilience odağı, adaylar içinde Saha Robotiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11267",
+    "selected_l3_id": 322,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Abdominal Trauma and Injuries odağı, adaylar içinde Gastroenteroloji Cerrahisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11327",
+    "selected_l3_id": 2206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Acupuncture Treatment Research Studies odağı, adaylar içinde Geleneksel Çin Tıbbı ve Tedavileri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10411",
+    "selected_l3_id": 2940,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Proteins in Food Systems odağı, adaylar içinde Yağ Teknolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13102",
+    "selected_l3_id": 3054,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Soil and Environmental Studies odağı, adaylar içinde Toprak Ekolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12489",
+    "selected_l3_id": 309,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Microbial Metabolites in Food Biotechnology odağı, adaylar içinde Gıda Özellikleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10996",
+    "selected_l3_id": 49,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Computational Geometry and Mesh Generation odağı, adaylar içinde Prosedürel İçerik Üretimi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13086",
+    "selected_l3_id": 1424,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Post-Soviet Geopolitical Dynamics odağı, adaylar içinde Uluslararası İlişkilerde Uyuşmazlık Çözümü başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11351",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Catalysis and Hydrodesulfurization Studies odağı, adaylar içinde Gaz Dinamiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13450",
+    "selected_l3_id": 640,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Turkish Literature and Culture odağı, adaylar içinde Türk İslam Edebiyatı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11542",
+    "selected_l3_id": 2166,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Behavioral Health and Interventions odağı, adaylar içinde Yaşlanma Psikolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11265",
+    "selected_l3_id": 2122,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Aging and Gerontology Research odağı, adaylar içinde Sağlık Psikolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10462",
+    "selected_l3_id": 147,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Reinforcement Learning in Robotics odağı, adaylar içinde Akıllı Robotik başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11067",
+    "selected_l3_id": 456,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Colorectal Cancer Treatments and Studies odağı, adaylar içinde Kanser Tedavisi (Kemoterapi ve Radyoterapi hariç) başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11282",
+    "selected_l3_id": 2123,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Fibromyalgia and Chronic Fatigue Syndrome Research odağı, adaylar içinde Stres başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12680",
+    "selected_l3_id": 681,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Cultural and Mythological Studies odağı, adaylar içinde Küreselleşme ve Kültür başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10767",
+    "selected_l3_id": 1754,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Advanced Photonic Communication Systems odağı, adaylar içinde Fotovoltaik Güç Sistemleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11650",
+    "selected_l3_id": 206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Skin and Cellular Biology Research odağı, adaylar içinde Hücre Nörokimyası başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10967",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Carbon Dioxide Capture Technologies odağı, adaylar içinde Gaz Dinamiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11988",
+    "selected_l3_id": 1655,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Sustainable Building Design and Assessment odağı, adaylar içinde Yapı Endüstrisi Çalışmaları başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10656",
+    "selected_l3_id": 2109,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Child and Animal Learning Development odağı, adaylar içinde Bilişsel Gelişim başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11982",
+    "selected_l3_id": 644,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Rhetoric and Communication Studies odağı, adaylar içinde Çevresel İletişim başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13729",
+    "selected_l3_id": 515,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Korean Urban and Social Studies odağı, adaylar içinde Çevre Rehabilitasyonu ve Restorasyonu başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14521",
+    "selected_l3_id": 177,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Medicinal Plant Research odağı, adaylar içinde Bitki Biyokimyası başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11968",
+    "selected_l3_id": 264,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki High Altitude and Hypoxia odağı, adaylar içinde Gen İfadesi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11964",
+    "selected_l3_id": 2217,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Pregnancy and Medication Impact odağı, adaylar içinde Toplum Çocuk Sağlığı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10775",
+    "selected_l3_id": 20,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Generative Adversarial Networks and Image Synthesis odağı, adaylar içinde Görüntü İşleme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10912",
+    "selected_l3_id": 2216,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Telemedicine and Telehealth Implementation odağı, adaylar içinde Sağlıkta Hakkaniyet başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14470",
+    "selected_l3_id": 1888,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Advanced Data Processing Techniques odağı, adaylar içinde Otonom Araç Sistemleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10850",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Heat Transfer and Boiling Studies odağı, adaylar içinde Gaz Dinamiği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11551",
+    "selected_l3_id": 2195,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Infective Endocarditis Diagnosis and Management odağı, adaylar içinde Başlıca Küresel Hastalık Yükleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10243",
+    "selected_l3_id": 1516,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Statistical Methods and Bayesian Inference odağı, adaylar içinde Olasılıksal Analiz ve Modelleme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13294",
+    "selected_l3_id": 280,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Livestock and Poultry Management odağı, adaylar içinde Hayvan Diyeti ve Beslenme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11077",
+    "selected_l3_id": 263,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities odağı, adaylar içinde Gen Haritalaması başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12853",
+    "selected_l3_id": 1179,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Historical Geography and Geographical Thought odağı, adaylar içinde Siyasi Coğrafya başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13596",
+    "selected_l3_id": 1809,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Grouting, Rheology, and Soil Mechanics odağı, adaylar içinde Granüler Mekanik başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11152",
+    "selected_l3_id": 1530,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Stochastic processes and statistical mechanics odağı, adaylar içinde Yoğun Maddenin İstatistiksel Mekanik, Fiziksel Kombinatorik ve Matematiksel Yönleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12390",
+    "selected_l3_id": 2304,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Comics and Graphic Narratives odağı, adaylar içinde El Sanatları başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12421",
+    "selected_l3_id": 477,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Adrenal Hormones and Disorders odağı, adaylar içinde Tıbbi Biyokimya - Karbonhidratlar başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13674",
+    "selected_l3_id": 150,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Computer Science and Engineering odağı, adaylar içinde Doğal Dil İşleme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13010",
+    "selected_l3_id": 3006,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Agriculture and Agroindustry Studies odağı, adaylar içinde Çiftlik Yönetimi, Kırsal Yönetim ve Tarımsal İşletme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11435",
+    "selected_l3_id": 64,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Polynomial and algebraic computation odağı, adaylar içinde Sayısal Hesaplama ve Matematiksel Yazılım başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14003",
+    "selected_l3_id": 2648,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Labor Law and Work Dynamics odağı, adaylar içinde İşyeri Refahı ve Çalışma Hayatının Kalitesi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12126",
+    "selected_l3_id": 1715,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Maritime Transport Emissions and Efficiency odağı, adaylar içinde Çevre Kirliliği ve Önlenmesi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10811",
+    "selected_l3_id": 1473,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Hydrogen Storage and Materials odağı, adaylar içinde Nanokimya başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11649",
+    "selected_l3_id": 385,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Pharmaceutical industry and healthcare odağı, adaylar içinde İlaç Dağıtım Teknolojileri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13112",
+    "selected_l3_id": 2219,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Nutrition and Health Studies odağı, adaylar içinde Çevre Sağlığı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11768",
+    "selected_l3_id": 2146,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Music Therapy and Health odağı, adaylar içinde Ölümbilim başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11196",
+    "selected_l3_id": 1693,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Non-Invasive Vital Sign Monitoring odağı, adaylar içinde Hesaplamalı Fizyoloji başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11182",
+    "selected_l3_id": 2027,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Auction Theory and Applications odağı, adaylar içinde Çok Ölçütlü Karar Verme başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11389",
+    "selected_l3_id": 351,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Maternal and fetal healthcare odağı, adaylar içinde Yenidoğan başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12192",
+    "selected_l3_id": 2934,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Polysaccharides Composition and Applications odağı, adaylar içinde Hububat Teknolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10614",
+    "selected_l3_id": 466,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Transcranial Magnetic Stimulation Studies odağı, adaylar içinde Hesaplamalı Sinirbilim başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10980",
+    "selected_l3_id": 320,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Vascular Malformations and Hemangiomas odağı, adaylar içinde Çocuk Cerrahisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T13162",
+    "selected_l3_id": 1334,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki African Studies and Ethnography odağı, adaylar içinde Medya Antropolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10847",
+    "selected_l3_id": 1750,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Advanced Optical Network Technologies odağı, adaylar içinde Elektrik Enerjisi Taşıma, Şebeke ve Sistemleri başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12559",
+    "selected_l3_id": 623,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki French Literature and Critical Theory odağı, adaylar içinde Çağdaş Tiyatro Çalışmaları başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10777",
+    "selected_l3_id": 1299,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Politics and Society in Latin America odağı, adaylar içinde Vatandaşlık başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10711",
+    "selected_l3_id": 149,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Target Tracking and Data Fusion in Sensor Networks odağı, adaylar içinde Bulanık Hesaplama başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T14147",
+    "selected_l3_id": 2737,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Innovative Approaches in Technology and Social Development odağı, adaylar içinde Paydaş Katılımı başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11355",
+    "selected_l3_id": 460,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Inflammatory Biomarkers in Disease Prognosis odağı, adaylar içinde Öngörücü ve Prognostik Belirteçler başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10807",
+    "selected_l3_id": 1458,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Synthesis and characterization of novel inorganic/organometallic compounds odağı, adaylar içinde Geçiş Metal Kimyası başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T10249",
+    "selected_l3_id": 1796,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Distributed Control Multi-Agent Systems odağı, adaylar içinde Antenler ve Yayılma başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11313",
+    "selected_l3_id": 407,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Immune cells in cancer odağı, adaylar içinde Tümör İmmünolojisi başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T12439",
+    "selected_l3_id": 356,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Dental Research and COVID-19 odağı, adaylar içinde Çocuk Diş Hekimliği başlığıyla en yakın eşleşmeyi vermektedir."
+  },
+  {
+    "topic_id": "T11305",
+    "selected_l3_id": 210,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "gpt-5.6-terra-second-review",
+    "reason": "Kümedeki Amyloidosis: Diagnosis, Treatment, Outcomes odağı, adaylar içinde Radyobiyoloji başlığıyla en yakın eşleşmeyi vermektedir."
+  }
+]

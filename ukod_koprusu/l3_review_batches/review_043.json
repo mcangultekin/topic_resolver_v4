@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T13962",
+    "selected_l3_id": 425,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Göğüs Hastalıkları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14346",
+    "selected_l3_id": 1503,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Adli Değerlendirme, Çıkarım ve İstatistik yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13809",
+    "selected_l3_id": 381,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Farmasotik Botanik yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14299",
+    "selected_l3_id": 1062,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Yoğun Madde Modellemesi ve Yoğunluk Fonksiyonel Teorisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13724",
+    "selected_l3_id": 1386,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sosyolojide Bölgesel Gelişme ve Küreselleşme yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14354",
+    "selected_l3_id": 416,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Acil Tıp yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13440",
+    "selected_l3_id": 1755,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Mühendislik Elektromanyetiği yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13834",
+    "selected_l3_id": 420,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bulaşıcı Hastalıklar yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13876",
+    "selected_l3_id": 1481,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Organik Kimyasal Sentez yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14073",
+    "selected_l3_id": 1353,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çevre Sosyolojisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14431",
+    "selected_l3_id": 4,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bilgi Sistemleri Eğitimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14108",
+    "selected_l3_id": 378,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Farmakogenomik yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14407",
+    "selected_l3_id": 2244,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Fizyoterapi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14519",
+    "selected_l3_id": 4,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bilgi Sistemleri Eğitimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14205",
+    "selected_l3_id": 800,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Medya ve İletişim Eğitimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13290",
+    "selected_l3_id": 2044,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Üretimde Optimizasyon yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13940",
+    "selected_l3_id": 965,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı 19. Yüzyıl Felsefesi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14364",
+    "selected_l3_id": 454,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kanser Hücre Biyolojisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13579",
+    "selected_l3_id": 24,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Resim ve Video Kodlama yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13586",
+    "selected_l3_id": 1383,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sosyal Demografi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13788",
+    "selected_l3_id": 681,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Küreselleşme ve Kültür yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13783",
+    "selected_l3_id": 1195,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kesişimsellik yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14411",
+    "selected_l3_id": 466,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Hesaplamalı Sinirbilim yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13580",
+    "selected_l3_id": 2639,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Etkinlik Yönetimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13257",
+    "selected_l3_id": 2053,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Uçak Performansı ve Uçuş Kontrol Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14447",
+    "selected_l3_id": 2262,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Dijital Sağlık yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14091",
+    "selected_l3_id": 2032,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı İmalat Güvenliği ve Kalite yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13324",
+    "selected_l3_id": 361,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Oral İmplantoloji yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13598",
+    "selected_l3_id": 1298,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Uyuşmazlık Çözümü yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14455",
+    "selected_l3_id": 1796,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Antenler ve Yayılma yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13507",
+    "selected_l3_id": 2863,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı İklim Değişikliği Süreçleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14229",
+    "selected_l3_id": 2140,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Psikolojide Davranış-Kişilik Değerlendirmesi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13688",
+    "selected_l3_id": 2910,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Hasat Sonrası Bahçecilik Teknolojileri (Taşımacılık ve Depolama dahil) yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14066",
+    "selected_l3_id": 922,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sürdürülebilir Kalkınma yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14023",
+    "selected_l3_id": 1362,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Endüstri Sosyolojisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13964",
+    "selected_l3_id": 14,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13553",
+    "selected_l3_id": 1797,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Fiber Optik Haberleşme Sistemleri ve Teknolojileri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13932",
+    "selected_l3_id": 14,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14418",
+    "selected_l3_id": 1233,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kırsal Toplum Gelişimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13528",
+    "selected_l3_id": 1097,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Irk, Etnisite ve Hukuk yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14194",
+    "selected_l3_id": 206,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Hücre Nörokimyası yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14467",
+    "selected_l3_id": 913,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kamu Ekonomisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14284",
+    "selected_l3_id": 1353,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çevre Sosyolojisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13977",
+    "selected_l3_id": 1172,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kalkınma Coğrafyası yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14283",
+    "selected_l3_id": 830,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Öğrenme Analitiği yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14111",
+    "selected_l3_id": 1387,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sosyolojide Niceliksel Yöntemler yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14303",
+    "selected_l3_id": 1475,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Polimerizasyon Mekanizmaları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13846",
+    "selected_l3_id": 2210,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Tıbbi Bitkiler yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14044",
+    "selected_l3_id": 1233,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kırsal Toplum Gelişimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14107",
+    "selected_l3_id": 1372,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kent Sosyolojisi ve Toplum Çalışmaları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14261",
+    "selected_l3_id": 919,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sağlık Ekonomisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14471",
+    "selected_l3_id": 828,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Eğitim Teknolojisi ve Bilgi İşlem yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13873",
+    "selected_l3_id": 6,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bilgi Sistemleri Geliştirme Metodolojileri ve Uygulamaları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14029",
+    "selected_l3_id": 2,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bilgi Güvenliği Yönetimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14083",
+    "selected_l3_id": 1888,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Otonom Araç Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13292",
+    "selected_l3_id": 1747,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Devreler ve Sistemler yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13698",
+    "selected_l3_id": 827,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Eğitim Politikası yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13954",
+    "selected_l3_id": 1888,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Otonom Araç Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14268",
+    "selected_l3_id": 1089,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Hukuk Reformu yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13871",
+    "selected_l3_id": 2929,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Gıda Güvenliği, İzlenebilirliği, Sertifikasyonu ve Özgünlüğü yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13066",
+    "selected_l3_id": 1391,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Teknik Demografi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13020",
+    "selected_l3_id": 1919,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Makine Mühendisliğinde Sayısal Yöntemler yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13675",
+    "selected_l3_id": 1432,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Akış Analizi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14262",
+    "selected_l3_id": 1669,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Akışkan Akışı, Isı ve Kütle Transferinde Deneysel Yöntemler yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13587",
+    "selected_l3_id": 2027,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çok Ölçütlü Karar Verme yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14075",
+    "selected_l3_id": 734,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Aile Danışmanlığı yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13351",
+    "selected_l3_id": 970,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Düşünce Tarihi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13837",
+    "selected_l3_id": 639,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sümeroloji yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14305",
+    "selected_l3_id": 623,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çağdaş Tiyatro Çalışmaları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13804",
+    "selected_l3_id": 2855,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Ekohidroloji yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T12787",
+    "selected_l3_id": 2163,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Endüstriyel ve Örgütsel Psikoloji (İnsan Faktörleri Dahil) yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13758",
+    "selected_l3_id": 14,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sürdürülebilir Kalkınma ve Kamu Yararına Bilgi Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13640",
+    "selected_l3_id": 1914,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Gaz Dinamiği yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14482",
+    "selected_l3_id": 749,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Öğretim Teknolojileri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14116",
+    "selected_l3_id": 935,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çevre Felsefesi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13665",
+    "selected_l3_id": 1163,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kültürel Antropoloji yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13573",
+    "selected_l3_id": 1086,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Bilişim ve Teknoloji Hukuku yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13662",
+    "selected_l3_id": 2270,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Palyatif Bakım yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14190",
+    "selected_l3_id": 681,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Küreselleşme ve Kültür yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13041",
+    "selected_l3_id": 1386,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sosyolojide Bölgesel Gelişme ve Küreselleşme yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14122",
+    "selected_l3_id": 749,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Öğretim Teknolojileri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14103",
+    "selected_l3_id": 15,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Yönetim Bilişim Sistemleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14486",
+    "selected_l3_id": 327,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kalp ve Damar Cerrahisi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13027",
+    "selected_l3_id": 2035,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Katmanlı Üretim yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13889",
+    "selected_l3_id": 1470,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Malzemelerin Optik Özellikleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13307",
+    "selected_l3_id": 1674,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çoklu Fizik Akışları (Çok Fazlı ve Reaksiyona Giren Akışlar Dahil) yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13961",
+    "selected_l3_id": 922,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Sürdürülebilir Kalkınma yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14279",
+    "selected_l3_id": 2863,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı İklim Değişikliği Süreçleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13249",
+    "selected_l3_id": 1469,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Malzemelerin Fiziksel Özellikleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13056",
+    "selected_l3_id": 827,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Eğitim Politikası yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13918",
+    "selected_l3_id": 1746,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Aydınlatma yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13345",
+    "selected_l3_id": 1796,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Antenler ve Yayılma yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13592",
+    "selected_l3_id": 516,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Çevresel Değerlendirme ve İzleme yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14383",
+    "selected_l3_id": 1232,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kentsel Toplum Gelişimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14161",
+    "selected_l3_id": 831,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Öğrenme Bilimleri yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13515",
+    "selected_l3_id": 2469,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Kültürel Miras Koleksiyonları ve Yorumlamaları yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13663",
+    "selected_l3_id": 2855,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Ekohidroloji yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13244",
+    "selected_l3_id": 517,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Doğal Kaynak Yönetimi yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T14443",
+    "selected_l3_id": 1418,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Uluslararası Göç yaprağıyla en yakından örtüşür."
+  },
+  {
+    "topic_id": "T13148",
+    "selected_l3_id": 1717,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_043",
+    "reason": "Konu odağı Hava Kirliliği Modellemesi ve Kontrolü yaprağıyla en yakından örtüşür."
+  }
+]

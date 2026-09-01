@@ -1,0 +1,402 @@
+[
+  {
+    "topic_id": "T11815",
+    "selected_l3_id": 445,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Ürogenital travma, hipospadias, üretra darlığı ve mesane hastalıkları doğrudan ürolojinin kapsamındadır."
+  },
+  {
+    "topic_id": "T10306",
+    "selected_l3_id": 1933,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Sıvı kristallerin optoelektronik ve ışığa duyarlı özellikleri, yalnız organik yarı iletkenlerden daha geniş olan elektronik-optik-manyetik malzemeler alanına uyar."
+  },
+  {
+    "topic_id": "T10145",
+    "selected_l3_id": 2708,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Marka algısı, bağlılığı, güveni ve tüketim tutumları açık biçimde tüketici davranışı konularıdır."
+  },
+  {
+    "topic_id": "T11960",
+    "selected_l3_id": 997,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Genel görelilik, uzay-zaman geometrisi ve metrik kütleçekimi bu yaprağın doğrudan çekirdeğidir."
+  },
+  {
+    "topic_id": "T10599",
+    "selected_l3_id": 328,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Serbest ve perforatör fleplerle meme, mandibula ve baş-boyun rekonstrüksiyonu plastik rekonstrüktif cerrahidir."
+  },
+  {
+    "topic_id": "T12111",
+    "selected_l3_id": 2032,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Makine görüşüyle otomatik kusur tespiti üretim kalite denetimine yöneliktir; genel üretim süreçlerinden daha belirleyici eşleşmedir."
+  },
+  {
+    "topic_id": "T11153",
+    "selected_l3_id": 2221,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Streptokok patogenezi ve klinik tedavisi, sunulan halk sağlığı yapraklarından hiçbirine yeterince özgül biçimde karşılık gelmiyor."
+  },
+  {
+    "topic_id": "T14469",
+    "selected_l3_id": 2447,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Rönesans dönemi, Eski Anadolu veya klasik Yunan-Roma tarih yapraklarının kronolojik kapsamına girmez."
+  },
+  {
+    "topic_id": "T10832",
+    "selected_l3_id": 481,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Hipofiz tümörleri ve hormonal tedaviler klinik endokrinolojidir; aday biyokimya/metabolit yapraklarından hiçbiri konuyu doğru karşılamıyor."
+  },
+  {
+    "topic_id": "T11336",
+    "selected_l3_id": 548,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Ev içi hava kirliliği ana konudur; adaylar yalnız su, yeraltı suyu, sediman, gürültü ve biyokimya odaklıdır."
+  },
+  {
+    "topic_id": "T10836",
+    "selected_l3_id": 201,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Küme hücre metabolizmasından çok metabolomun kütle spektrometrisi/NMR ile analizi ve biyobelirteç belirleme yöntemlerine odaklanıyor."
+  },
+  {
+    "topic_id": "T12717",
+    "selected_l3_id": 1004,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Uzay hukuku, yönetişimi ve ticarileşmesi astrobiyoloji veya astronominin fiziksel alt alanlarından biri değildir."
+  },
+  {
+    "topic_id": "T10279",
+    "selected_l3_id": 445,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Alt üriner sistem işlevi, prostat hiperplazisi, inkontinans ve ürodinami doğrudan üroloji kapsamındadır."
+  },
+  {
+    "topic_id": "T11242",
+    "selected_l3_id": 1474,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Nükleer yakıt, aktinit oksitleri, ışınlama davranışı ve fisyon ürünü salımı nükleer kimyayı genel malzeme özelliklerinden daha özgül kılar."
+  },
+  {
+    "topic_id": "T10368",
+    "selected_l3_id": 370,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Küresel ağız sağlığı yükü, çürük epidemiyolojisi, korunma ve eşitsizlikler dental halk sağlığının çekirdeğidir."
+  },
+  {
+    "topic_id": "T10197",
+    "selected_l3_id": 2860,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Membranla arıtma ve tuzdan arındırma bir su arıtma teknolojisi konusudur; mevcut hidroloji yaprakları akış ve su kütlesi süreçlerine yöneliktir."
+  },
+  {
+    "topic_id": "T10837",
+    "selected_l3_id": 421,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Atopik dermatit, egzama, deri bariyeri, pruritus ve dupilumab tedavisi açıkça dermatoloji konusudur."
+  },
+  {
+    "topic_id": "T10713",
+    "selected_l3_id": 1807,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Beton dolgulu çelik tüpler, çelik kolonlar, burkulma ve eksenel yük davranışı çelik yapılar alanına özgüdür."
+  },
+  {
+    "topic_id": "T10699",
+    "selected_l3_id": 2148,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Primatların evrimsel davranış ve ekolojisi insan sosyal/kişilik psikolojisi yapraklarından herhangi biriyle doğru temsil edilemez."
+  },
+  {
+    "topic_id": "T10676",
+    "selected_l3_id": 204,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Yaşlanma, ömür uzunluğu, hücresel ölüm ve yaşa bağlı moleküler süreçler bu yaprağın kapsamına doğrudan girer."
+  },
+  {
+    "topic_id": "T12127",
+    "selected_l3_id": 1803,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Bulut-yerel yazılım günlükleri, mikroservis performansı ve hata yerelleştirme, sunulan haberleşme mühendisliği alt alanlarından biri değildir."
+  },
+  {
+    "topic_id": "T10590",
+    "selected_l3_id": 1754,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "CZTS/kesterit ince film güneş hücreleri ve fotovoltaik verim doğrudan fotovoltaik güç sistemlerine karşılık gelir."
+  },
+  {
+    "topic_id": "T10079",
+    "selected_l3_id": 1473,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Gümüş ve diğer nanoparçacıkların sentezi, özellikleri ve toksisitesi nanokimya kapsamındadır."
+  },
+  {
+    "topic_id": "T10498",
+    "selected_l3_id": 2125,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Migren patofizyolojisi ve nörolojik tedavisi, klinik nöropsikoloji veya diğer psikoloji yapraklarından hiçbirinin doğrudan konusu değildir."
+  },
+  {
+    "topic_id": "T10225",
+    "selected_l3_id": 2931,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Uçucu yağların antibakteriyel etkisi ve gıda ortamındaki mikroorganizmalara karşı kullanımı gıda mikrobiyolojisine odaklanır."
+  },
+  {
+    "topic_id": "T12100",
+    "selected_l3_id": 64,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Çok ölçekli sonlu eleman, homojenleştirme ve kaba ölçekli hesaplama yöntemleri sayısal hesaplama alanındadır."
+  },
+  {
+    "topic_id": "T11725",
+    "selected_l3_id": 404,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Primer immün yetmezliklerin kalıtsal mutasyonları ve doğuştan bağışıklık hataları, otoimmüniteden ziyade immünogenetiğe özgüdür."
+  },
+  {
+    "topic_id": "T12374",
+    "selected_l3_id": 1105,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Avrupa sözleşme ve tüketici özel hukuku için adaylarda sözleşme/özel hukuk yaprağı yok; sigorta hukuku da kapsamı karşılamıyor."
+  },
+  {
+    "topic_id": "T11955",
+    "selected_l3_id": 1625,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Satoyama peyzajlarının korunması, vejetasyon yönetimi ve topluluk katılımı ağırlıkla peyzaj yönetimidir."
+  },
+  {
+    "topic_id": "T12375",
+    "selected_l3_id": 2524,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Küba'nın devrim, siyaset, ekonomi, sağlık, ırk ve kültürünü birlikte ele alan geniş tarih anlatısı tek bir tematik tarih yaprağına indirgenemez."
+  },
+  {
+    "topic_id": "T10410",
+    "selected_l3_id": 1555,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "COVID-19 bulaş dinamiklerinin matematiksel modellenmesi ve müdahale senaryoları biyolojik matematiğin doğrudan uygulamasıdır."
+  },
+  {
+    "topic_id": "T11245",
+    "selected_l3_id": 1681,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "İzogeometrik analiz kümesi yapısal analiz, CAD ve CNC'yi de kapsıyor; sunulan akış/ısı aktarımı yapraklarından hiçbiri bütün konuyu doğru temsil etmiyor."
+  },
+  {
+    "topic_id": "T10386",
+    "selected_l3_id": 1922,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Yüksek dayanımlı çeliklerin mikroyapı tasarımı, faz dönüşümleri ve mekanik davranışları malzeme tasarımı ve davranışlarıyla örtüşür."
+  },
+  {
+    "topic_id": "T10102",
+    "selected_l3_id": 1523,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Bibliyometri, atıf ağları ve araştırma etkisi değerlendirmesi aday istatistik alt alanlarının hiçbirine özgül olarak karşılık gelmiyor."
+  },
+  {
+    "topic_id": "T11920",
+    "selected_l3_id": 1893,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Darbeli güç üreteçleri, yüksek akım, mikrodalga ve yarı iletken anahtarlar aday mekatronik/robotik yapraklarından biri değildir."
+  },
+  {
+    "topic_id": "T13506",
+    "selected_l3_id": 234,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Lupin tohumlarının beslenme, alkaloit, genom ve ürün özellikleri, sunulan ekoloji alt alanlarından hiçbirine yeterince özgül değildir."
+  },
+  {
+    "topic_id": "T14376",
+    "selected_l3_id": 771,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Okul ve üniversitelerde fen öğretimi, didaktik modeller ve öğretmen eğitimi doğrudan fen eğitimidir."
+  },
+  {
+    "topic_id": "T10316",
+    "selected_l3_id": 2095,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Uyku bozukluğu epidemiyolojisi ve insomnia tedavisi, aday bilişsel psikoloji yapraklarının hiçbirine doğrudan karşılık gelmiyor."
+  },
+  {
+    "topic_id": "T13005",
+    "selected_l3_id": 3093,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Okültizm, teozofi, neo-paganizm ve ezoterik akımlar, başlıca adlandırılmış dinler dışındaki dini gelenek çalışmaları kapsamındadır."
+  },
+  {
+    "topic_id": "T13280",
+    "selected_l3_id": 1698,
+    "confidence": "high",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Biyomedikal hackathonlar ve eğitim pedagojisi, aday biyomedikal mühendislik teknoloji/cihaz alt alanlarından biri değildir."
+  },
+  {
+    "topic_id": "T11376",
+    "selected_l3_id": 2264,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Huzurevi bakım kalitesi, personel, yerleşik birey değerlendirmesi ve uzun süreli kurum bakımı doğrudan yatılı danışan bakımına uyar."
+  },
+  {
+    "topic_id": "T10734",
+    "selected_l3_id": 2,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Kurumsal bilgi güvenliği politikaları, uyum, farkındalık, iç tehdit ve risk yönetimi bilgi güvenliği yönetiminin çekirdeğidir."
+  },
+  {
+    "topic_id": "T13003",
+    "selected_l3_id": 1233,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Çin'de kırsal canlandırma, tarımsal gelişme ve yerel topluluk yönetişimi doğrudan kırsal toplum gelişimidir."
+  },
+  {
+    "topic_id": "T11528",
+    "selected_l3_id": 224,
+    "confidence": "medium",
+    "embedding_rank": 10,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Likenlerin simbiyozu, çeşitliliği ve ekosistem işlevleri geniş biçimde karasal ekolojiye uyar; hava kirliliği biyogöstergeliği konunun yalnız bir bölümüdür."
+  },
+  {
+    "topic_id": "T10890",
+    "selected_l3_id": 2201,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Chagas hastalığının epidemiyolojisi, vektör kontrolü ve endemik olmayan ülkelere yayılımının izlenmesi hastalık sürveyansıyla en iyi örtüşür."
+  },
+  {
+    "topic_id": "T10866",
+    "selected_l3_id": 2214,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Akdeniz diyetine uyum ve sağlıklı beslenme örüntüleriyle toplum sağlığını iyileştirme, sağlık geliştirme kapsamına en yakın eşleşmedir."
+  },
+  {
+    "topic_id": "T10404",
+    "selected_l3_id": 202,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Enzim immobilizasyonu, kararlılığı, lipazlar ve biyokataliz doğrudan enzim araştırmalarıdır."
+  },
+  {
+    "topic_id": "T12816",
+    "selected_l3_id": 2655,
+    "confidence": "medium",
+    "embedding_rank": null,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Şirketlerin halk sağlığı politikasına müdahalesi ve ticari sağlık belirleyicileri, aday insan kaynakları/kurumsal iletişim yapraklarından hiçbirine doğrudan uymaz."
+  },
+  {
+    "topic_id": "T10506",
+    "selected_l3_id": 408,
+    "confidence": "medium",
+    "embedding_rank": 7,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Balık hastalık kontrolünde probiyotik, immünostimülan ve bağışıklık yanıtlarının kullanımı, yalnız doğuştan bağışıklıktan daha geniş bir uygulamalı immünoloji konusudur."
+  },
+  {
+    "topic_id": "T13412",
+    "selected_l3_id": 749,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "codex-l3-review-010a",
+    "reason": "Etkileşimli tahtaların öğretime entegrasyonu, sınıf etkileşimi ve öğrenme çıktıları doğrudan öğretim teknolojileridir."
+  }
+]

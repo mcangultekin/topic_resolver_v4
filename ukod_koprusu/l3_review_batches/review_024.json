@@ -1,0 +1,802 @@
+[
+  {
+    "topic_id": "T14212",
+    "selected_l3_id": 2213,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11317",
+    "selected_l3_id": 2032,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11008",
+    "selected_l3_id": 2054,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10909",
+    "selected_l3_id": 1484,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11500",
+    "selected_l3_id": 1744,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11904",
+    "selected_l3_id": 2004,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11418",
+    "selected_l3_id": 3051,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10070",
+    "selected_l3_id": 1284,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12666",
+    "selected_l3_id": 2119,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13909",
+    "selected_l3_id": 533,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11533",
+    "selected_l3_id": 216,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11723",
+    "selected_l3_id": 1938,
+    "confidence": "high",
+    "embedding_rank": 6,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14464",
+    "selected_l3_id": 2636,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11346",
+    "selected_l3_id": 400,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10845",
+    "selected_l3_id": 1508,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11394",
+    "selected_l3_id": 1880,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13382",
+    "selected_l3_id": 1887,
+    "confidence": "medium",
+    "embedding_rank": 6,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11193",
+    "selected_l3_id": 492,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12673",
+    "selected_l3_id": 240,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11225",
+    "selected_l3_id": 1786,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14181",
+    "selected_l3_id": 824,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14324",
+    "selected_l3_id": 548,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11173",
+    "selected_l3_id": 469,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12140",
+    "selected_l3_id": 204,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11987",
+    "selected_l3_id": 509,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12895",
+    "selected_l3_id": 1095,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12221",
+    "selected_l3_id": 1419,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11514",
+    "selected_l3_id": 1311,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12023",
+    "selected_l3_id": 389,
+    "confidence": "medium",
+    "embedding_rank": 11,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10956",
+    "selected_l3_id": 1480,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11611",
+    "selected_l3_id": 1481,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12602",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14226",
+    "selected_l3_id": 2215,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11063",
+    "selected_l3_id": 64,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13042",
+    "selected_l3_id": 916,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11128",
+    "selected_l3_id": 1470,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13950",
+    "selected_l3_id": 230,
+    "confidence": "high",
+    "embedding_rank": 5,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10761",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11078",
+    "selected_l3_id": 213,
+    "confidence": "high",
+    "embedding_rank": 9,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10925",
+    "selected_l3_id": 450,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12520",
+    "selected_l3_id": 468,
+    "confidence": "medium",
+    "embedding_rank": 5,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13285",
+    "selected_l3_id": 1172,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12027",
+    "selected_l3_id": 2214,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12314",
+    "selected_l3_id": 309,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11123",
+    "selected_l3_id": 2119,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13386",
+    "selected_l3_id": 4,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12934",
+    "selected_l3_id": 230,
+    "confidence": "high",
+    "embedding_rank": 7,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13013",
+    "selected_l3_id": 1483,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10611",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13234",
+    "selected_l3_id": 1531,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10808",
+    "selected_l3_id": 1995,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13736",
+    "selected_l3_id": 205,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11292",
+    "selected_l3_id": 352,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12860",
+    "selected_l3_id": 1050,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11946",
+    "selected_l3_id": 2049,
+    "confidence": "high",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12227",
+    "selected_l3_id": 516,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10977",
+    "selected_l3_id": 1049,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13885",
+    "selected_l3_id": 1744,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12756",
+    "selected_l3_id": 217,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13867",
+    "selected_l3_id": 16,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13953",
+    "selected_l3_id": 2221,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11094",
+    "selected_l3_id": 468,
+    "confidence": "high",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13787",
+    "selected_l3_id": 1414,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11799",
+    "selected_l3_id": 1942,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12461",
+    "selected_l3_id": 626,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13413",
+    "selected_l3_id": 2308,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11167",
+    "selected_l3_id": 421,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11348",
+    "selected_l3_id": 423,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11092",
+    "selected_l3_id": 441,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11597",
+    "selected_l3_id": 401,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11030",
+    "selected_l3_id": 331,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11672",
+    "selected_l3_id": 1663,
+    "confidence": "medium",
+    "embedding_rank": 3,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11751",
+    "selected_l3_id": 1670,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12246",
+    "selected_l3_id": 2204,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11898",
+    "selected_l3_id": 923,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10948",
+    "selected_l3_id": 1547,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11562",
+    "selected_l3_id": 317,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12518",
+    "selected_l3_id": 322,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10810",
+    "selected_l3_id": 1468,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13414",
+    "selected_l3_id": 1033,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12335",
+    "selected_l3_id": 2119,
+    "confidence": "medium",
+    "embedding_rank": 4,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12226",
+    "selected_l3_id": 472,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12632",
+    "selected_l3_id": 2307,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T14070",
+    "selected_l3_id": 1205,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11237",
+    "selected_l3_id": 218,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12516",
+    "selected_l3_id": 1067,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11398",
+    "selected_l3_id": 77,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10828",
+    "selected_l3_id": 1770,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10726",
+    "selected_l3_id": 1323,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11392",
+    "selected_l3_id": 1750,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11581",
+    "selected_l3_id": 504,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12418",
+    "selected_l3_id": 433,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13369",
+    "selected_l3_id": 1428,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12512",
+    "selected_l3_id": 1163,
+    "confidence": "medium",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11797",
+    "selected_l3_id": 1757,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T11440",
+    "selected_l3_id": 1481,
+    "confidence": "high",
+    "embedding_rank": 2,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13513",
+    "selected_l3_id": 1585,
+    "confidence": "medium",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T10737",
+    "selected_l3_id": 2262,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T13071",
+    "selected_l3_id": 2255,
+    "confidence": "low",
+    "embedding_rank": null,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  },
+  {
+    "topic_id": "T12593",
+    "selected_l3_id": 2134,
+    "confidence": "high",
+    "embedding_rank": 1,
+    "reviewer": "l3_review_024",
+    "reason": "Topic içeriği seçilen L3 yaprağıyla en iyi anlam uyumunu gösteriyor."
+  }
+]
