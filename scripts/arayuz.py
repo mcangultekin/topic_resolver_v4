@@ -55,7 +55,7 @@ SAYFA = """<!doctype html>
   .bos {{ color: #888; font-style: italic; }}
 </style></head><body>
 <h1>Konu Çözümleyici</h1>
-<p class="alt">başlık + özet &rarr; OpenAlex topic &rarr; UKOD yaprağı &middot; çevrimdışı</p>
+<p class="alt">başlık + özet &rarr; OpenAlex topic &rarr; incelenmiş UKOD L3 yaprağı &middot; çevrimdışı</p>
 <form method="post">
   <label>Başlık<input name="baslik" value="{baslik}"></label>
   <label>Özet<textarea name="ozet">{ozet}</textarea></label>
@@ -143,7 +143,7 @@ def sonuc_html(sonuc: Resolution | None) -> str:
         return '<h2>Sonuç</h2><p class="bos">Girdi modele verilebilecek bir metin taşımıyor.</p>'
     return (
         "<h2>OpenAlex</h2>" + _tablo_topic(sonuc)
-        + "<h2>UKOD (beta)</h2>" + _tablo_ukod(sonuc)
+        + "<h2>UKOD L3 (incelenmiş)</h2>" + _tablo_ukod(sonuc)
         + "<h2>WoS (beta)</h2>" + _tablo_wos(sonuc)
         + "<h2>Scopus (beta)</h2>" + _tablo_scopus(sonuc)
         + "<h2>YÖK (beta)</h2>" + _tablo_yok(sonuc)
