@@ -303,6 +303,42 @@ manual_audit_correction_count`. `other_count`: 1218.
 
 ---
 
+### 4.5 Aynı hatanın diğer köprülere sızması: YÖK + WoS düzeltmesi — 2026-09-02
+
+§4.4'te UKOD için düzeltilen T12652/T13756 (Management, Monitoring, Policy
+and Law subfield'inin kilitlenmesi) hatasının **diğer üç köprüde de var olup
+olmadığı** kontrol edildi — kullanıcı gerçek dünyada, sisteme kendi verdiği
+bir makaleyi (Doğu Akdeniz deniz hukuku, MEIS Adası) sorgulayarak YÖK
+tarafında da aynı hatayı bağımsız olarak buldu ("0.432 Çevre Mühendisliği"
+demiş).
+
+Dört köprü tek tek kontrol edildi:
+
+- **UKOD**: zaten §4.4'te düzeltilmişti.
+- **YÖK**: **hatalı** — her iki topic de kod 36 "Çevre Mühendisliği"ne
+  kilitliydi. `data/processed/yok_bridge_duzeltmeleri.json`'a 2 yeni kayıt
+  eklenerek kod 93 "Hukuk"a düzeltildi (toplam düzeltme 342 → 344).
+- **Scopus**: **doğru** — ASJC kategorisi zaten subfield ile birebir aynı
+  isimde ("Management, Monitoring, Policy and Law"), kilitlenme riski yok.
+  Düzeltme gerekmedi.
+- **WoS**: **hatalı** — `SUBFIELD_TO_WOS` taban sözlüğünde aynı subfield
+  "Environmental Studies"e kilitliydi, oysa WoS'ta bağımsız bir "Law"
+  kategorisi zaten var. `data/processed/wos_bridge_duzeltmeleri.json`'a 2
+  yeni kayıt eklenerek "Law"a düzeltildi (toplam düzeltme 407 → 409).
+
+Her iki düzeltme de `load_yok_bridge()` / `load_wos_bridge()` ile doğrulandı
+ve tam test paketi (`pytest tests/ -q`) 28/28 yeşil kaldı.
+
+**Çıkarım:** "subfield→hedef kategori taban kilitlenmesi" deseni tek bir
+köprüye özgü değil — aynı taban mantığını kullanan tüm köprülerde (UKOD,
+YÖK, WoS) tekrarlanabilir; sadece hedef taksonomi subfield ile birebir aynı
+isimde bir kategori barındırdığında (Scopus'ta olduğu gibi) risksiz kalıyor.
+§4.4'teki "hâlâ sistematik taranmamış" notu bu üç köprü için de geçerli hale
+geldi — ileride sistematik tarama yapılırsa dördünün birlikte kontrol
+edilmesi gerekir.
+
+---
+
 ## 5. Bilinmesi gerekenler / dikkat noktaları
 
 - Bu oturumdaki tüm WoS/Scopus/YÖK/UKOD işi, projenin **çok daha eski**

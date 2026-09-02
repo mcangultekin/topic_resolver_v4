@@ -3663,6 +3663,24 @@
       "yeni_wos_category": "Physics, Atomic, Molecular & Chemical",
       "belirsiz": false,
       "gerekce": "elle doğrulandı, subfield taban katmanı yetersiz"
+    },
+    {
+      "topic_id": "T12652",
+      "topic_name": "International Maritime Law Issues",
+      "subfield_name": "Management, Monitoring, Policy and Law",
+      "eski_wos_category": "Environmental Studies",
+      "yeni_wos_category": "Law",
+      "belirsiz": false,
+      "gerekce": "Elle düzeltme (kullanıcı bulgusu): subfield taban katmanı Environmental Studiese kilitliydi. İçerik UNCLOS/kıta sahanlığı sınırlandırması/deniz hukuku; aynı hata UKOD ve YÖK köprülerinde de bulunup düzeltildi."
+    },
+    {
+      "topic_id": "T13756",
+      "topic_name": "International Environmental Law and Policies",
+      "subfield_name": "Management, Monitoring, Policy and Law",
+      "eski_wos_category": "Environmental Studies",
+      "yeni_wos_category": "Law",
+      "belirsiz": false,
+      "gerekce": "Elle düzeltme: subfield taban katmanı Environmental Studiese kilitliydi. İçerik uluslararası çevre hukuku/sorumluluk rejimleri; aynı hata UKOD ve YÖK köprülerinde de bulunup düzeltildi."
     }
   ]
 }

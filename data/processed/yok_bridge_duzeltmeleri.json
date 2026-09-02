@@ -3762,6 +3762,28 @@
       "yeni_yok_en": "Economics",
       "belirsiz": false,
       "gerekce": "elle doğrulandı, subfield taban katmanı yetersiz"
+    },
+    {
+      "topic_id": "T12652",
+      "topic_name": "International Maritime Law Issues",
+      "subfield_name": "Management, Monitoring, Policy and Law",
+      "eski_yok_kod": 36,
+      "yeni_yok_kod": 93,
+      "yeni_yok_tr": "Hukuk",
+      "yeni_yok_en": "Law",
+      "belirsiz": false,
+      "gerekce": "Elle düzeltme (kullanıcı bulgusu): subfield taban katmanı Çevre Mühendisliğine kilitliydi. İçerik UNCLOS/kıta sahanlığı sınırlandırması/deniz hukuku, aynı hata UKOD köprüsünde de bulunup düzeltildi."
+    },
+    {
+      "topic_id": "T13756",
+      "topic_name": "International Environmental Law and Policies",
+      "subfield_name": "Management, Monitoring, Policy and Law",
+      "eski_yok_kod": 36,
+      "yeni_yok_kod": 93,
+      "yeni_yok_tr": "Hukuk",
+      "yeni_yok_en": "Law",
+      "belirsiz": false,
+      "gerekce": "Elle düzeltme: subfield taban katmanı Çevre Mühendisliğine kilitliydi. İçerik uluslararası çevre hukuku/sorumluluk rejimleri, aynı hata UKOD köprüsünde de bulunup düzeltildi."
     }
   ]
 }
