@@ -197,6 +197,110 @@ bağlandı:
   reddedilen ara çıktılardır; `review_*.json` deseniyle yüklenmez ve nihai
   köprüde kullanılmaz.
 
+### 4.3 L3 bağımsız denetim + 7 düzeltme — 2026-09-02
+
+Codex'in L3 çalışması bittikten sonra Claude tarafından bağımsız kalite
+denetimi yapıldı (yapısal bütünlük + içerik örneklemesi, WoS/YÖK'teki gibi
+gerçek OpenAlex açıklamasına karşı çapraz kontrol):
+
+- **Yapısal bütünlük:** kusursuz — 4516/4516, dangling referans yok, `_meta`
+  istatistikleri içerikle tutarlı, testler yeşil.
+- **Bulgu 1 (OpenAlex kaynaklı, düzeltilemez):** 13 L2'de `(Diğer)` oranı
+  ≥%50 — kazıldığında sebebi OpenAlex'in kendi topic→subfield etiketlemesinin
+  bazı kümelerde bozuk olması (örn. "SAS software applications and methods"
+  adlı topic OpenAlex'te "Biomedical Engineering" subfield'ine etiketli ama
+  içeriği plazma kataliz kimyası). L3 turu bunu doğru yönetmiş, zorlama
+  yapmadan `(Diğer)`e düşürmüş — hata değil, veri tavanı.
+- **Bulgu 2 (L2-kilitlenmesi, kısmen düzeltildi):** Bu oturumun daha erken
+  bir aşamasında (subfield→L2 taban kararı) sadece 7 subfield topic
+  seviyesinde bölünmüştü; geri kalanlar topluca tek L2'ye kilitlendi. Bu,
+  bazı topic'lerin gerçek doğru kardeş-L2'ye hiç erişememesine yol açıyor
+  (örn. "Law" subfield'inin 40 topic'i topluca "Hukuk" L2'sine kilitli, ama
+  UKOD'da "Fikri Mülkiyet Hukuku" gibi özel yapraklar kardeş L2'lerde).
+  Kapsamı tam taranmadı, düşük yüzlerce topic'i etkileyebilir.
+- **Bulgu 3 (gerekçe kalitesi):** 205 kayıtta jenerik/kalıp gerekçe
+  ("en iyi anlam uyumunu gösteriyor"), 3 ilk-tur grubunda (023, 024, 027)
+  yoğunlaşmış. Bunlardan 103'ü hem `first_only` (ikinci tur hiç görmemiş)
+  hem "yüksek güven" — yani hiç çapraz kontrol edilmemiş.
+- **103 kayıt elle gözden geçirildi** (kullanıcıyla 50+53 gruplarında),
+  gerçek OpenAlex açıklamasına karşı doğrulanarak. **7 gerçek hata** bulundu
+  ve düzeltildi: T10759 (Translation Studies → Çeviribilim/Dil Çalışmaları,
+  Bulgu 2 örneği), T11063 (Rough Sets and Fuzzy Logic → Hesaplamalı Mantık
+  ve Biçimsel Diller), T12016 (Web Data Mining → Bilgi Modelleme, Yönetim ve
+  Ontolojiler), T11008 (Aerodynamics and Acoustics in Jet Flows → Uzay
+  Mühendisliği (Diğer), hiçbir aday akustiğe uygun değildi), T13842
+  (Intellectual Property Law → Fikri Mülkiyet Hukuku, Bulgu 2 örneği),
+  T11082 (Spacecraft Dynamics and Control → Uydu/Uzay Aracı Tasarımı,
+  "Uçuş Dinamiği" atmosfer-içi uçuşu ifade ediyordu), T11133 (UAV
+  Applications and Optimization → Uzay Mühendisliği (Diğer), konu
+  kablosuz iletişim/ağdı, aviyonikle ilgisi yoktu).
+- Düzeltilen kayıtlar `decision_stage: "manual_audit_correction"` ile
+  işaretlendi, `_meta` güncellendi. Testler yeniden çalıştırıldı: **28
+  passed**, yapısal doğrulama (L3→L2 ebeveyn tutarlılığı, `is_other`
+  tutarlılığı) tekrar 0 hata verdi.
+
+### 4.4 L3 ek turlar: kalan first_only + L2 taban kilitlenmesi taraması — 2026-09-02
+
+§4.3'ün ardından denetim iki koldan genişletildi:
+
+**A) Kalan 1318 first_only kayıt (103'ün dışındakiler), 200'erlik 6 grup
+halinde tamamı gözden geçirildi** (gerçek OpenAlex açıklamasına karşı
+çapraz kontrol). **0 gerçek hata bulundu.** Onlarca "şüpheli görünen" seçim
+derinlemesine incelendi; büyük kısmı konu **başlığının** yanıltıcı olduğu
+ama gerçek **açıklamanın** seçilen L3 ile tam örtüştüğü durumlardı (OpenAlex
+kendi topic isimlendirmesinde tutarsız — Bulgu 1'in bir uzantısı, bkz.
+"Flannery O'Connor and Thomas Merton" adlı topic'in aslında iş dünyası barış
+inşası hakkında olması gibi örnekler).
+
+**B) Bulgu 2'nin (subfield→L2 taban kilitlenmesi) sistematik taraması
+başladı.** 245 subfield'in taban kararından 158'i hiç "belirsiz"
+işaretlenmemişti (ilk turda hiç sorgulanmadı) — bunlar 50'şerlik gruplarla
+tarandı, gerçek OpenAlex içeriğine karşı doğrulanarak. **3 subfield'de
+sistemik hata bulundu:**
+
+- **"Classics"** (5 topic) → yanlışlıkla "Eskiçağ Tarihi"ne kilitliydi,
+  gerçek içerik Bizans/Ortaçağ/Rönesans (UKOD'da tam isim eşleşen "Bizans
+  Tarihi" yaprağı bulundu).
+- **"Fuel Technology"** (1 topic) → "Petrol Mühendisliği"ne kilitliydi,
+  içerik kömür sanayii ("Maden Mühendisliği > Kömür" doğru).
+- **"Orthopedics and Sports Medicine"** (7 topic, 2'si etkilendi) →
+  topluca "Egzersiz ve Spor Bilimleri"ne kilitliydi, 2 topic saf
+  ortopedik/tıbbi içerikti, spor bağlamı yoktu ("Klinik Tıp Bilimleri >
+  Ortopedi" doğru).
+
+Kullanıcının **"Law" (40 topic) ve "Architecture" (4 topic)** subfield'lerini
+özellikle işaret etmesi üzerine bu ikisi ayrıca derinlemesine tarandı —
+**10 ek hata** bulundu: Architecture'da 1 (Engineering Education yanlışlıkla
+Mimarlık'a düşmüştü), Law'da 9 — çoğu kardeş L2'lerdeki tam isim eşleşen
+özel yapraklara (Sözleşme Hukuku, Avrupa Birliği Hukuku, Mülkiyet Hukuku,
+Hayvan Hakları, Çevre Hukuku, Anayasa Hukuku vb.) taşındı. Kullanıcı ayrıca
+kendi okuduğu bir makaleden (**T12652 "International Maritime Law Issues"**,
+UNCLOS/deniz hukuku) bir hata buldu — "Management, Monitoring, Policy and
+Law" subfield'inin (34 topic) "Çevre Yönetimi"ne kilitlenmesinden
+kaynaklanıyordu; aynı subfield'de 1 topic daha (T13756, uluslararası çevre
+hukuku) aynı sebeple yanlıştı, ikisi de "Çevre ve Kaynaklar Hukuku"/
+"Uluslararası ve Karşılaştırmalı Hukuk" kardeş L2'lerine taşındı. Subfield'in
+kalan 32 topic'i gerçekten çevre yönetimi konusu, doğru yerdeydi.
+
+**Toplam bu turda: 15 subfield taban kararı incelendi (158'in tamamı) + 2
+büyük subfield (Law, Architecture) + 1 subfield kullanıcı bulgusuyla
+(Management, Monitoring, Policy and Law) derinlemesine tarandı. 20 ek
+düzeltme yapıldı** (5+1+2 taban taramasından, 10 Law/Architecture'dan, 2
+Management/Monitoring/Policy/Law'dan). Testler her adımda yeniden koşuldu,
+hep yeşil.
+
+**Toplam elle düzeltme sayısı (§4.3+4.4 birlikte): 27** — `_meta.
+manual_audit_correction_count`. `other_count`: 1218.
+
+**Hâlâ sistematik taranmamış:**
+- 158'in dışındaki 87 "belirsiz" işaretli subfield kararı (bunlardan 7'si
+  §4.1'de düzeltilmişti, kalan ~80'i incelenmedi).
+- 7 topic-seviyesi bölünmüş subfield dışındaki ~236 subfield'in her biri
+  için "Law/Architecture/Management-Monitoring-Policy-Law" türü gizli
+  kilitlenme riski — sadece kullanıcının işaret ettiği ve rastgele
+  seçilenler tarandı, tam tarama yapılmadı. Çok topic'i olan (>15) ve
+  "(Diğer)" oranı orta-yüksek olan subfield'ler öncelikli risk grubu.
+
 ---
 
 ## 5. Bilinmesi gerekenler / dikkat noktaları
