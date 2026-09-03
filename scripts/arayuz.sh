@@ -13,8 +13,22 @@ ADRES="http://localhost:8767"
 
 mkdir -p "$KOK/artifacts"
 
+# Pid dosyası kaybolmuş/bayat olsa bile gerçek durumu görmek için
+# 8767 portunu dinleyen süreci de kontrol ediyoruz.
+port_pid() {
+    lsof -ti tcp:8767 -sTCP:LISTEN 2>/dev/null | head -n1
+}
+
+calisan_pid() {
+    if [[ -f "$PID_DOSYA" ]] && kill -0 "$(cat "$PID_DOSYA")" 2>/dev/null; then
+        cat "$PID_DOSYA"
+        return 0
+    fi
+    port_pid
+}
+
 calisiyor_mu() {
-    [[ -f "$PID_DOSYA" ]] && kill -0 "$(cat "$PID_DOSYA")" 2>/dev/null
+    [[ -n "$(calisan_pid)" ]]
 }
 
 case "${1:-}" in
@@ -39,16 +53,20 @@ case "${1:-}" in
         exit 1
         ;;
     kapat)
-        if ! calisiyor_mu; then
+        pid="$(calisan_pid)"
+        if [[ -z "$pid" ]]; then
             rm -f "$PID_DOSYA"
             echo "Zaten kapalı."
             exit 0
         fi
-        pid="$(cat "$PID_DOSYA")"
         kill "$pid" 2>/dev/null || true
         for _ in $(seq 1 10); do kill -0 "$pid" 2>/dev/null || break; sleep 0.5; done
         kill -9 "$pid" 2>/dev/null || true
         rm -f "$PID_DOSYA"
+        if [[ -n "$(port_pid)" ]]; then
+            echo "Uyarı: 8767 portu hâlâ dolu görünüyor." >&2
+            exit 1
+        fi
         echo "Kapatıldı."
         ;;
     *)
