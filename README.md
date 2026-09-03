@@ -66,3 +66,11 @@ ukod_koprusu/  UKOD L3 köprüsü inceleme/derleme scriptleri ve ara veriler
 docs/          mimari ve durum dosyaları
 tests/         test paketi
 ```
+
+## Lisans
+
+Bu proje, OpenAlex'in topic sınıflandırma verisini/etiketlerini kullanır.
+OpenAlex'in verileri ve sınıflandırmaları (topic, keyword, CWTS/Leiden
+sınıfları) **CC0** (kamu malı, telif hakkı iddiasız) lisansla yayınlanır —
+bkz. [OpenAlex — About](https://openalex.org/about) ve
+[docs/kaynaklar/chatgpt-deep-research-report.md](docs/kaynaklar/chatgpt-deep-research-report.md).
