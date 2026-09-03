@@ -21,3 +21,14 @@ data/eval/*.jsonl
 
 # R konsol geçmişi
 .Rhistory
+
+# Tek seferlik deneme çıktıları/dosyaları — repoya girmez
+data/processed/gomlem_esleme_e5base.json
+data/processed/gomlem_esleme_e5large.json
+data/processed/gomlem_esleme_gemma300m.json
+experiments/gomlem_esleme.py
+experiments/gomlem_esleme_e5large.py
+experiments/gomlem_esleme_gemma.py
+experiments/tr_buyuk_harf_normallestirme.py
+gemini_anahtarkelime_ve_açıklama_işi/
+openalex_ukod_eslestirme.xlsx
