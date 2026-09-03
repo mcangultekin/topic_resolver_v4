@@ -143,10 +143,10 @@ def sonuc_html(sonuc: Resolution | None) -> str:
         return '<h2>Sonuç</h2><p class="bos">Girdi modele verilebilecek bir metin taşımıyor.</p>'
     return (
         "<h2>OpenAlex</h2>" + _tablo_topic(sonuc)
-        + "<h2>UKOD L3 (incelenmiş)</h2>" + _tablo_ukod(sonuc)
-        + "<h2>WoS (beta)</h2>" + _tablo_wos(sonuc)
-        + "<h2>Scopus (beta)</h2>" + _tablo_scopus(sonuc)
-        + "<h2>YÖK (beta)</h2>" + _tablo_yok(sonuc)
+        + "<h2>UKOD L3</h2>" + _tablo_ukod(sonuc)
+        + "<h2>WoS</h2>" + _tablo_wos(sonuc)
+        + "<h2>Scopus</h2>" + _tablo_scopus(sonuc)
+        + "<h2>YÖK</h2>" + _tablo_yok(sonuc)
     )
 
 
